@@ -125,21 +125,9 @@ const els = {
   cancelAddModalBtn: document.getElementById("cancelAddModalBtn"),
   addSpotForm: document.getElementById("addSpotForm"),
   formName: document.getElementById("formName"),
-  formCategory: document.getElementById("formCategory"),
   formGu: document.getElementById("formGu"),
   formDong: document.getElementById("formDong"),
-  formMenu: document.getElementById("formMenu"),
-  formPrice: document.getElementById("formPrice"),
-  formReviewCount: document.getElementById("formReviewCount"),
-  formPositiveRate: document.getElementById("formPositiveRate"),
-  formYtViews: document.getElementById("formYtViews"),
-  formYtChannel: document.getElementById("formYtChannel"),
-  formAddress: document.getElementById("formAddress"),
   formNote: document.getElementById("formNote"),
-  formLat: document.getElementById("formLat"),
-  formLng: document.getElementById("formLng"),
-  pickedCoordStatus: document.getElementById("pickedCoordStatus"),
-  pickOnMapBtn: document.getElementById("pickOnMapBtn"),
 
   toast: document.getElementById("toast")
 };
@@ -384,10 +372,6 @@ function initDistrictControls() {
   // Modal Gu select (excluding "전체")
   els.formGu.innerHTML = realGus.map((gu) => `<option value="${gu}">${gu}</option>`).join("");
   updateFormDongOptions(realGus[0]);
-
-  // Modal Category select (excluding "전체")
-  const realCats = CATEGORIES.filter((c) => c !== "전체");
-  els.formCategory.innerHTML = realCats.map((c) => `<option value="${c}">${c}</option>`).join("");
 
   // Category chips
   els.categoryChips.innerHTML = CATEGORIES
@@ -840,12 +824,11 @@ function openAdminInboxModal() {
             <span style="font-size:11px;color:var(--ink-light);">${escapeHtml(r.createdAt)}</span>
           </div>
           <div style="font-size:12.5px;color:var(--ink-muted);">
-            [${r.type === "famous" ? "📢 유명해짐 제보" : "🚫 폐업·오류 제보"}] ${escapeHtml(r.reason)}
+            [${r.type === "register_request" ? "✨ 신규 등록 요청" : r.type === "famous" ? "📢 유명해짐 제보" : "🚫 폐업·오류 제보"}] ${escapeHtml(r.reason)}
           </div>
           <div style="display:flex;gap:6px;justify-content:flex-end;">
-            <button type="button" class="btn-outline-sm" data-admin-act="graduate" data-rid="${r.reportId}" data-sid="${r.spotId}">🏆 명예졸업 승인</button>
-            <button type="button" class="btn-outline-sm" data-admin-act="hide" data-rid="${r.reportId}" data-sid="${r.spotId}">✕ 제외 승인</button>
-            <button type="button" class="btn-outline-sm" data-admin-act="dismiss" data-rid="${r.reportId}" data-sid="${r.spotId}">기각</button>
+            ${r.type === "register_request" ? `<a class="btn-outline-sm" style="text-decoration:none;" target="_blank" rel="noopener noreferrer" href="https://map.naver.com/p/search/${safeEncode(`부산 ${r.dong} ${r.spotName}`)}">네이버 확인 ↗</a>` : `<button type="button" class="btn-outline-sm" data-admin-act="graduate" data-rid="${r.reportId}" data-sid="${r.spotId}">🏆 명예졸업 승인</button><button type="button" class="btn-outline-sm" data-admin-act="hide" data-rid="${r.reportId}" data-sid="${r.spotId}">✕ 제외 승인</button>`}
+            <button type="button" class="btn-outline-sm" data-admin-act="dismiss" data-rid="${r.reportId}" data-sid="${r.spotId}">${r.type === "register_request" ? "확인 완료" : "기각"}</button>
           </div>
         </div>
       `
@@ -1003,81 +986,27 @@ function exitPickLocationMode(reopenModal) {
 function handleAddSpotSubmit(e) {
   e.preventDefault();
   const gu = els.formGu.value;
-  const dong = els.formDong.value;
-  const baseCoord = BUSAN_DISTRICTS[gu]?.dongs[dong] || BUSAN_DISTRICTS[gu]?.center || [35.1595, 129.0756];
-
-  // Add slight random jitter if user didn't pick exact coordinates so pins don't overlap identically
-  const lat = els.formLat.value
-    ? parseFloat(els.formLat.value)
-    : baseCoord[0] + (Math.random() - 0.5) * 0.004;
-  const lng = els.formLng.value
-    ? parseFloat(els.formLng.value)
-    : baseCoord[1] + (Math.random() - 0.5) * 0.004;
-
-  const today = new Date().toISOString().slice(0, 10);
+  const dong = els.formDong.value || "";
   const name = els.formName.value.trim();
   const note = els.formNote.value.trim();
-  const reviewCount = Math.max(1, parseInt(els.formReviewCount.value, 10) || 30);
-  const posRate = Math.min(100, Math.max(50, parseInt(els.formPositiveRate.value, 10) || 95));
-  const ytViews = Math.max(100, parseInt(els.formYtViews.value, 10) || 10000);
 
-  const newSpot = {
-    id: `user-${Date.now()}`,
-    name,
+  if (!name || !note) return;
+
+  state.adminReports.unshift({
+    reportId: `req-${Date.now()}`,
+    spotId: "",
+    spotName: name,
     gu,
     dong,
-    address: els.formAddress.value.trim() || `부산 ${gu} ${dong}`,
-    lat,
-    lng,
-    category: els.formCategory.value,
-    signatureMenu: els.formMenu.value.trim(),
-    priceRange: els.formPrice.value.trim() || "현장 확인",
-    openHours: "방문 전 네이버 지도 확인",
-    naverReviewCount: reviewCount,
-    naverRating: 4.8,
-    recentPositiveRate: posRate,
-    recentReviewCount30d: Math.min(reviewCount, 5),
-    youtubeChannel: els.formYtChannel.value.trim() || "직접 발굴 유튜버",
-    youtubeVideoTitle: `부산 ${dong} ${name} 숨은 찐맛집 발굴`,
-    youtubeViews: ytViews,
-    youtubeDate: today,
-    curatorNote: note,
-    recentReviews: [
-      { date: today, text: note, tag: "직접검증" }
-    ],
-    isUserAdded: true
-  };
-
-  newSpot.hiddenScore = calculateHiddenScore(newSpot);
-  saveUserSpot(newSpot);
-  state.allSpots.unshift(newSpot);
-
-  // Ensure the new spot is visible even if current maxReviews slider was lower
-  if (state.maxReviews < 300 && reviewCount > state.maxReviews) {
-    state.maxReviews = Math.min(300, Math.ceil(reviewCount / 10) * 10);
-    els.maxReviewsSlider.value = state.maxReviews;
-    els.maxReviewsValue.textContent = state.maxReviews >= 300 ? "300개+ (전체)" : `${state.maxReviews}개 이하`;
-  }
+    type: "register_request",
+    reason: note,
+    createdAt: new Date().toISOString().slice(0, 16).replace("T", " ")
+  });
+  saveAdminReports();
 
   els.addSpotForm.reset();
-  els.formLat.value = "";
-  els.formLng.value = "";
-  els.pickedCoordStatus.textContent = "좌표: 선택한 동 중심 자동 배치";
   closeAddModal();
-
-  // Select the region and highlight the new spot
-  state.selectedGu = gu;
-  state.selectedDong = dong;
-  els.guSelect.value = gu;
-  updateDongSelect(gu);
-  els.dongSelect.value = dong;
-  document.querySelectorAll("#guQuickChips .chip").forEach((c) => {
-    c.classList.toggle("active", c.dataset.gu === gu);
-  });
-
-  applyFilters();
-  selectSpot(newSpot.id, { panToMap: true, scrollCard: true });
-  showToast(`'${name}'이(가) 부산 지도에 등록되었습니다!`);
+  showToast(`'${name}' 등록 요청이 관리자에게 접수되었습니다! 검토 후 반영됩니다.`);
 }
 
 // Mobile View Switcher
@@ -1340,12 +1269,7 @@ function bindEvents() {
   });
   els.formGu.addEventListener("change", (e) => {
     updateFormDongOptions(e.target.value);
-    els.formLat.value = "";
-    els.formLng.value = "";
-    els.pickedCoordStatus.textContent = "좌표: 선택한 동 중심 자동 배치";
   });
-  els.pickOnMapBtn.addEventListener("click", enterPickLocationMode);
-  els.cancelPickBtn.addEventListener("click", () => exitPickLocationMode(true));
   els.addSpotForm.addEventListener("submit", handleAddSpotSubmit);
 
   // Mobile tabs
