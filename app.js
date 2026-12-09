@@ -60,6 +60,8 @@ const els = {
 
   mobileListTab: document.getElementById("mobileListTab"),
   mobileMapTab: document.getElementById("mobileMapTab"),
+  filterSection: document.getElementById("filterSection"),
+  toggleMobileFiltersBtn: document.getElementById("toggleMobileFiltersBtn"),
   workspace: document.querySelector(".workspace"),
 
   guSelect: document.getElementById("guSelect"),
@@ -473,6 +475,9 @@ function applyFilters() {
 // Render Sidebar Cards
 function renderList() {
   els.resultCountText.innerHTML = `<strong>${state.filteredSpots.length}</strong>곳 발견`;
+  if (els.mobileListTab) {
+    els.mobileListTab.textContent = `목록 보기 (${state.filteredSpots.length}곳)`;
+  }
 
   if (state.filteredSpots.length === 0) {
     els.restaurantList.innerHTML = `
@@ -1275,6 +1280,14 @@ function bindEvents() {
   // Mobile tabs
   els.mobileListTab.addEventListener("click", () => setMobileView("list"));
   els.mobileMapTab.addEventListener("click", () => setMobileView("map"));
+
+  if (els.toggleMobileFiltersBtn && els.filterSection) {
+    els.toggleMobileFiltersBtn.addEventListener("click", () => {
+      const collapsed = els.filterSection.classList.toggle("mobile-collapsed");
+      els.toggleMobileFiltersBtn.textContent = collapsed ? "상세 조건 열기 ▼" : "상세 조건 접기 ▲";
+      els.toggleMobileFiltersBtn.setAttribute("aria-expanded", String(!collapsed));
+    });
+  }
 
   // Escape key closes drawer or modal
   document.addEventListener("keydown", (e) => {

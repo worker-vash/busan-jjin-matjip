@@ -296,6 +296,24 @@ button, input, select, textarea {
   color: var(--accent);
 }
 
+.section-header-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mobile-filter-toggle-btn {
+  display: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 99px;
+  cursor: pointer;
+}
+
 .formula-hint {
   font-size: 11px;
   font-weight: 700;
@@ -812,6 +830,119 @@ button, input, select, textarea {
   padding: 4px 10px;
   border-radius: 99px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Golden Logic Showcase Modal */
+.logic-modal-card {
+  max-width: 600px;
+}
+
+.logic-modal-body {
+  padding: 18px 20px 22px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.logic-funnel-bar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+}
+
+.funnel-chip {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 8px;
+  text-align: center;
+}
+
+.funnel-chip span {
+  display: block;
+  font-size: 11px;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+
+.funnel-chip strong {
+  font-size: 14px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.funnel-chip.muted-chip strong {
+  color: var(--ink-muted);
+}
+
+.funnel-chip.accent-chip {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.funnel-chip.accent-chip strong {
+  color: var(--accent);
+}
+
+.funnel-arrow {
+  font-weight: 800;
+  color: var(--ink-light);
+}
+
+.logic-steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.logic-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 11px 13px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+}
+
+.logic-step-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 900;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.logic-steps strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 800;
+  margin-bottom: 2px;
+}
+
+.logic-steps p {
+  font-size: 12.2px;
+  line-height: 1.48;
+  color: var(--ink-muted);
+}
+
+.logic-footer-note {
+  background: var(--emerald-soft);
+  color: #0f5132;
+  border: 1px solid #a7dfca;
+  border-radius: 10px;
+  padding: 10px 13px;
+  font-size: 12px;
+  line-height: 1.45;
 }
 
 /* Bookmark Stats Modal */
@@ -1650,15 +1781,49 @@ button, input, select, textarea {
 
 /* Responsive */
 @media (max-width: 900px) {
+  html, body {
+    height: 100%;
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+  }
+
   .topbar {
+    flex-shrink: 0;
     flex-wrap: wrap;
     height: auto;
-    padding: 10px 14px;
-    gap: 10px;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+    font-size: 15px;
+    border-radius: 9px;
+  }
+
+  .brand-text h1 {
+    font-size: 15px;
   }
 
   .brand-sub {
     display: none;
+  }
+
+  .topbar-actions {
+    gap: 5px;
+  }
+
+  .topbar-actions .btn-outline,
+  .topbar-actions .btn-primary {
+    height: 32px;
+    padding: 0 9px;
+    font-size: 11.5px;
   }
 
   .topbar-search {
@@ -1667,23 +1832,67 @@ button, input, select, textarea {
     flex-basis: 100%;
   }
 
+  .topbar-search input {
+    height: 36px;
+    font-size: 13px;
+  }
+
   .mobile-view-tabs {
+    flex-shrink: 0;
     display: flex;
   }
 
   .workspace {
-    height: calc(100vh - 154px);
+    flex: 1;
+    min-height: 0;
+    height: auto;
     position: relative;
   }
 
   .sidebar {
     width: 100%;
+    height: 100%;
     border-right: none;
+    display: block;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .panel-section {
+    padding: 11px 14px;
+  }
+
+  .mobile-filter-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .filter-section.mobile-collapsed .section-header {
+    margin-bottom: 0;
+  }
+
+  .filter-section.mobile-collapsed .filter-details-body {
+    display: none;
+  }
+
+  .results-bar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--surface);
+    box-shadow: 0 2px 6px rgba(27, 25, 23, 0.05);
+  }
+
+  .restaurant-list {
+    flex: none;
+    overflow-y: visible;
+    padding: 10px 14px 36px;
   }
 
   .map-area {
     display: none;
     width: 100%;
+    height: 100%;
   }
 
   .workspace.mobile-map-active .sidebar {
@@ -1705,7 +1914,7 @@ button, input, select, textarea {
     bottom: 10px;
     width: auto;
     max-width: none;
-    max-height: 72vh;
+    max-height: 74dvh;
   }
 
   .form-row,
