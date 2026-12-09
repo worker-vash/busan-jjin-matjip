@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>부산 숨은찐맛 — 유명해지기 전, 진짜 맛집 지도</title>
+  <meta name="description" content="유명한 핫플 말고, 블로그 검색량은 적고 최근 긍정 리뷰와 평점 4.1+을 기록 중인 부산 숨은 찐맛집 1,000+곳 지도." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="부산 숨은찐맛 (오픈베타) — 유명해지기 전, 진짜 맛집 지도" />
+  <meta property="og:description" content="남들 다 가는 유명한 집 말고! 리뷰 적고 최근 평 좋은 부산 구·동별 숨은 찐맛집만 모았습니다." />
+
+  <!-- Pretendard Font -->
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <!-- Leaflet Map CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="brand-wrap">
+      <div class="brand-mark" aria-hidden="true">찐</div>
+      <div class="brand-text">
+        <h1>부산 숨은찐맛 <span class="beta-pill">BETA</span></h1>
+        <p class="brand-sub">유튜버 발굴 × 네이버 리뷰 역필터링 (안 유명한 찐맛집만)</p>
+      </div>
+    </div>
+
+    <div class="topbar-search">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="7"></circle>
+        <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input id="searchInput" type="text" placeholder="가게명, 메뉴(국밥, 선어회), 동네, 유튜버 검색..." autocomplete="off" />
+      <button id="clearSearchBtn" class="clear-search-btn hidden" aria-label="검색어 지우기">&times;</button>
+    </div>
+
+    <div class="topbar-actions">
+      <button id="openAdminInboxBtn" class="btn-outline admin-only hidden" title="관리자 전용: 사용자 유명해짐/오류 제보 확인 및 승인">
+        <span>🔔 제보함</span>
+        <span id="adminInboxCount" class="count-badge">0</span>
+      </button>
+      <a href="youtube_collector.html" class="btn-outline admin-only hidden" style="text-decoration:none;border-color:#e62117;color:#c81e1e;" title="관리자 전용: YouTube API 발굴기">
+        <span>▶ 유튜브 발굴기</span>
+      </a>
+      <a href="how_it_works.html" class="btn-outline admin-only hidden" style="text-decoration:none;" title="관리자 전용: 데이터 출처 안내">
+        <span>데이터 출처</span>
+      </a>
+      <button id="openStatsModalBtn" class="btn-outline" title="사용자들이 많이 찜한 숨은 맛집 통계 보기">
+        <span>📊 찜 통계</span>
+      </button>
+      <button id="bookmarkFilterBtn" class="btn-outline" title="내가 찜한 맛집만 보기">
+        <span class="heart-icon">♡</span>
+        <span>찜한 곳</span>
+        <span id="bookmarkCount" class="count-badge">0</span>
+      </button>
+      <button id="openAddModalBtn" class="btn-primary">
+        <span>+ 숨은 맛집 등록</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile View Switcher -->
+  <div class="mobile-view-tabs" role="tablist">
+    <button id="mobileListTab" class="mobile-tab active" role="tab" aria-selected="true">목록 보기</button>
+    <button id="mobileMapTab" class="mobile-tab" role="tab" aria-selected="false">지도 보기</button>
+  </div>
+
+  <!-- Main Workspace -->
+  <main class="workspace">
+    <!-- Left Filter & List Sidebar -->
+    <aside id="sidebarPanel" class="sidebar">
+      <!-- Source Mode Switcher (전체 / 3중 조합 / 네이버 단독 / 구글 단독) -->
+      <section class="panel-section source-mode-section">
+        <div class="source-tabs four-col" role="tablist" aria-label="발굴 데이터 기준 선택">
+          <button type="button" class="source-tab active" data-source="all">전체</button>
+          <button type="button" class="source-tab" data-source="combo">3중 조합</button>
+          <button type="button" class="source-tab" data-source="naver_only">네이버 단독</button>
+          <button type="button" class="source-tab" data-source="google_only">구글 단독</button>
+        </div>
+        <label class="graduated-toggle">
+          <input id="includeGraduatedCheck" type="checkbox" checked />
+          <span>🏆 <strong>명예졸업</strong>(숨은맛집→유명맛집 전환) 함께 보기</span>
+        </label>
+        <label class="graduated-toggle">
+          <input id="standaloneOnlyCheck" type="checkbox" />
+          <span>🏠 <strong>단독 매장만 보기</strong> (~점·직영점·체인 분점 제외)</span>
+        </label>
+      </section>
+
+      <!-- District Selector (구 / 동) -->
+      <section class="panel-section district-section">
+        <div class="section-header">
+          <h2>부산 지역 선택</h2>
+          <button id="resetAllFiltersBtn" class="text-btn">필터 초기화</button>
+        </div>
+
+        <div class="select-row">
+          <div class="field-group">
+            <label for="guSelect">구 (Gu)</label>
+            <select id="guSelect">
+              <option value="전체">부산 전체</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="dongSelect">동 (Dong)</label>
+            <select id="dongSelect" disabled>
+              <option value="전체">전체 동</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="guQuickChips" class="chip-scroll" aria-label="빠른 구 선택"></div>
+      </section>
+
+      <!-- Anti-Hype Reverse Filters -->
+      <section class="panel-section filter-section">
+        <div class="section-header">
+          <h2>안 유명한 찐맛집 조건</h2>
+          <span class="formula-hint" title="리뷰 수가 적고 최근 긍정률이 높을수록 찐지수가 올라갑니다">역필터링 ON</span>
+        </div>
+
+        <div class="slider-card">
+          <div class="slider-top">
+            <label for="maxReviewsSlider">네이버 블로그 검색량 상한 <span class="muted">(유명세 컷오프)</span></label>
+            <strong id="maxReviewsValue" class="accent-val">300개+ (전체)</strong>
+          </div>
+          <input id="maxReviewsSlider" type="range" min="30" max="300" step="10" value="300" />
+          <div class="slider-ticks">
+            <span>30개 (극소수)</span>
+            <span>100개</span>
+            <span>200개</span>
+            <span>300개 (전체)</span>
+          </div>
+          <p class="metric-def-note">
+            ⓘ <strong>블로그 검색량</strong>: 네이버 블로그에서 <em>"가게명 + 부산"</em>으로 검색되는 총 글 수입니다. (네이버 지도 <strong>방문자·영수증 리뷰</strong>와는 기준이 다릅니다.)
+          </p>
+        </div>
+
+        <div class="mini-filter-row">
+          <div class="pill-group" role="group" aria-label="최근 6개월 블로그 글 상한">
+            <button class="pill-btn active" data-max-6m="999">6개월 전체</button>
+            <button class="pill-btn" data-max-6m="10">6개월 10건↓</button>
+            <button class="pill-btn" data-max-6m="5">6개월 5건↓ (극소수)</button>
+          </div>
+        </div>
+
+        <div class="mini-filter-row">
+          <div class="pill-group" role="group" aria-label="최근 긍정 리뷰율">
+            <button class="pill-btn active" data-min-pos="0">긍정률 전체</button>
+            <button class="pill-btn" data-min-pos="93">최근 93%+</button>
+            <button class="pill-btn" data-min-pos="96">최근 96%+</button>
+          </div>
+        </div>
+
+        <div id="categoryChips" class="chip-scroll category-chips" aria-label="음식 카테고리"></div>
+      </section>
+
+      <!-- Prototype Demo Notice -->
+      <div id="demoNotice" class="demo-notice">
+        <div class="demo-notice-text">
+          <strong>초안 데모 DB (부산 22곳)</strong> — 현재 목록은 구조 확인용 샘플입니다. 실제 유튜브·네이버 연동 구조는 <a href="how_it_works.html" style="color:inherit;font-weight:800;">데이터 출처 안내</a>에서 확인하세요!
+        </div>
+        <button id="closeNoticeBtn" class="notice-close" aria-label="안내 닫기">&times;</button>
+      </div>
+
+      <!-- Result Bar & Sort -->
+      <div class="results-bar">
+        <span id="resultCountText" class="result-count"><strong>0</strong>곳 발견</span>
+        <select id="sortSelect" class="sort-select" aria-label="정렬 기준">
+          <option value="score">숨은 찐지수 높은순</option>
+          <option value="bookmarksDesc">찜 많은 순 (유저 인기순)</option>
+          <option value="reviewsAsc">리뷰 적은 순 (덜 유명한 순)</option>
+          <option value="recentPos">최근 긍정률 높은순</option>
+          <option value="ytRecent">유튜브 최근 발굴순</option>
+        </select>
+      </div>
+
+      <!-- Restaurant Card List -->
+      <div id="restaurantList" class="restaurant-list"></div>
+    </aside>
+
+    <!-- Right Interactive Map Area -->
+    <section id="mapPanel" class="map-area">
+      <div id="map"></div>
+
+      <!-- Map Floating Controls -->
+      <div class="map-floating-top">
+        <button id="resetMapViewBtn" class="map-pill-btn">
+          <span>부산 전체 보기</span>
+        </button>
+        <div class="map-legend">
+          <span class="legend-item"><i class="dot tier-s"></i>90+ 극비</span>
+          <span class="legend-item"><i class="dot tier-a"></i>80+ 숨은강자</span>
+          <span class="legend-item"><i class="dot tier-grad"></i>🏆 유명해짐(졸업)</span>
+        </div>
+      </div>
+
+      <!-- Pick Location Banner (shown when picking coordinates for new submission) -->
+      <div id="pickLocationBanner" class="pick-banner hidden">
+        <span>지도에서 새 맛집의 정확한 위치를 클릭하세요.</span>
+        <button id="cancelPickBtn" class="btn-small-ghost">취소</button>
+      </div>
+
+      <!-- Floating Detail Drawer -->
+      <article id="detailDrawer" class="detail-drawer hidden" aria-live="polite">
+        <div class="drawer-header">
+          <div class="drawer-badges" id="drawerBadges"></div>
+          <div class="drawer-header-actions">
+            <button id="drawerBookmarkBtn" class="icon-circle-btn" title="찜하기">♡</button>
+            <button id="closeDrawerBtn" class="icon-circle-btn" aria-label="닫기">&times;</button>
+          </div>
+        </div>
+
+        <div class="drawer-body">
+          <!-- Representative Hero Photo -->
+          <div id="drawerCoverWrap" class="drawer-cover-wrap">
+            <img id="drawerCoverImg" class="drawer-cover-img" alt="대표 사진" />
+            <span id="drawerSourcePill" class="drawer-source-pill">유튜브×네이버</span>
+            <span id="drawerLikePill" class="drawer-like-pill">♥ 찜 0</span>
+          </div>
+
+          <h2 id="drawerName" class="drawer-title"></h2>
+          <div id="drawerLifecycleBanner" class="lifecycle-banner hidden"></div>
+          <p id="drawerMenu" class="drawer-menu"></p>
+          <p id="drawerAddress" class="drawer-address"></p>
+
+          <!-- Hidden Gem Score Breakdown -->
+          <div class="score-panel">
+            <div class="score-total">
+              <span class="score-label">숨은 찐지수</span>
+              <strong id="drawerScore" class="score-number">95</strong>
+            </div>
+            <div class="score-metrics">
+              <div class="metric-item">
+                <span id="drawerCountLabel" title="네이버 블로그에 가게명+부산으로 검색되는 총 글 수 (방문자·영수증 리뷰와 다름)">블로그 검색량 ⓘ</span>
+                <strong id="drawerNaverCount">38건</strong>
+              </div>
+              <div class="metric-item">
+                <span>최근 긍정률</span>
+                <strong id="drawerPositiveRate" class="text-emerald">97%</strong>
+              </div>
+              <div class="metric-item">
+                <span>구글 / 유튜브</span>
+                <strong id="drawerYtViews">1.1만</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Curator Note -->
+          <div class="note-box">
+            <div class="note-label">발굴 포인트</div>
+            <p id="drawerNote"></p>
+            <p class="drawer-metric-def">※ 블로그 검색량은 네이버 블로그 전체 검색 결과 수이며, 네이버 지도 방문자(영수증) 리뷰 수와는 다를 수 있습니다.</p>
+          </div>
+
+          <!-- Basic Info -->
+          <div class="info-grid">
+            <div><span>가격대</span><strong id="drawerPrice"></strong></div>
+            <div><span>영업시간</span><strong id="drawerHours"></strong></div>
+          </div>
+
+          <!-- YouTube Discovery Source -->
+          <div id="drawerYtCard" class="source-card yt-card">
+            <div class="source-header">
+              <span class="yt-badge">YouTube 출처</span>
+              <span id="drawerYtMeta" class="source-meta"></span>
+            </div>
+            <p id="drawerYtTitle" class="yt-title"></p>
+            <a id="drawerYtLink" class="external-link" target="_blank" rel="noopener noreferrer">
+              유튜브에서 이 집 영상 찾아보기 ↗
+            </a>
+          </div>
+
+          <!-- Recent Naver Positive Reviews -->
+          <div class="reviews-box">
+            <div class="reviews-header">
+              <h3 id="drawerReviewsTitle">최근 네이버 긍정 리뷰 요약</h3>
+              <span id="drawerRecent30d" class="recent-pill">최근 30일 +6건</span>
+            </div>
+            <div id="drawerReviewsList" class="reviews-list"></div>
+          </div>
+
+          <!-- Direct Verification Buttons -->
+          <div class="verify-actions three-col">
+            <a id="drawerNaverMapBtn" class="btn-naver" target="_blank" rel="noopener noreferrer">
+              네이버 지도
+            </a>
+            <a id="drawerKakaoMapBtn" class="btn-kakao" target="_blank" rel="noopener noreferrer">
+              카카오맵
+            </a>
+            <a id="drawerGoogleMapBtn" class="btn-google" target="_blank" rel="noopener noreferrer">
+              구글 지도
+            </a>
+          </div>
+
+          <!-- Public User Report Controls (관리자에게 알림 제보 - 직접 데이터 변경 불가) -->
+          <div id="publicReportActions" class="curation-actions">
+            <button id="drawerReportFamousBtn" type="button" class="btn-curation-grad">
+              📢 유명해짐 제보 (관리자 알림)
+            </button>
+            <button id="drawerReportIssueBtn" type="button" class="btn-curation-hide">
+              🚫 폐업·오류 제보
+            </button>
+          </div>
+
+          <!-- Admin-Only Direct Controls (?admin=1 일 때만 표시) -->
+          <div class="curation-actions admin-only hidden">
+            <button id="drawerGraduateBtn" type="button" class="btn-curation-grad">
+              🏆 [관리자] 명예졸업 전환
+            </button>
+            <button id="drawerHideSpotBtn" type="button" class="btn-curation-hide">
+              ✕ [관리자] 즉시 제외
+            </button>
+          </div>
+
+          <button id="deleteUserSpotBtn" class="btn-danger-text hidden">내가 등록한 이 맛집 삭제</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Add / Submit Hidden Gem Modal -->
+  <div id="addModalOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="addModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="addModalTitle">숨은 부산 찐맛집 등록</h2>
+          <p class="modal-sub">유튜브에서 보고 네이버 최근 리뷰로 검증한 나만의 숨은 맛집을 지도에 올려보세요.</p>
+        </div>
+        <button id="closeAddModalBtn" class="icon-circle-btn" aria-label="닫기">&times;</button>
+      </div>
+
+      <form id="addSpotForm" class="modal-form">
+        <div class="form-row">
+          <div class="field-group">
+            <label for="formName">가게 이름 *</label>
+            <input id="formName" type="text" required placeholder="예: 초량 뒷골목 손국수" />
+          </div>
+          <div class="field-group">
+            <label for="formCategory">카테고리 *</label>
+            <select id="formCategory" required></select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field-group">
+            <label for="formGu">구 선택 *</label>
+            <select id="formGu" required></select>
+          </div>
+          <div class="field-group">
+            <label for="formDong">동 선택 *</label>
+            <select id="formDong" required></select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field-group">
+            <label for="formMenu">대표 메뉴 *</label>
+            <input id="formMenu" type="text" required placeholder="예: 멸치국수, 땡초김밥" />
+          </div>
+          <div class="field-group">
+            <label for="formPrice">가격대</label>
+            <input id="formPrice" type="text" placeholder="예: 7,000원 ~ 9,000원" />
+          </div>
+        </div>
+
+        <div class="form-row three-col">
+          <div class="field-group">
+            <label for="formReviewCount">네이버 리뷰 수 *</label>
+            <input id="formReviewCount" type="number" min="1" max="500" value="35" required />
+          </div>
+          <div class="field-group">
+            <label for="formPositiveRate">최근 긍정률 (%)</label>
+            <input id="formPositiveRate" type="number" min="50" max="100" value="95" required />
+          </div>
+          <div class="field-group">
+            <label for="formYtViews">유튜브 조회수</label>
+            <input id="formYtViews" type="number" min="100" step="100" value="12000" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field-group">
+            <label for="formYtChannel">발굴 유튜버 채널명</label>
+            <input id="formYtChannel" type="text" placeholder="예: 부산골목노포TV" />
+          </div>
+          <div class="field-group">
+            <label for="formAddress">상세 주소 / 위치 힌트</label>
+            <input id="formAddress" type="text" placeholder="예: 부산 동구 초량동 시장 안쪽" />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="formNote">추천 이유 / 최근 긍정 리뷰 메모 *</label>
+          <textarea id="formNote" rows="2" required placeholder="예: 리뷰는 30개뿐인데 최근 리뷰들이 전부 국물 깔끔하고 현지인 단골 많다고 극찬!"></textarea>
+        </div>
+
+        <div class="coord-picker-row">
+          <span id="pickedCoordStatus" class="coord-status">좌표: 선택한 동 중심 자동 배치</span>
+          <button type="button" id="pickOnMapBtn" class="btn-outline-sm">지도에서 위치 직접 찍기</button>
+        </div>
+        <input type="hidden" id="formLat" />
+        <input type="hidden" id="formLng" />
+
+        <div class="modal-footer">
+          <button type="button" id="cancelAddModalBtn" class="btn-outline">취소</button>
+          <button type="submit" class="btn-primary">지도에 바로 등록하기</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Bookmark Statistics Modal -->
+  <div id="statsModalOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="statsModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="statsModalTitle">📊 부산 숨은찐맛 찜 통계</h2>
+          <p class="modal-sub">사용자들이 가장 많이 찜한 숨은 맛집 랭킹과 부산 구별 인기 분포입니다.</p>
+        </div>
+        <button id="closeStatsModalBtn" class="icon-circle-btn" aria-label="닫기">&times;</button>
+      </div>
+      <div id="statsModalBody" class="stats-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Admin Report Inbox Modal (?admin=1 전용) -->
+  <div id="adminInboxOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="adminInboxTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="adminInboxTitle">🔔 관리자 제보함 (승인 대기)</h2>
+          <p class="modal-sub">사용자가 제보한 ‘유명해짐 / 폐업·오류’ 알림을 확인하고 직접 승인할 수 있습니다.</p>
+        </div>
+        <button id="closeAdminInboxBtn" class="icon-circle-btn" aria-label="닫기">&times;</button>
+      </div>
+      <div id="adminInboxBody" class="stats-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="data.js"></script>
+  <script src="collected_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
