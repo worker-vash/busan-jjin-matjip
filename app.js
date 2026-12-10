@@ -39,6 +39,31 @@ let markerLayer = null;
 let markersById = new Map();
 let toastTimer = null;
 let pendingMapView = null;
+let overlayHistoryDepth = 0;
+let suppressNextPopState = false;
+
+function pushOverlayHistory(kind) {
+  try {
+    history.pushState({ busanOverlay: kind }, "");
+    overlayHistoryDepth += 1;
+  } catch {}
+}
+
+function popOverlayHistoryIfNeeded(fromPopState) {
+  if (fromPopState) {
+    overlayHistoryDepth = Math.max(0, overlayHistoryDepth - 1);
+    return;
+  }
+  if (overlayHistoryDepth > 0) {
+    overlayHistoryDepth -= 1;
+    suppressNextPopState = true;
+    try {
+      history.back();
+    } catch {
+      suppressNextPopState = false;
+    }
+  }
+}
 
 // DOM Elements
 const els = {
@@ -946,17 +971,20 @@ function openDetailDrawer(spot) {
     els.deleteUserSpotBtn.classList.add("hidden");
   }
 
+  const wasHidden = els.detailDrawer.classList.contains("hidden");
   els.detailDrawer.classList.remove("hidden");
+  if (wasHidden) {
+    pushOverlayHistory("drawer");
+  }
 }
 
-function closeDetailDrawer() {
+function closeDetailDrawer(fromPopState = false) {
+  if (els.detailDrawer.classList.contains("hidden")) return;
   els.detailDrawer.classList.add("hidden");
   state.selectedSpotId = null;
   renderList();
   renderMarkers();
-  if (q && list.length > 0 && list.length <= 25) {
-    safeFitBounds(list);
-  }
+  popOverlayHistoryIfNeeded(fromPopState);
 }
 
 function toggleBookmark(id) {
@@ -1032,7 +1060,15 @@ function openAdminInboxModal() {
       )
       .join("");
   }
+  const wasHidden = els.adminInboxOverlay.classList.contains("hidden");
   els.adminInboxOverlay.classList.remove("hidden");
+  if (wasHidden) pushOverlayHistory("adminInbox");
+}
+
+function closeAdminInboxModal(fromPopState = false) {
+  if (!els.adminInboxOverlay || els.adminInboxOverlay.classList.contains("hidden")) return;
+  els.adminInboxOverlay.classList.add("hidden");
+  popOverlayHistoryIfNeeded(fromPopState);
 }
 
 // Render Bookmark Statistics Modal
@@ -1104,7 +1140,15 @@ function openStatsModal() {
     </div>
   `;
 
+  const wasHidden = els.statsModalOverlay.classList.contains("hidden");
   els.statsModalOverlay.classList.remove("hidden");
+  if (wasHidden) pushOverlayHistory("statsModal");
+}
+
+function closeStatsModal(fromPopState = false) {
+  if (els.statsModalOverlay.classList.contains("hidden")) return;
+  els.statsModalOverlay.classList.add("hidden");
+  popOverlayHistoryIfNeeded(fromPopState);
 }
 
 function resetAllFilters() {
@@ -1152,12 +1196,16 @@ function resetAllFilters() {
 
 // Modal & Pick-on-Map flow
 function openAddModal() {
+  const wasHidden = els.addModalOverlay.classList.contains("hidden");
   els.addModalOverlay.classList.remove("hidden");
+  if (wasHidden) pushOverlayHistory("addModal");
 }
 
-function closeAddModal() {
+function closeAddModal(fromPopState = false) {
+  const wasOpen = !els.addModalOverlay.classList.contains("hidden");
   els.addModalOverlay.classList.add("hidden");
   exitPickLocationMode(false);
+  if (wasOpen) popOverlayHistoryIfNeeded(fromPopState);
 }
 
 function enterPickLocationMode() {
@@ -1273,12 +1321,12 @@ function bindEvents() {
 
   // Bookmark stats modal
   els.openStatsModalBtn.addEventListener("click", openStatsModal);
-  els.closeStatsModalBtn.addEventListener("click", () => els.statsModalOverlay.classList.add("hidden"));
+  els.closeStatsModalBtn.addEventListener("click", () => closeStatsModal(false));
   els.statsModalOverlay.addEventListener("click", (e) => {
-    if (e.target === els.statsModalOverlay) els.statsModalOverlay.classList.add("hidden");
+    if (e.target === els.statsModalOverlay) closeStatsModal(false);
     const jump = e.target.closest(".top-like-item[data-jump-id]");
     if (jump) {
-      els.statsModalOverlay.classList.add("hidden");
+      closeStatsModal(false);
       selectSpot(jump.dataset.jumpId, { panToMap: true, scrollCard: true });
     }
   });
@@ -1397,7 +1445,7 @@ function bindEvents() {
   });
 
   // Drawer actions
-  els.closeDrawerBtn.addEventListener("click", closeDetailDrawer);
+  els.closeDrawerBtn.addEventListener("click", () => closeDetailDrawer(false));
   if (els.drawerShowOnMapBtn) {
     els.drawerShowOnMapBtn.addEventListener("click", () => {
       const id = els.drawerShowOnMapBtn.dataset.id;
@@ -1417,11 +1465,11 @@ function bindEvents() {
     els.openAdminInboxBtn.addEventListener("click", openAdminInboxModal);
   }
   if (els.closeAdminInboxBtn) {
-    els.closeAdminInboxBtn.addEventListener("click", () => els.adminInboxOverlay.classList.add("hidden"));
+    els.closeAdminInboxBtn.addEventListener("click", () => closeAdminInboxModal(false));
   }
   if (els.adminInboxOverlay) {
     els.adminInboxOverlay.addEventListener("click", (e) => {
-      if (e.target === els.adminInboxOverlay) els.adminInboxOverlay.classList.add("hidden");
+      if (e.target === els.adminInboxOverlay) closeAdminInboxModal(false);
       const btn = e.target.closest("button[data-admin-act]");
       if (!btn) return;
       const { adminAct, rid, sid } = btn.dataset;
@@ -1492,10 +1540,10 @@ function bindEvents() {
 
   // Modal controls
   els.openAddModalBtn.addEventListener("click", openAddModal);
-  els.closeAddModalBtn.addEventListener("click", closeAddModal);
-  els.cancelAddModalBtn.addEventListener("click", closeAddModal);
+  els.closeAddModalBtn.addEventListener("click", () => closeAddModal(false));
+  els.cancelAddModalBtn.addEventListener("click", () => closeAddModal(false));
   els.addModalOverlay.addEventListener("click", (e) => {
-    if (e.target === els.addModalOverlay) closeAddModal();
+    if (e.target === els.addModalOverlay) closeAddModal(false);
   });
   els.formGu.addEventListener("change", (e) => {
     updateFormDongOptions(e.target.value);
@@ -1513,6 +1561,23 @@ function bindEvents() {
       els.toggleMobileFiltersBtn.setAttribute("aria-expanded", String(!collapsed));
     });
   }
+
+  // Mobile/Browser Back button (뒤로가기 -> 열린 세부창/모달부터 닫기, 다시 뒤로가기 시 페이지 이탈)
+  window.addEventListener("popstate", () => {
+    if (suppressNextPopState) {
+      suppressNextPopState = false;
+      return;
+    }
+    if (!els.addModalOverlay.classList.contains("hidden")) {
+      closeAddModal(true);
+    } else if (!els.statsModalOverlay.classList.contains("hidden")) {
+      closeStatsModal(true);
+    } else if (els.adminInboxOverlay && !els.adminInboxOverlay.classList.contains("hidden")) {
+      closeAdminInboxModal(true);
+    } else if (!els.detailDrawer.classList.contains("hidden")) {
+      closeDetailDrawer(true);
+    }
+  });
 
   // Escape key closes drawer or modal
   document.addEventListener("keydown", (e) => {
