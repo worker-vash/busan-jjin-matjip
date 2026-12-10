@@ -11,9 +11,11 @@
 
   <!-- Pretendard Font -->
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <!-- Leaflet Map CSS -->
+  <!-- Leaflet Map CSS & MarkerCluster -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <!-- Top Navigation -->
@@ -111,6 +113,7 @@
         </div>
 
         <div id="guQuickChips" class="chip-scroll" aria-label="빠른 구 선택"></div>
+        <div id="categoryChips" class="chip-scroll category-chips" aria-label="음식 카테고리" style="margin-top:8px;"></div>
       </section>
 
       <!-- Anti-Hype Reverse Filters -->
@@ -153,12 +156,10 @@
         <div class="mini-filter-row">
           <div class="pill-group" role="group" aria-label="최근 긍정 리뷰율">
             <button class="pill-btn active" data-min-pos="0">긍정률 전체</button>
-            <button class="pill-btn" data-min-pos="93">최근 93%+</button>
-            <button class="pill-btn" data-min-pos="96">최근 96%+</button>
+            <button class="pill-btn" data-min-pos="90">최근 90%+</button>
+            <button class="pill-btn" data-min-pos="94">최근 94%+</button>
           </div>
         </div>
-
-        <div id="categoryChips" class="chip-scroll category-chips" aria-label="음식 카테고리"></div>
         </div>
       </section>
 
@@ -184,6 +185,11 @@
 
       <!-- Restaurant Card List -->
       <div id="restaurantList" class="restaurant-list"></div>
+
+      <!-- Fixed DB Info Footer -->
+      <footer id="sidebarFooter" class="sidebar-footer">
+        <div id="footerDbMeta">부산 숨은찐맛 · 찐지수는 희소성과 최근 평점·긍정도를 종합한 자체 지표입니다.</div>
+      </footer>
     </aside>
 
     <!-- Right Interactive Map Area -->
@@ -207,16 +213,18 @@
         <span>지도에서 새 맛집의 정확한 위치를 클릭하세요.</span>
         <button id="cancelPickBtn" class="btn-small-ghost">취소</button>
       </div>
+    </section>
 
-      <!-- Floating Detail Drawer -->
-      <article id="detailDrawer" class="detail-drawer hidden" aria-live="polite">
-        <div class="drawer-header">
-          <div class="drawer-badges" id="drawerBadges"></div>
-          <div class="drawer-header-actions">
-            <button id="drawerBookmarkBtn" class="icon-circle-btn" title="찜하기">♡</button>
-            <button id="closeDrawerBtn" class="icon-circle-btn" aria-label="닫기">&times;</button>
-          </div>
+    <!-- Floating Detail Drawer (workspace 직속으로 배치해 모바일 목록/지도 어디서든 즉시 열림) -->
+    <article id="detailDrawer" class="detail-drawer hidden" aria-live="polite">
+      <div class="drawer-header">
+        <div class="drawer-badges" id="drawerBadges"></div>
+        <div class="drawer-header-actions">
+          <button id="drawerShowOnMapBtn" class="btn-outline-sm mobile-only-inline" title="지도에서 위치 보기">📍 지도</button>
+          <button id="drawerBookmarkBtn" class="icon-circle-btn" title="찜하기">♡</button>
+          <button id="closeDrawerBtn" class="icon-circle-btn" aria-label="닫기">&times;</button>
         </div>
+      </div>
 
         <div class="drawer-body">
           <!-- Representative Hero Photo -->
@@ -323,7 +331,6 @@
           <button id="deleteUserSpotBtn" class="btn-danger-text hidden">내가 등록한 이 맛집 삭제</button>
         </div>
       </article>
-    </section>
   </main>
 
   <!-- Simple Spot Registration Request Modal (관리자 검토용 간단 등록 요청) -->
@@ -398,10 +405,11 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <!-- Leaflet JS -->
+  <!-- Leaflet JS & MarkerCluster -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="data.js?v=3"></script>
-  <script src="collected_data.js?v=3"></script>
-  <script src="app.js?v=3"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="data.js?v=4"></script>
+  <script src="collected_data.js?v=4"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

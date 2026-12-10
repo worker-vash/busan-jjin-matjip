@@ -115,31 +115,49 @@ const CATEGORIES = [
   "분식·기타"
 ];
 
-// 숨은 찐맛집 점수 계산 (리뷰 수가 적을수록 희소성 ↑, 최근 긍정률 높을수록 신뢰도 ↑, 유튜브 소형 발굴 가산점)
+// 숨은 찐맛집 점수 계산 (희소성 + 최근 긍정률/구글 평점 + 3중 발굴/조용함 종합, 변별력 보정)
 function calculateHiddenScore(item) {
-  // 1) 희소성 점수 (최대 45점): 네이버 리뷰 30개 이하면 만점, 300개 넘어가면 급감
-  let rarityScore = 45;
-  if (item.naverReviewCount <= 30) {
-    rarityScore = 45;
-  } else if (item.naverReviewCount <= 100) {
-    rarityScore = 45 - ((item.naverReviewCount - 30) / 70) * 10; // 35~45
-  } else if (item.naverReviewCount <= 250) {
-    rarityScore = 35 - ((item.naverReviewCount - 100) / 150) * 15; // 20~35
+  const nCnt = Math.max(0, Number(item.naverReviewCount || 0));
+  const pos = Math.max(70, Math.min(98, Number(item.recentPositiveRate || 85)));
+  const gRat = Number(item.googleRating || 0);
+  const gCnt = Number(item.googleReviewCount || 0);
+  const m6m = Number(item.recentReviewCount6m || 0);
+  const hasYt = Boolean(item.youtubeVideoUrl || item.youtubeChannel || item.sourceType === "combo");
+
+  // 1) 희소성 점수 (최대 40점): 연속 곡선으로 동점 최소화
+  let rarityScore = 40;
+  if (nCnt <= 20) {
+    rarityScore = 40 - (nCnt / 20) * 3; // 37~40
+  } else if (nCnt <= 100) {
+    rarityScore = 37 - ((nCnt - 20) / 80) * 11; // 26~37
+  } else if (nCnt <= 250) {
+    rarityScore = 26 - ((nCnt - 100) / 150) * 13; // 13~26
   } else {
-    rarityScore = Math.max(5, 20 - ((item.naverReviewCount - 250) / 250) * 15);
+    rarityScore = Math.max(5, 13 - ((nCnt - 250) / 150) * 8);
   }
 
-  // 2) 최근 긍정 리뷰 점수 (최대 40점)
-  const sentimentScore = Math.max(0, Math.min(40, ((item.recentPositiveRate - 70) / 30) * 40));
+  // 2) 품질·긍정률 점수 (최대 40점): 긍정률 + 구글 실제 평점 가중
+  const sentimentPart = Math.max(0, Math.min(30, ((pos - 72) / 26) * 30));
+  const googlePart = gRat >= 4.1
+    ? 4 + ((Math.min(gRat, 5.0) - 4.1) / 0.9) * 6 // 4~10점
+    : 3; // 구글 미등록 로컬 노포 기본 3점
 
-  // 3) 유튜브 틈새 발굴 보너스 (최대 15점): 조회수 5만 이하의 아직 안 터진 영상일수록 가산점
-  let ytScore = 10;
-  if (item.youtubeViews <= 15000) ytScore = 15;
-  else if (item.youtubeViews <= 50000) ytScore = 13;
-  else if (item.youtubeViews <= 150000) ytScore = 10;
-  else ytScore = 7;
+  // 3) 발굴·조용함 보너스 (최대 18점): 유튜브 3중 발굴 + 최근 6개월 조용함
+  let bonus = 0;
+  if (hasYt) {
+    const ytViews = Number(item.youtubeViews || 0);
+    if (ytViews > 0 && ytViews <= 30000) bonus += 12;
+    else if (ytViews <= 120000) bonus += 10;
+    else bonus += 8;
+  } else if (gRat >= 4.4 && gCnt >= 5) {
+    bonus += 6;
+  } else {
+    bonus += 3;
+  }
+  // 최근 6개월 조용함 가산점 (0~6점)
+  bonus += Math.max(0, 6 - Math.floor(m6m / 2));
 
-  return Math.round(rarityScore + sentimentScore + ytScore);
+  return Math.max(40, Math.min(98, Math.round(rarityScore + sentimentPart + googlePart + bonus)));
 }
 
 const SAMPLE_RESTAURANTS = [

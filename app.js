@@ -30,13 +30,15 @@ const state = {
   adminReports: [],
   likeCounts: {},
   selectedSpotId: null,
-  pickingLocation: false
+  pickingLocation: false,
+  visibleLimit: 40
 };
 
 let map = null;
 let markerLayer = null;
 let markersById = new Map();
 let toastTimer = null;
+let pendingMapView = null;
 
 // DOM Elements
 const els = {
@@ -81,6 +83,7 @@ const els = {
   resultCountText: document.getElementById("resultCountText"),
   sortSelect: document.getElementById("sortSelect"),
   restaurantList: document.getElementById("restaurantList"),
+  footerDbMeta: document.getElementById("footerDbMeta"),
 
   resetMapViewBtn: document.getElementById("resetMapViewBtn"),
   pickLocationBanner: document.getElementById("pickLocationBanner"),
@@ -88,6 +91,7 @@ const els = {
 
   detailDrawer: document.getElementById("detailDrawer"),
   drawerBadges: document.getElementById("drawerBadges"),
+  drawerShowOnMapBtn: document.getElementById("drawerShowOnMapBtn"),
   drawerBookmarkBtn: document.getElementById("drawerBookmarkBtn"),
   closeDrawerBtn: document.getElementById("closeDrawerBtn"),
   drawerCoverWrap: document.getElementById("drawerCoverWrap"),
@@ -277,6 +281,9 @@ function loadStoredData() {
     els.demoNotice.style.background = "#eaf6f1";
     els.demoNotice.style.borderColor = "#a7dfca";
     els.demoNotice.style.color = "#0f5132";
+    if (els.footerDbMeta) {
+      els.footerDbMeta.textContent = `DB 갱신: ${m.updatedAt} · 총 ${m.passedCount}곳 · 찐지수는 희소성·최근 평점·긍정도를 종합한 자체 지표입니다.`;
+    }
   }
 
   const combined = [...userSpots, ...baseSpots].map((spot) => ({
@@ -341,7 +348,14 @@ function initMap() {
     maxZoom: 20
   }).addTo(map);
 
-  markerLayer = L.layerGroup().addTo(map);
+  markerLayer = typeof L.markerClusterGroup === "function"
+    ? L.markerClusterGroup({
+        maxClusterRadius: 48,
+        showCoverageOnHover: false,
+        spiderfyOnMaxZoom: true,
+        disableClusteringAtZoom: 16
+      }).addTo(map)
+    : L.layerGroup().addTo(map);
 
   map.on("click", (e) => {
     if (!state.pickingLocation) return;
@@ -402,22 +416,44 @@ function updateFormDongOptions(gu) {
   els.formDong.innerHTML = dongs.map((d) => `<option value="${d}">${d}</option>`).join("");
 }
 
+function safeFlyMap(center, zoom) {
+  if (!map || !center) return;
+  const mapEl = document.getElementById("map");
+  const isVisible = mapEl && mapEl.offsetWidth > 0 && mapEl.offsetHeight > 0;
+  if (!isVisible) {
+    pendingMapView = { center, zoom };
+    return;
+  }
+  pendingMapView = null;
+  try {
+    map.flyTo(center, zoom, { duration: 0.55 });
+  } catch {
+    try {
+      map.setView(center, zoom);
+    } catch {}
+  }
+}
+
 function flyToRegion(gu, dong) {
   if (!map) return;
   if (gu !== "전체" && dong !== "전체" && BUSAN_DISTRICTS[gu]?.dongs[dong]) {
-    map.flyTo(BUSAN_DISTRICTS[gu].dongs[dong], 15, { duration: 0.65 });
+    safeFlyMap(BUSAN_DISTRICTS[gu].dongs[dong], 15);
   } else if (BUSAN_DISTRICTS[gu]) {
-    map.flyTo(BUSAN_DISTRICTS[gu].center, BUSAN_DISTRICTS[gu].zoom, { duration: 0.65 });
+    safeFlyMap(BUSAN_DISTRICTS[gu].center, BUSAN_DISTRICTS[gu].zoom);
   }
 }
 
 // Filtering & Sorting
 function applyFilters() {
+  state.visibleLimit = 40;
   const q = state.searchQuery.trim().toLowerCase();
 
   let list = state.allSpots.filter((spot) => {
     if (state.hiddenIds.has(spot.id)) return false;
-    if (state.standaloneOnly && /(?:\s|[가-힣0-9])(?:직영점|분점|호점|\S+점)$/.test(spot.name) && !/본점$/.test(spot.name)) {
+    if (
+      state.standaloneOnly &&
+      (spot.isMultiBranch || (/(?:\s|[가-힣0-9])(?:직영점|분점|호점|\S+점)$/.test(spot.name) && !/본점$/.test(spot.name)))
+    ) {
       return false;
     }
     const isGrad = spot.status === "graduated";
@@ -491,7 +527,8 @@ function renderList() {
     return;
   }
 
-  els.restaurantList.innerHTML = state.filteredSpots
+  const visibleSpots = state.filteredSpots.slice(0, state.visibleLimit);
+  const cardsHtml = visibleSpots
     .map((spot) => {
       const tier = getTierClass(spot.hiddenScore);
       const isSaved = state.bookmarks.has(spot.id);
@@ -548,6 +585,13 @@ function renderList() {
       `;
     })
     .join("");
+
+  const remaining = state.filteredSpots.length - visibleSpots.length;
+  const loadMoreHtml = remaining > 0
+    ? `<button type="button" id="loadMoreBtn" class="load-more-btn">더 보기 (${visibleSpots.length} / ${state.filteredSpots.length}곳)</button>`
+    : "";
+
+  els.restaurantList.innerHTML = cardsHtml + loadMoreHtml;
 }
 
 // Render Map Markers
@@ -591,24 +635,19 @@ function selectSpot(id, options = { panToMap: true, scrollCard: false }) {
   if (!spot) return;
 
   state.selectedSpotId = id;
+  openDetailDrawer(spot);
   renderList();
   renderMarkers();
 
   if (options.panToMap && map) {
-    map.flyTo([spot.lat, spot.lng], Math.max(map.getZoom(), 15), { duration: 0.55 });
+    const targetZoom = Math.max(map.getZoom ? map.getZoom() : 15, 15);
+    safeFlyMap([spot.lat, spot.lng], targetZoom);
   }
 
   if (options.scrollCard) {
     const cardEl = els.restaurantList.querySelector(`.spot-card[data-id="${id}"]`);
     if (cardEl) cardEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
-
-  // On mobile, switch to map view when selecting from list so user sees pin + detail sheet
-  if (window.innerWidth <= 900 && options.panToMap) {
-    setMobileView("map");
-  }
-
-  openDetailDrawer(spot);
 }
 
 function openDetailDrawer(spot) {
@@ -737,9 +776,15 @@ function openDetailDrawer(spot) {
     )
     .join("");
 
-  els.drawerNaverMapBtn.href = `https://map.naver.com/p/search/${queryTerm}`;
+  const isMobileDevice = window.innerWidth <= 900 || /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent);
+  els.drawerNaverMapBtn.href = isMobileDevice
+    ? `https://m.map.naver.com/search2/search.naver?query=${queryTerm}`
+    : `https://map.naver.com/p/search/${queryTerm}`;
   els.drawerKakaoMapBtn.href = `https://map.kakao.com/?q=${queryTerm}`;
   els.drawerGoogleMapBtn.href = spot.googleMapsUri || `https://www.google.com/maps/search/?api=1&query=${queryTerm}`;
+  if (els.drawerShowOnMapBtn) {
+    els.drawerShowOnMapBtn.dataset.id = spot.id;
+  }
 
   els.drawerReportFamousBtn.dataset.id = spot.id;
   els.drawerReportIssueBtn.dataset.id = spot.id;
@@ -954,8 +999,8 @@ function resetAllFilters() {
     p.classList.toggle("active", p.dataset.minPos === "0");
   });
 
-  flyToRegion("전체", "전체");
   applyFilters();
+  flyToRegion("전체", "전체");
 }
 
 // Modal & Pick-on-Map flow
@@ -1021,7 +1066,16 @@ function setMobileView(mode) {
   els.mobileListTab.classList.toggle("active", !isMap);
   els.mobileMapTab.classList.toggle("active", isMap);
   if (isMap && map) {
-    setTimeout(() => map.invalidateSize(), 60);
+    setTimeout(() => {
+      map.invalidateSize();
+      if (pendingMapView) {
+        const { center, zoom } = pendingMapView;
+        pendingMapView = null;
+        try {
+          map.setView(center, zoom, { animate: false });
+        } catch {}
+      }
+    }, 60);
   }
 }
 
@@ -1089,15 +1143,15 @@ function bindEvents() {
     document.querySelectorAll("#guQuickChips .chip").forEach((c) => {
       c.classList.toggle("active", c.dataset.gu === gu);
     });
-    flyToRegion(gu, "전체");
     applyFilters();
+    flyToRegion(gu, "전체");
   });
 
   // Dong select
   els.dongSelect.addEventListener("change", (e) => {
     state.selectedDong = e.target.value;
-    flyToRegion(state.selectedGu, state.selectedDong);
     applyFilters();
+    flyToRegion(state.selectedGu, state.selectedDong);
   });
 
   // Quick Gu chips
@@ -1111,8 +1165,8 @@ function bindEvents() {
     document.querySelectorAll("#guQuickChips .chip").forEach((c) => {
       c.classList.toggle("active", c === chip);
     });
-    flyToRegion(gu, "전체");
     applyFilters();
+    flyToRegion(gu, "전체");
   });
 
   // Max reviews slider
@@ -1168,6 +1222,12 @@ function bindEvents() {
 
   // Card list click delegation
   els.restaurantList.addEventListener("click", (e) => {
+    const loadMore = e.target.closest("#loadMoreBtn");
+    if (loadMore) {
+      state.visibleLimit += 40;
+      renderList();
+      return;
+    }
     const heart = e.target.closest(".card-heart");
     if (heart) {
       e.stopPropagation();
@@ -1182,6 +1242,15 @@ function bindEvents() {
 
   // Drawer actions
   els.closeDrawerBtn.addEventListener("click", closeDetailDrawer);
+  if (els.drawerShowOnMapBtn) {
+    els.drawerShowOnMapBtn.addEventListener("click", () => {
+      const id = els.drawerShowOnMapBtn.dataset.id;
+      const spot = state.allSpots.find((s) => s.id === id);
+      if (!spot) return;
+      pendingMapView = { center: [spot.lat, spot.lng], zoom: 16 };
+      setMobileView("map");
+    });
+  }
   els.drawerReportFamousBtn.addEventListener("click", () => {
     submitPublicReport(els.drawerReportFamousBtn.dataset.id, "famous");
   });
