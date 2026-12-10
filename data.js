@@ -136,11 +136,13 @@ function calculateHiddenScore(item) {
     rarityScore = Math.max(5, 13 - ((nCnt - 250) / 150) * 8);
   }
 
-  // 2) 품질·긍정률 점수 (최대 40점): 긍정률 + 구글 실제 평점 가중
+  // 2) 품질·긍정률 점수 (최대 40점): 긍정률 + 구글 실제 평점 가중 (리뷰 1~2개는 보수 반영)
   const sentimentPart = Math.max(0, Math.min(30, ((pos - 72) / 26) * 30));
-  const googlePart = gRat >= 4.1
+  const googlePart = gRat >= 4.1 && gCnt >= 3
     ? 4 + ((Math.min(gRat, 5.0) - 4.1) / 0.9) * 6 // 4~10점
-    : 3; // 구글 미등록 로컬 노포 기본 3점
+    : gRat >= 4.1 && gCnt >= 1
+      ? 3 + ((Math.min(gRat, 5.0) - 4.1) / 0.9) * 2 // 리뷰 1~2개: 3~5점 보수 반영
+      : 3; // 구글 미등록 로컬 노포 기본 3점
 
   // 3) 발굴·조용함 보너스 (최대 18점): 유튜브 3중 발굴 + 최근 6개월 조용함
   let bonus = 0;

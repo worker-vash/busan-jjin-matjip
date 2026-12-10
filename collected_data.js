@@ -1,5 +1,5 @@
 // 자동 수집된 부산 숨은 찐맛집 DB (3트랙: 3중조합 + 네이버단독 + 구글단독)
-window.AUTO_COLLECTED_META = {"updatedAt": "2026-12-10 00:45:02", "scannedVideos": 500, "rejectedFamousCount": 7387, "comboCount": 17, "naverOnlyCount": 994, "googleOnlyCount": 4, "graduatedCount": 0, "minRating": 4.1, "passedCount": 1015};
+window.AUTO_COLLECTED_META = {"updatedAt": "2026-12-10 00:45:02", "scannedVideos": 500, "rejectedFamousCount": 7387, "comboCount": 17, "naverOnlyCount": 993, "googleOnlyCount": 4, "graduatedCount": 0, "minRating": 4.1, "passedCount": 1014};
 window.AUTO_COLLECTED_RESTAURANTS = [
   {
     "id": "yt-3a82003b",
@@ -17,14 +17,14 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "openHours": "방문 전 네이버 지도 확인",
     "naverReviewCount": 110,
     "naverRating": 4.88,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 2,
     "youtubeChannel": "술맛여행놈",
     "youtubeVideoTitle": "3년 동안 직접 먹어본 부산 맛집 20곳, 다시 가고 싶은 곳만 모았습니다 (통합본)",
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=y6dxcky86Q0",
     "youtubeViews": 151978,
     "youtubeDate": "2026-10-15",
-    "curatorNote": "유튜브(술맛여행놈) 발굴 · 네이버 블로그 검색량 110건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "유튜브(술맛여행놈) 발굴 · 네이버 블로그 검색량 110건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-23",
@@ -61,14 +61,14 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "openHours": "방문 전 네이버 지도 확인",
     "naverReviewCount": 130,
     "naverRating": 4.88,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "youtubeChannel": "슬아투니 seulatuni",
     "youtubeVideoTitle": "위치는 부산 온천천 카페거리에 있는 ‘부부정’ 입니다!! #온천천맛집 #동래맛집 #안락동맛집 #부산현지인맛집 #부산맛집",
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=gYa6YtqhXhc",
     "youtubeViews": 42345,
     "youtubeDate": "2026-09-24",
-    "curatorNote": "유튜브(슬아투니 seulatuni) 발굴 · 네이버 블로그 검색량 130건(긍정 88%) · 구글 ★4.3(58개)",
+    "curatorNote": "유튜브(슬아투니 seulatuni) 발굴 · 네이버 블로그 검색량 130건(긍정 87%) · 구글 ★4.3(58개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -79,16 +79,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "맛은 평범했는데 먹고 나니 속이 편합니다.\n카레가 자극적이지 않고 순해서 잘 먹었어요. 임산부라 조미료 먹고나면 혀에 쓴맛이 남는데\n여긴 그런게 전혀 없어서 좋아요! 배추김치 중국산이냐고 남편이 물어보니 집에서 ...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-17",
-        "text": "귀요미 아가 보러 동래 나들이 울지도 않고 어찌나 순하던지 먹는 사람은 2명인데... 부산 광안리 불꽃축제는 못갔지만 마산에서 불꽃축제 대리만족하기...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-17",
-        "text": "양은 딱 시판우동면 1개정도 돼요 찾아서 먹을정도는 아닌데 온천천 지나다 가볍게 한끼 먹을 수 있는 분식집으로 생각하시면 좋아요",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -170,7 +160,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "googleReviewCount": 106,
     "googleRating": 4.3,
     "googleMapsUri": "https://maps.google.com/?cid=16064463254889140073&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
@@ -192,11 +182,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-10-17",
         "text": "맛집 현지인 맛집 맛집 맛집 오늘 소개드릴 곳은 부산 영도 현지인 맛집 엉터리식당 입니다. 흰여울 문화마을 근처로 근처 멍텅구리 집과 가성비 맛집으로 유명한...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-16",
-        "text": "naver.com/eunhee2085/224344203800 \"\" ...",
         "tag": "최근긍정"
       }
     ],
@@ -225,7 +210,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "googleReviewCount": 36,
     "googleRating": 4.6,
     "googleMapsUri": "https://maps.google.com/?cid=16086684683440517332&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 3,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
@@ -330,7 +315,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "googleReviewCount": 19,
     "googleRating": 4.3,
     "googleMapsUri": "https://maps.google.com/?cid=1612443341550348648&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
@@ -348,11 +333,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "달기약수로 만들었다는 오리요리집인데 가정집처럼 보이며 주변도 조용함. 맛이 특별하진 않고 무난하며 25명이하의 가족모임에 적절할 것으로 보여짐",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-07",
-        "text": "곳 \"온거짜리\" 리뷰도 거의 없는 찐 동네맛집인데 어떤지 한번 알아보도록하자 위치 : 부산 동래구 충렬대로86번길 62 영업시간 : 정보없음 연락처 : 051-505-3228 주차유무 : X 네이버에 가게이...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -379,7 +359,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 33,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "섬마을훈태TV",
@@ -387,7 +367,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=s3Cvx6cwd00",
     "youtubeViews": 642852,
     "youtubeDate": "2026-11-18",
-    "curatorNote": "유튜브(섬마을훈태TV) 발굴 · 네이버 블로그 검색량 147건(긍정 92%) · 구글 ★4.6(33개)",
+    "curatorNote": "유튜브(섬마을훈태TV) 발굴 · 네이버 블로그 검색량 147건(긍정 91%) · 구글 ★4.6(33개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -398,11 +378,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2달 전",
         "text": "착한가격~ 맛도 좋아요~~",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "부산 부평깡통시장에서 줄 서서 먹는 전국 3대 떡볶이로 유명한 이가네 떡볶이~ 이거 한번 먹은 뒤론... 마산떡볶이맛집",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -429,7 +404,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "먹스타선장 맛고양",
@@ -437,7 +412,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=qYPjctO5oXY",
     "youtubeViews": 6213,
     "youtubeDate": "2026-09-29",
-    "curatorNote": "유튜브(먹스타선장 맛고양) 발굴 · 네이버 블로그 검색량 241건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "유튜브(먹스타선장 맛고양) 발굴 · 네이버 블로그 검색량 241건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-09",
@@ -468,7 +443,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 9,
     "youtubeChannel": "하지만알려줌",
@@ -476,7 +451,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=13T-ufI-L0I",
     "youtubeViews": 367384,
     "youtubeDate": "2026-11-15",
-    "curatorNote": "유튜브(하지만알려줌) 발굴 · 네이버 블로그 검색량 78건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "유튜브(하지만알려줌) 발굴 · 네이버 블로그 검색량 78건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -518,7 +493,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 28,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "junfrombusan",
@@ -526,7 +501,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=GS6E2MWOSJ0",
     "youtubeViews": 220939,
     "youtubeDate": "2026-02-15",
-    "curatorNote": "유튜브(junfrombusan) 발굴 · 네이버 블로그 검색량 169건(긍정 90%) · 구글 ★4.5(28개)",
+    "curatorNote": "유튜브(junfrombusan) 발굴 · 네이버 블로그 검색량 169건(긍정 89%) · 구글 ★4.5(28개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -573,7 +548,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 100,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "이키ikki",
@@ -581,7 +556,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=Fgv18YMqy-o",
     "youtubeViews": 212404,
     "youtubeDate": "2026-09-04",
-    "curatorNote": "유튜브(이키ikki) 발굴 · 네이버 블로그 검색량 298건(긍정 88%) · 구글 ★4.4(100개)",
+    "curatorNote": "유튜브(이키ikki) 발굴 · 네이버 블로그 검색량 298건(긍정 89%) · 구글 ★4.4(100개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -623,7 +598,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 12,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 11,
     "youtubeChannel": "퇴근후 김사장",
@@ -631,7 +606,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=HqYsPv0ihPo",
     "youtubeViews": 7358,
     "youtubeDate": "2026-09-29",
-    "curatorNote": "유튜브(퇴근후 김사장) 발굴 · 네이버 블로그 검색량 260건(긍정 93%) · 구글 ★4.7(12개)",
+    "curatorNote": "유튜브(퇴근후 김사장) 발굴 · 네이버 블로그 검색량 260건(긍정 92%) · 구글 ★4.7(12개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -678,7 +653,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 16,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "부산맛집 전국맛집 먹케이",
@@ -686,7 +661,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=K_TIzwFLIvI",
     "youtubeViews": 144470,
     "youtubeDate": "2026-11-07",
-    "curatorNote": "유튜브(부산맛집 전국맛집 먹케이) 발굴 · 네이버 블로그 검색량 26건(긍정 87%) · 구글 ★4.3(16개)",
+    "curatorNote": "유튜브(부산맛집 전국맛집 먹케이) 발굴 · 네이버 블로그 검색량 26건(긍정 86%) · 구글 ★4.3(16개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -697,11 +672,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "가성비 최곱니다\n가격저렴하고 맛은 최고입니다\n주거지가 가야 인데도 일부러 사상까지 가서 사가지고 옵니다\n후라이드 양념 한마리를 시키면 먼데서 왔다고 닭똥집도 서비스로 주시네요\n감사요\n세자매가 장사를 하시는데 다들 복...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "오랜만에 부산에 왔어. 기대하던 송헌집 기대만큼 맛있고요. 밑반찬도 하나하나 굿❤️ 쪼꼬맣게... 샀는데 우오아아아 여기 진짜 맛있어요...❣️ 통닭사고, 오돌족발도사고 떡볶이까지사와서...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -783,7 +753,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 289,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 12,
     "youtubeChannel": "하이갱스 higaengs",
@@ -791,7 +761,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=9-kW7evv1iY",
     "youtubeViews": 150288,
     "youtubeDate": "2026-08-06",
-    "curatorNote": "유튜브(하이갱스 higaengs) 발굴 · 네이버 블로그 검색량 256건(긍정 85%) · 구글 ★4.1(289개)",
+    "curatorNote": "유튜브(하이갱스 higaengs) 발굴 · 네이버 블로그 검색량 256건(긍정 83%) · 구글 ★4.1(289개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -802,11 +772,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "1. 평범한 밀면이지만\n2. 양도 적당하고\n3. 고기도 괜찮다.\n4. 비빔밀면 맛있음.\n5. 겨자통 바꿔야 할거 같은데..\n----------------\n6. 여전히 맛 있음.\n7. 겨자통 뚜껑 수시로 교체하는 듯!",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-04",
-        "text": "제 기억을 열심히 더듬어 보자면 약간 하단 오거리밀면이 떠오르는 맛이었어요 뭔가 익숙하면서도... 사상구밥집",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-19",
@@ -838,7 +803,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "하지만알려줌",
@@ -846,7 +811,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=0mL-frGSQYo",
     "youtubeViews": 189982,
     "youtubeDate": "2025-12-28",
-    "curatorNote": "유튜브(하지만알려줌) 발굴 · 네이버 블로그 검색량 253건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "유튜브(하지만알려줌) 발굴 · 네이버 블로그 검색량 253건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-08-10",
@@ -878,7 +843,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 97,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "핫플 알려주는 유람썬",
@@ -886,7 +851,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=Vav5ZdooivE",
     "youtubeViews": 6127,
     "youtubeDate": "2026-09-12",
-    "curatorNote": "유튜브(핫플 알려주는 유람썬) 발굴 · 네이버 블로그 검색량 89건(긍정 85%) · 구글 ★4.1(97개)",
+    "curatorNote": "유튜브(핫플 알려주는 유람썬) 발굴 · 네이버 블로그 검색량 89건(긍정 83%) · 구글 ★4.1(97개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -928,7 +893,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 117,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 9,
     "youtubeChannel": "슬아투니 seulatuni",
@@ -936,7 +901,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=rctvwl-KvrA",
     "youtubeViews": 121980,
     "youtubeDate": "2026-09-27",
-    "curatorNote": "유튜브(슬아투니 seulatuni) 발굴 · 네이버 블로그 검색량 190건(긍정 85%) · 구글 ★4.1(117개)",
+    "curatorNote": "유튜브(슬아투니 seulatuni) 발굴 · 네이버 블로그 검색량 190건(긍정 83%) · 구글 ★4.1(117개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -952,11 +917,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-10-23",
         "text": "「츄릅켠」에 나온 근처 맛집 복성만두 — 부산 영도구 · 분식 화목정따로국밥 — 부산 영도구 · 한식 호박터숯불촌 — 부산 영도구 · 갈비 완도대성돼지국밥 — 부산 영도구 · 한식 ■ 07....",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-10",
-        "text": "부둣가 냄새와 멀리보이는 부산타워 사장님 허리디스크 수술로 당분간 영업안한대요. 사장님이 나이가 있으신지.. 네이버 영업시간이 잘 안맞아 헛걸음하는 손님들이 많은 듯하다. 목적지를...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -983,7 +943,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 128,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "하는사람 er",
@@ -991,7 +951,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=GaHY9PEcZhQ",
     "youtubeViews": 14538,
     "youtubeDate": "2026-06-13",
-    "curatorNote": "유튜브(하는사람 er) 발굴 · 네이버 블로그 검색량 137건(긍정 85%) · 구글 ★4.1(128개)",
+    "curatorNote": "유튜브(하는사람 er) 발굴 · 네이버 블로그 검색량 137건(긍정 83%) · 구글 ★4.1(128개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -1033,7 +993,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -1041,7 +1001,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-10-26",
@@ -1078,7 +1038,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -1086,7 +1046,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 5건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 5건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -1178,7 +1138,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 34,
     "googleRating": 4.2,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -1186,7 +1146,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 17건(긍정 86%) · 구글 ★4.2(34개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 17건(긍정 85%) · 구글 ★4.2(34개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -1197,11 +1157,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "양념 듬뿍듬뿍 들어있으며 싱싱맛 스타일로 따라 나오는 김치맛이 적성에 딱 맞는 일품맛이거 같아요^^~",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-08-13",
-        "text": "봐주셨음) 요즘 우리 집 관심사 1등, 우리 언니가 집에 놀러 온 날 뭐 먹을까 얘기하다가 아구찜 얘기가 잠깐 나왔다가 사라졌는데(우리 가족이 몇 년째 가고.....",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -1228,7 +1183,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 6,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -1236,7 +1191,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 22건(긍정 86%) · 구글 ★4.3(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 22건(긍정 85%) · 구글 ★4.3(6개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -1247,16 +1202,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "가성비 있는 횟집입니다. 옆에 있는 금오횟집에서 기다리다 간곳입니다.\n처음에는 망설이다. 기다림이 길어 할수없이 찾아갔습니다. 그런데 그곳 못지 않게 괜잖다고 생각되는 집입니다. 물론 가격대는 5000원정도 비싸지만...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-07-31",
-        "text": "신선한 재료, 깔끔한 맛까지 모두 만족스러웠던 곳이라 재방문 의사가 생긴 맛집이었습니다.",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-07-21",
-        "text": "환영입니다",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -1283,7 +1228,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -1291,7 +1236,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 22건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 22건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-11-20",
@@ -1333,7 +1278,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 28,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -1341,7 +1286,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 23건(긍정 92%) · 구글 ★4.6(28개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 23건(긍정 91%) · 구글 ★4.6(28개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -1388,7 +1333,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 169,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -1396,7 +1341,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 90%) · 구글 ★4.4(169개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 89%) · 구글 ★4.4(169개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -1443,7 +1388,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 5,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -1451,7 +1396,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 85%) · 구글 ★4.2(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 83%) · 구글 ★4.2(5개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -1498,7 +1443,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -1506,14 +1451,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 93%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-14",
-        "text": "영종도왕갈비짬뽕",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 85%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=6756924584131849467&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -1538,7 +1477,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -1546,7 +1485,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -1583,7 +1522,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 55,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -1591,7 +1530,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 29건(긍정 88%) · 구글 ★4.3(55개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 29건(긍정 87%) · 구글 ★4.3(55개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -1638,7 +1577,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -1646,17 +1585,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 31건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 31건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
         "text": "광안대교를보며\n편하게드실수있는공간입니다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-10-27",
-        "text": "덕천 장어구이맛집 다온 부산 북구 낙동대로1766번길 33 구포시장 근처 숨은핫플 다온 장어구이입니다 구포역과 덕천역 사이이고 구포시장 옆쪽 뒷고기골목길에 위치하고 있어요 영업시간 11:30~21:30...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -1683,7 +1617,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 79,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -1691,7 +1625,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 31건(긍정 90%) · 구글 ★4.4(79개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 31건(긍정 89%) · 구글 ★4.4(79개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -1702,11 +1636,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "암남동에 위치한 로컬맛집 송원식당, 진짜 찐 맛집이에요! 이 집의 대표 메뉴인 양념대구목살뽈찜은 진한 양념에 푹 졸여낸 뽈살과 목살이 정말 부드럽고 입에서 살살 녹아요. 매콤하면서도 감칠맛 도는 양념이 중독성 있어서...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-04",
-        "text": "바로 어제 부산 송도해수욕장 근처에 있는 밥집에서 저녁을... 부산 송도에서 가장 큰 마트가 모두마트 입니다. 그 마트 뒷문 바로... 부산 송도에 보리밥 정식을 하는 곳은 제가 알기로는 이곳밖에 없는듯.....",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-21",
@@ -1738,7 +1667,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 14,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -1746,7 +1675,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 32건(긍정 85%) · 구글 ★4.2(14개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 32건(긍정 83%) · 구글 ★4.2(14개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -1757,11 +1686,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "음식도 푸짐하고 맛있습니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-08-03",
-        "text": "슬퍼요 종베부부랑 부산에서 번개만남 광안리 신상 브런치 카페 생겼길래 남정네들 의견 묻지도않고 가요 먹고싶은 메뉴 한가득 ㅠ_ㅠ 가게 내부도 이쁘고 넘무 맛있게 먹었슨 사진은 없지만...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -1788,7 +1712,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -1796,7 +1720,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 32건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 32건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -1807,16 +1731,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "아 집근처에 이런 귀한곳이 있었다니 넘 맛있어요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-09-15",
-        "text": "자주 찾게 될 것 같은 곳 이 글은 직접 방문하고 식사한 후 작성한 솔직한 후기입니다.",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-08-15",
-        "text": "두실뒷고기맛집",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -1867,11 +1781,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-28",
         "text": "스이류 부산 중구 대청로135번길 33 스이류 11:30 - 24:00 | B.T 14:00 - 17:00 일요일 정기휴무 0507-1385-9839 중앙동 맛집을 찾다가 방문하게 된 스이류 스이류는 점심에...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-20",
-        "text": "남포동 근처였는데 계단도 예쁘고, 동네 골목도 이뻐서 찍어봄. 골목이 꼭 일본 같았음! 근처... 그래도 사장님이 넘나 친절하심 숙소 근처에 분위기 좋은 이자카야 같아서 가보려고 했는데....",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -1898,7 +1807,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 32,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -1906,7 +1815,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 34건(긍정 87%) · 구글 ★4.3(32개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 34건(긍정 86%) · 구글 ★4.3(32개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -1948,7 +1857,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 12,
     "googleRating": 4.1,
-    "recentPositiveRate": 83,
+    "recentPositiveRate": 81,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -1956,13 +1865,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 34건(긍정 83%) · 구글 ★4.1(12개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 34건(긍정 81%) · 구글 ★4.1(12개)",
     "recentReviews": [
-      {
-        "date": "구글 · 4년 전 (2022년경)",
-        "text": "맛있어요",
-        "tag": "구글 ★5"
-      },
       {
         "date": "구글 · 3년 전 (2023년경)",
         "text": "국수 가성비 ㅅㅌㅊ",
@@ -1998,7 +1902,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -2006,7 +1910,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 36건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 36건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -2048,7 +1952,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -2056,14 +1960,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 37건(긍정 93%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-10-07",
-        "text": "먹자'코너 (일명 불탄구이 대짜) .주문완료. 고추가 킥이오 스지수육이 나왔습니다. 스지란? 쉽게 말하면 “소 힘줄...",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 37건(긍정 85%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=10068237531346290531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -2088,7 +1986,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -2096,7 +1994,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 39건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 39건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -2129,29 +2027,30 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLffX0agsdvr3nng5DMsiZmZ0TljldHrueLu3r0EPi09R88JPrIC9ghhBuAPVULkAVQVOaSNz7D0ag7bTe4FZ_YtiU6srvAb2Kbqr9JCWWFypqUcLtF2-XR8brHyR6VqRGik5LI=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 40,
+    "naverReviewCount": 3,
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
-    "recentReviewCount6m": 1,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 91%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 86%) · 구글 미등록 노포",
     "recentReviews": [
       {
-        "date": "2026-10-18",
-        "text": "옛진미칼국수 45년 경력 달인의 손칼국수로, 직접 썬 면의... 주소 : 부산 영도구 남항로41번길 21 전화 : 0507-1336-6657 방송메뉴... 한우곱창전골 청송손칼국수 10월 16일 28년 전통...",
-        "tag": "최근긍정"
+        "date": "2021-09-17",
+        "text": "이럴때 가장 생각나는 칼국수집이 있습니다. 동대신동 사거리에서 괴정으로 넘어가지 전 \"청송손칼국수\"집입니다. 얼마전까지도 허름한 가게였는데 최근 리모델링을했는지 깔끔한 간판으로 바뀌었습니다....",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=623178754081548363&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-9a89abec",
@@ -2174,7 +2073,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 7,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 11,
     "youtubeChannel": "",
@@ -2182,7 +2081,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 91%) · 구글 ★4.6(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 90%) · 구글 ★4.6(7개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -2193,11 +2092,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 10달 전",
         "text": "주차 매우 어렵습니다\n차는 집에 두고 가시길...\n주택단지??에 있다보니 네비 따라가시면 이상한곳으로 가는듯한 느낌을 받을 수 있으니 참고하세요...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-10-30",
-        "text": "터널을 지나서 버스를 타러 슝슝 ~~ 사상도 참 동네가 고즈넉하니 좋았어요ㅎㅎ 오늘의 맛집 탐방 끝 ♡",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-09-07",
@@ -2229,7 +2123,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 159,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -2237,7 +2131,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 41건(긍정 85%) · 구글 ★4.1(159개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 41건(긍정 83%) · 구글 ★4.1(159개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -2248,11 +2142,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 7년 전 (2019년경)",
         "text": "몇번을 갔지만 늘 배가불러 남기고 왔다. 맛과 가성비는 좋다~ 참고로 4인시 중자로도 충분하다. 괜히 대자 시키면 남긴다!",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-07-25",
-        "text": "아구찜도 한입 먹어보니 왜 맛집인지 바로 알겠더라구요. 아구는 살이 통통하고 부드러워서 먹기...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -2279,7 +2168,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 8,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -2287,7 +2176,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 41건(긍정 88%) · 구글 ★4.4(8개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 41건(긍정 87%) · 구글 ★4.4(8개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -2298,11 +2187,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 8달 전",
         "text": "가족들과 맛있게 먹다 갑니다. 시설도 너무 좋고 사장님도 친절하네요 다음에도 또 올거 같습니다^^",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-02",
-        "text": "포항참가자미횟집 부산광역시 동구 중앙대로214번길 7-5(초량동... 0) 가자미조림정식(40.0) 가자미미역국(15.0) 생우럭탕(20.0) 회메뉴... 부산역참가자미맛집",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -2329,7 +2213,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -2337,19 +2221,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 42건(긍정 93%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-16",
-        "text": "사직 갔으니 오랜만에 가서 순대 사먹기 인생 첫 농구경기를 봤다. 마! 의 도시 부산 입니다.. 농구경기는 정신없이 휙휙 지나간다. 신기하기도 하고 재미있게 보긴했는데 실시간으로 기가 쫙 빨렸다....",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-15",
-        "text": "오늘도 삼락이의 일상에 함께해 주셔서 감사합니다. ⸻",
-        "tag": "최신리뷰"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 42건(긍정 85%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=4265262917050764066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -2374,7 +2247,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 9,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -2382,7 +2255,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 43건(긍정 85%) · 구글 ★4.2(9개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 43건(긍정 83%) · 구글 ★4.2(9개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -2429,7 +2302,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 9,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -2437,7 +2310,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 45건(긍정 86%) · 구글 ★4.3(9개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 45건(긍정 85%) · 구글 ★4.3(9개)",
     "recentReviews": [
       {
         "date": "구글 · 10달 전",
@@ -2448,11 +2321,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "사하구 괴정에 위치한 청호담 어탕 맛집. 모든 반찬이 깔끔하고 맛깔나서 셀프로 2번이나 더 가져다 먹었어요.\n밑반찬은 계속 바뀌더라구요. 어탕수제비를 먹었는데 수제비를 직접 비져서 그런지 쫄깃하고 맛있으며 어탕은 정...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-06-17",
-        "text": "리뷰해서 음료도 서비스 받음! 반찬 하나 하나 다 맛있어요",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -2479,7 +2347,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -2487,17 +2355,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 45건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 45건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
         "text": "사장님이 음식 깔끔하게 잘하시고 얇은 삼겹살 먹었어요 테이블이 5개 정도여서 저녁 식사 시간에는 기다려야할수도 있습니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-28",
-        "text": "없지만 된장찌개도 먹고 밥도 먹고 소맥도 먹었다 ㅎㅎㅎ 구포역 내려서 고기먹고 싶을때 한번 가보세요 저렴하고 맛있어요. 그럼안녕 !",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-07",
@@ -2529,7 +2392,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 12,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -2537,7 +2400,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 46건(긍정 91%) · 구글 ★4.6(12개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 46건(긍정 90%) · 구글 ★4.6(12개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -2579,7 +2442,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -2587,7 +2450,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 47건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 47건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 10달 전",
@@ -2629,7 +2492,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 18,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -2637,7 +2500,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 47건(긍정 87%) · 구글 ★4.3(18개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 47건(긍정 86%) · 구글 ★4.3(18개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -2648,11 +2511,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 6년 전 (2020년경)",
         "text": "서대신동 맛집을 발견했다.\n누군가 몇번이나 양곱창을 먹으러 가자고 했거늘 거부하고 거부하다 들린곳.\n음식값이 겁나게 착하다.\n염통과 대창은 국내산이다.\n양부위만 뉴질랜드산이란다.\n허나 마늘을 듬뿍재어 겁나게 맛나다....",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-10-15",
-        "text": "^ 소맥 당근 필수 양곱창 소금구이 소! 염통, 대창, 양 모듬입니다 (양곱창만 제대로 먹고싶다면... 또 갈게요",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-08-31",
@@ -2684,7 +2542,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 11,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -2692,7 +2550,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 91%) · 구글 ★4.6(11개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 90%) · 구글 ★4.6(11개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -2739,7 +2597,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 99,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -2747,7 +2605,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 52건(긍정 88%) · 구글 ★4.3(99개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 52건(긍정 87%) · 구글 ★4.3(99개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -2789,7 +2647,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -2797,13 +2655,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 53건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 53건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-10-02",
-        "text": "저는 맛있게 잘 먹고 왔어요 ͙ᐟ 다음에는 다른 메뉴도 먹어봐야겠어요 오늘도 잘 먹었습니다 ️ 두 번째 기록도 끝! 다음 기록에서 또 만나요",
-        "tag": "최근긍정"
-      },
       {
         "date": "2026-09-29",
         "text": "나부장돈가스 부산 당감동 돈가스 우리 가족이 오랜 시간 지켜온 맛을 정성껏 이어가겠습니다 노~란... 아닌국물이 난 그렇게 좋더라 몇~~~번을 리필한다 셀프로 하는곳이 좋다 돈까스가 나오기전까지 3번정도.....",
@@ -2834,7 +2687,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 38,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -2842,7 +2695,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 54건(긍정 85%) · 구글 ★4.1(38개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 54건(긍정 83%) · 구글 ★4.1(38개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -2884,7 +2737,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 204,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -2892,7 +2745,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 88%) · 구글 ★4.3(204개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 87%) · 구글 ★4.3(204개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -2908,11 +2761,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-09-23",
         "text": "이번엔 부산을 왔습니다 여행지 선정 충동적이라는건 이제 기본이..지 이틀 전에 정햇나? 기억이 잘 안... 없엇어 연화연 깡통시장에서 짭 구경하구 쉬러 멋쟁이 카페.. 너무 멋쟁이라 내가 오면 안되는 곳 같...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-19",
-        "text": "깔끔하고 생각보다 속이 편안했고 시그니처 마늘 탕수육은 꼭 드셔보시길 주변 직장인분들 추천드려요! 왕배 인스타도 구경오시구 팔로우도 부탁드려요 : )",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -2939,7 +2787,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 50,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -2947,7 +2795,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 57건(긍정 90%) · 구글 ★4.4(50개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 57건(긍정 89%) · 구글 ★4.4(50개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -2958,11 +2806,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "건강식이다 이런 생각이 드는 어탕국수 좋습니다. 지역 맛집인지 손님이 끊이질 않아 놀랐네요. 추어탕 잘 드시는 분들은 어탕 부담없을 듯하고. 또 비려 싫어하는 분은 안 맞으실 수도 있어요. 반찬이 다 맛있네요.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "두번을 먹어도 맛있네요. 뭐..그래도..어탕먹을려고..차타고 멀리갈수도 없고..우리동네에..갠찮은 어탕집이있는지 한번 찾아봐야되것지용 오늘이야기는 여기까지입니당^^",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-21",
@@ -2994,7 +2837,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 11,
     "youtubeChannel": "",
@@ -3002,7 +2845,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 57건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 57건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 일주일 이내",
@@ -3044,7 +2887,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 130,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -3052,7 +2895,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 57건(긍정 88%) · 구글 ★4.3(130개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 57건(긍정 87%) · 구글 ★4.3(130개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -3068,11 +2911,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-14",
         "text": "평창면옥 식당 대각선으로 전용 주차장이 있다 영업시간 메뉴 칼국수 8,000원 비빔칼국수 9,000원 칼국수에 국수처럼 길고 가느다란 계란 지단이 올려져 있다 사각 면이 쫄깃하고...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-11",
-        "text": "날 맛있게 잘먹고 갑니다 그럼 오늘 포스팅은 여기서 끝내도록 할게요오- 끄읏-",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -3099,7 +2937,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 24,
     "googleRating": 4.4,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -3107,7 +2945,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 58건(긍정 89%) · 구글 ★4.4(24개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 58건(긍정 88%) · 구글 ★4.4(24개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -3149,7 +2987,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 75,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -3157,7 +2995,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 61건(긍정 90%) · 구글 ★4.4(75개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 61건(긍정 89%) · 구글 ★4.4(75개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -3199,7 +3037,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -3207,7 +3045,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 62건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 62건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-09-27",
@@ -3239,7 +3077,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -3247,16 +3085,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 62건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 62건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-10-19",
         "text": "친구들과 구서동 회수면에 갔다. 영업시간 월,화,수,목,금,토 11:50-23:00 14:30-16:00 브레이크타임 매주... 고양이 점원도 참 귀엽 점심특선 강추합니다.",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-28",
-        "text": "화장실 공사만 어떻게..안될까요ㅠㅠ",
         "tag": "최근긍정"
       }
     ],
@@ -3284,7 +3117,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -3292,7 +3125,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 64건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 64건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -3334,7 +3167,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -3342,14 +3175,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 65건(긍정 91%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-08-03",
-        "text": "다가치 저녁먹으러 2차는 배부르다면서 먹고 또 먹고 집와서 먹다가 기절했다고 한다 가볍게 먹고 싶을 땐 훈제연어샐러드파슷하 넘 마싯다 출근길에 본 귀여운 뒷통수,,,,,,,,,,,,,...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 65건(긍정 83%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=15614149635624923374&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -3374,7 +3201,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 6,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -3382,7 +3209,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 66건(긍정 93%) · 구글 ★4.7(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 66건(긍정 92%) · 구글 ★4.7(6개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -3424,7 +3251,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 12,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -3432,7 +3259,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 66건(긍정 88%) · 구글 ★4.4(12개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 66건(긍정 87%) · 구글 ★4.4(12개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -3534,7 +3361,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 5,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -3542,7 +3369,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 69건(긍정 91%) · 구글 ★4.6(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 69건(긍정 90%) · 구글 ★4.6(5개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -3634,7 +3461,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 63,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -3642,7 +3469,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 70건(긍정 88%) · 구글 ★4.3(63개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 70건(긍정 87%) · 구글 ★4.3(63개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -3653,11 +3480,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "오래된 노포가게인데 음식정갈하고 양념이 잘되어있는거같아요👏👏😉😋😋",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-10-20",
-        "text": "부산에서의 힐링여행을 마쳤습니다. 오늘은 페친이신 서우석 집사님이 숙소앞까지 오셔서 일행을 차로... 왼쪽 뒤에 어린왕자와 여우",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-08-06",
@@ -3689,7 +3511,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 13,
     "googleRating": 4.1,
-    "recentPositiveRate": 84,
+    "recentPositiveRate": 82,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -3697,7 +3519,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 71건(긍정 84%) · 구글 ★4.1(13개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 71건(긍정 82%) · 구글 ★4.1(13개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -3708,11 +3530,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "맛난 메기탕 입니다. 양도 푸짐하고 밑찬도 깔끔하고 맛납니다. 메기탕 자주먹으러 오고 싶어요~^^",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-06",
-        "text": "예전에 명지에서 사랑방메운탕이란 곳에서 맛있게 먹은 기억이 있는데, 사하구에도 있더라고요 주차는... 부산하단메기빠가매운탕맛집",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -3739,7 +3556,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 12,
     "youtubeChannel": "",
@@ -3747,7 +3564,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 73건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 73건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -3789,7 +3606,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 27,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -3797,7 +3614,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 73건(긍정 92%) · 구글 ★4.6(27개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 73건(긍정 91%) · 구글 ★4.6(27개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -3839,7 +3656,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -3847,22 +3664,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
         "text": "괴정에서 칼국수로 많은 사람들을 찾게 만드는곳.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-04",
-        "text": "괴정동돈까스",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-19",
-        "text": "국물 한 숟갈에 마음이 풀리는 곳이에요.",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -3889,7 +3696,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -3897,7 +3704,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 78건(긍정 86%) · 구글 ★4.3(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 78건(긍정 85%) · 구글 ★4.3(3개)",
     "recentReviews": [
       {
         "date": "구글 · 14년 전 (2015년경)",
@@ -3908,11 +3715,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 13년 전 (2015년경)",
         "text": "항상 시켜먹는 집인데 맛나고 배달 빠르고 아저씨 친절하고^^",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-12",
-        "text": "뒤, 자신의 목적과 일정에 맞춰 차분하게 결정해보세요.",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-10-27",
@@ -3944,7 +3746,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 6,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -3952,7 +3754,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 79건(긍정 86%) · 구글 ★4.3(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 79건(긍정 85%) · 구글 ★4.3(6개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -3999,7 +3801,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -4007,7 +3809,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 79건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 79건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-25",
@@ -4044,7 +3846,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 12,
     "youtubeChannel": "",
@@ -4052,7 +3854,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 80건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 80건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -4090,19 +3892,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVLVMnNuEIyUXP4Ka_Clckcw7bKnYrqTcVJoq9WGn6DM52fb5790oBzPBEEazkfdY6sC-oM7DnLbz4r1QcXzBP8BvZpPdYhwc-uEp3Y33QkyuzxTCG7eCtNANVfk4X8nEK5QQCfA=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 81,
+    "naverReviewCount": 48,
     "naverRating": 4.88,
     "googleReviewCount": 7,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 4,
+    "recentPositiveRate": 85,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 2,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 81건(긍정 86%) · 구글 ★4.3(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 85%) · 구글 ★4.3(7개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -4115,19 +3917,20 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-11-16",
-        "text": "부산시청맛집 고민석원조불오뎅가마솥떡볶이 부산 시청역 지나가다가 발견한 고민석불오뎅가마솥떡볶이인데요!! 간판이 너무 맵싹하니... ㅎㅎ 오뎅이랑 불오뎅도 있고 물떡도 있어서 겨울에 한 번씩 생각날...",
-        "tag": "최신리뷰"
+        "date": "2026-09-04",
+        "text": "인생 떡볶이집 찾았어요✨ 망미동에 있는 고민석 원조 불오뎅 가마솥 떡볶이인데 이름 왜 이렇게 긴가요ㅋㅋㅋㅋ 저희가 원래 빨간오뎅... 주시더라고요 불오뎅이라는 이름답게 국물 색깔부터 찐한 게 너무...",
+        "tag": "지점블로그"
       },
       {
-        "date": "2026-10-29",
-        "text": "냄새는 전혀 없구요. •재방문의사 있습니다. 자주 포장할거 같아요 늦게까지하고 맛도 괜찮아서",
-        "tag": "최근긍정"
+        "date": "2026-06-27",
+        "text": "오늘은 5년넘게 단골인 곳을 소개시켜드리려구 왔습니당 사장님도 친근하시고 몇년을 해도 맛 변화도 없는 찐 로컬맛집 이랍니다 < 고민석불오뎅원조 망미점 > 주소: 부산 수영구 연수로310번길 16 영업시간 : 16...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=14330684292864308791&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-134be655",
@@ -4146,39 +3949,30 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 81,
+    "naverReviewCount": 62,
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 4,
+    "recentPositiveRate": 85,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 1,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 81건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 62건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
-        "date": "2026-11-16",
-        "text": "부산시청맛집 고민석원조불오뎅가마솥떡볶이 부산 시청역 지나가다가 발견한 고민석불오뎅가마솥떡볶이인데요!! 간판이 너무 맵싹하니... ㅎㅎ 오뎅이랑 불오뎅도 있고 물떡도 있어서 겨울에 한 번씩 생각날...",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-10-29",
-        "text": "냄새는 전혀 없구요. •재방문의사 있습니다. 자주 포장할거 같아요 늦게까지하고 맛도 괜찮아서",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-10",
-        "text": "기본 오뎅 부산에서 잘 먹고 잘 살자 찐부산출신 고민석 사장님이 만들어주는 떡볶이 매장에서 먹으면 유쾌한 사장님 인생이야기... 골목",
-        "tag": "최근긍정"
+        "text": "•영업시간 매일 14:30 - 24:00 남산역에서 도보 1분거리이고 저녁6시 이후에는 길에 주차도 가능해서... 늦게까지하고 맛도 괜찮아서",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=12764109532794362536&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-49e46651",
@@ -4201,7 +3995,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 209,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -4209,7 +4003,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 85건(긍정 87%) · 구글 ★4.2(209개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 85건(긍정 86%) · 구글 ★4.2(209개)",
     "recentReviews": [
       {
         "date": "구글 · 8년 전 (2018년경)",
@@ -4220,11 +4014,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "부산 최고의 복국집 고급음식이기도 하지만 서비스 친절 굿입니다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-27",
-        "text": "32 윤태금 복국 - 부산 연제구 월드컵대로145번길 29 <<오케이피트니스 연산점 시설 안내>> 센터에 입장하시면 인포 데스크에 무료 쿠폰을 보여주세요! 부산 연산동 헬스장 오케이피트니스 연산점 오케이피트...",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-09-29",
@@ -4256,7 +4045,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -4264,7 +4053,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 86건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 86건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -4306,7 +4095,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 4,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -4314,7 +4103,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 88건(긍정 89%) · 구글 ★4.5(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 88건(긍정 88%) · 구글 ★4.5(4개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -4361,7 +4150,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 33,
     "googleRating": 4.4,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -4369,7 +4158,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 88건(긍정 89%) · 구글 ★4.4(33개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 88건(긍정 88%) · 구글 ★4.4(33개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -4411,7 +4200,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 5,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 11,
     "youtubeChannel": "",
@@ -4419,7 +4208,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 90건(긍정 85%) · 구글 ★4.2(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 90건(긍정 83%) · 구글 ★4.2(5개)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -4435,11 +4224,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-10",
         "text": "부산 수영 태주반점 ✔ 태주반점 부산 수영구 연수로369번길 15 ⏰ 06:00 - 14:00 ❌ 매주 화요일 휴무 051-751-9957 화장실 매장 내부 영업시간을 보면 알겠지만 저녁 장사를 하지 않는다...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-26",
-        "text": "이번 경주여행은 부산을 시작으로 부산코스트코 인근 중국집을 전격방문!! 대문사진 쩩고 입장~ 메뉴판.... 둘째 볼에 하트자국 생겨서 찍어봤다.. P.S. 부산도 빙문하면 꼭 가야할 중국집이 생겼다.",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -4466,7 +4250,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 140,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -4474,7 +4258,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 92건(긍정 87%) · 구글 ★4.2(140개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 92건(긍정 86%) · 구글 ★4.2(140개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -4521,7 +4305,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -4529,7 +4313,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 92건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 92건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-10",
@@ -4571,7 +4355,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 37,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -4579,7 +4363,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 88%) · 구글 ★4.3(37개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 87%) · 구글 ★4.3(37개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -4590,11 +4374,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 8년 전 (2018년경)",
         "text": "해운대 오산 마을 유명한 한식당 입니다\n김치찌게는 돼지고기반 김치반 너무 맞 있읍니다 조선된장도 추어탕 다슬기국도\n안먹어 본 사람은 모릅니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-18",
-        "text": "쌀쌀한 날 진한 국물이 당길 때 한 번쯤 들러 보시길 추천합니다.",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -4621,7 +4400,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 41,
     "googleRating": 4.4,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -4629,7 +4408,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 89%) · 구글 ★4.4(41개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 88%) · 구글 ★4.4(41개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -4644,11 +4423,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-09-20",
         "text": "그래도 부산바다 아닌 바다 보는건 좋아 나 바다를 너무 사랑하는데 어떡해? 이 맥주 정말 맛있어서... 오랜만에 초원아구찜 먹었더여 넘 맛있음 나도 북항친수공원에 상어보러 갔음 이런 잼컨 어떻게 모르는척.....",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-08-17",
-        "text": "밥도둑이었다눙,, 푸파 끝난 거 보이시나용 배고팠어서 정신없이 호다닥 먹었어요! 옴팡지게 먹은 거 같아요ㅋㅋㅋ 부산 아구찜 맛집이 정말 많자나여! 여기두 한번 방문해보시는 걸 추천드려요:)",
         "tag": "최근긍정"
       }
     ],
@@ -4676,7 +4450,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 56,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -4684,7 +4458,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 91%) · 구글 ★4.5(56개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 90%) · 구글 ★4.5(56개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -4731,7 +4505,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 19,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -4739,7 +4513,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 94건(긍정 92%) · 구글 ★4.6(19개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 94건(긍정 91%) · 구글 ★4.6(19개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -4750,11 +4524,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "오징어 통마리 짬뽕이 유명하다고 해서\n일찍 방문해서 주문\n오징어 한마리가 떡하니...\n음식의 전반적 간도 잘 맞고\n세틈메뉴는 저렴하다\n오랜만에 제대로 된 중국집을 찾은 듯 하다.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-09",
-        "text": "볶음짬뽕은 처음이라 도전하게 된 볶음짬뽕 ㅋ 상호명도 복금이라 볶음짬뽕이 대표메뉴이지 않을까... 수영중식당",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-02",
@@ -4836,7 +4605,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 91,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -4844,7 +4613,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 95건(긍정 87%) · 구글 ★4.2(91개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 95건(긍정 86%) · 구글 ★4.2(91개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -4855,11 +4624,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "테이블반 방반~~그냥 보통이에요\n복튀김.생선조림.계란말이.미역나물.샐러드.견과류볶음.쌈. 밀복.까치복17.000\n은복12.000, 까치생복22000 전반적으로 괜찮았어요\n주차장없고요 가계앞에주차하시면됩니다",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-07",
-        "text": "복국 전문점을 찾으시는 분들은 메뉴와 가격 참고해서 방문해 보세요. ---",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-10-06",
@@ -4891,7 +4655,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -4899,7 +4663,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 96건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 96건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-12-08",
@@ -4936,7 +4700,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 59,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -4944,7 +4708,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 97건(긍정 85%) · 구글 ★4.1(59개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 97건(긍정 83%) · 구글 ★4.1(59개)",
     "recentReviews": [
       {
         "date": "구글 · 3주 전",
@@ -4991,7 +4755,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 9,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -4999,7 +4763,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 98건(긍정 85%) · 구글 ★4.2(9개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 98건(긍정 83%) · 구글 ★4.2(9개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -5101,7 +4865,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -5109,7 +4873,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 101건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 101건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -5151,7 +4915,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 34,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -5159,7 +4923,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 103건(긍정 91%) · 구글 ★4.5(34개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 103건(긍정 90%) · 구글 ★4.5(34개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -5206,7 +4970,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 12,
     "youtubeChannel": "",
@@ -5214,7 +4978,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 106건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 106건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-08-23",
@@ -5256,7 +5020,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 7,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -5264,7 +5028,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 107건(긍정 86%) · 구글 ★4.3(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 107건(긍정 85%) · 구글 ★4.3(7개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -5306,7 +5070,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 78,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -5314,7 +5078,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 87%) · 구글 ★4.2(78개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 86%) · 구글 ★4.2(78개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -5356,7 +5120,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 85,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -5364,7 +5128,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 87%) · 구글 ★4.2(85개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 86%) · 구글 ★4.2(85개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -5411,7 +5175,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 67,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -5419,16 +5183,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 109건(긍정 90%) · 구글 ★4.4(67개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 109건(긍정 89%) · 구글 ★4.4(67개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
         "text": "대방어회 먹으러 방문~방어회 맛집인거 아실랑가요? 길쭉길쭉~큰사이즈 방어만이 누릴수있는~~~기름들큰한 제대로된 방어회~~~ 풍성한회나라~~~~",
-        "tag": "구글 ★5"
-      },
-      {
-        "date": "구글 · 2달 전",
-        "text": "추천합니다",
         "tag": "구글 ★5"
       },
       {
@@ -5466,7 +5225,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 264,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -5474,7 +5233,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 110건(긍정 87%) · 구글 ★4.2(264개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 110건(긍정 86%) · 구글 ★4.2(264개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -5516,7 +5275,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -5524,7 +5283,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 113건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 113건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-12-02",
@@ -5566,7 +5325,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 45,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -5574,7 +5333,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 115건(긍정 88%) · 구글 ★4.3(45개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 115건(긍정 87%) · 구글 ★4.3(45개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -5621,7 +5380,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 37,
     "googleRating": 4.4,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -5629,7 +5388,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 115건(긍정 89%) · 구글 ★4.4(37개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 115건(긍정 88%) · 구글 ★4.4(37개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -5676,7 +5435,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 39,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -5684,7 +5443,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 115건(긍정 91%) · 구글 ★4.5(39개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 115건(긍정 90%) · 구글 ★4.5(39개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -5726,7 +5485,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 32,
     "googleRating": 4.4,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -5734,7 +5493,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 115건(긍정 89%) · 구글 ★4.4(32개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 115건(긍정 88%) · 구글 ★4.4(32개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -5836,7 +5595,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 5,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -5844,7 +5603,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 118건(긍정 88%) · 구글 ★4.4(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 118건(긍정 87%) · 구글 ★4.4(5개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -5881,7 +5640,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 31,
     "googleRating": 4.4,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -5889,7 +5648,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 119건(긍정 89%) · 구글 ★4.4(31개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 119건(긍정 88%) · 구글 ★4.4(31개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -5900,16 +5659,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "테이블이 몇개없어 식사시간대는 일찍 가시거나 조금 늦게 가는게 좋을듯요. 나가사키우동도 맛있었고, 가성비스시도 괜찮았습니다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-04",
-        "text": "일어나자마자 부산 빨간떡볶이 포장하러 왔는데 포장이라 그런가... 부산 차박장소로 유명한 곳인데 아침에 와서 그런지 빈 자리는 꽤... 않고 부산역으로 달려옴 ㅠ 다음에는 제대로 된 부산 여행하러 또 올게!",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-31",
-        "text": "메뉴·가격·운영시간은 방문 전 매장에 확인하세요.",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -5936,7 +5685,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 21,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -5944,7 +5693,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 119건(긍정 87%) · 구글 ★4.3(21개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 119건(긍정 86%) · 구글 ★4.3(21개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -5991,7 +5740,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 144,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -5999,7 +5748,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 119건(긍정 90%) · 구글 ★4.4(144개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 119건(긍정 89%) · 구글 ★4.4(144개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -6046,7 +5795,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 6,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -6054,7 +5803,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 119건(긍정 89%) · 구글 ★4.5(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 119건(긍정 88%) · 구글 ★4.5(6개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -6065,11 +5814,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "친구들과 부산으로 놀러가서 먹었는데 너무 맛있었고 특히 돌짜장이라는 메뉴가 인상 깊었습니다 또 부산 놀러가면 먹으러 가겠습니다 !! ㅎㅎ",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-04",
-        "text": "부산 송도에서 짜장면과 탕수육이 생각나는 날, 특별한 돌짜장을 맛보고 싶다면 한 번 들러보셔도 좋을 것 같아요. 오늘도 맛있게 잘 먹었습니다! ❤️",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-10-25",
@@ -6156,7 +5900,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 57,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -6164,7 +5908,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 122건(긍정 91%) · 구글 ★4.5(57개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 122건(긍정 90%) · 구글 ★4.5(57개)",
     "recentReviews": [
       {
         "date": "구글 · 10달 전",
@@ -6211,7 +5955,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -6219,7 +5963,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 128건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 128건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 9달 전",
@@ -6256,7 +6000,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -6264,14 +6008,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 128건(긍정 94%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-25",
-        "text": "좋은 지게꾼갈비 지게꾼갈비 정보 주소 : 부산 북구 의성로122번길 52-4... 덕천역 인근 골목길로 들어서면 귀여운 돼지 캐릭터가 그려진 간판과 함께 '수제양념갈비전문 지게꾼 돼지갈비'의 정겨운 외관이 ...",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 128건(긍정 93%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=14955338168591961513&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -6296,7 +6034,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 38,
     "googleRating": 4.4,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -6304,7 +6042,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 129건(긍정 89%) · 구글 ★4.4(38개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 129건(긍정 88%) · 구글 ★4.4(38개)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -6351,7 +6089,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 28,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -6359,7 +6097,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 132건(긍정 92%) · 구글 ★4.6(28개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 132건(긍정 91%) · 구글 ★4.6(28개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -6370,16 +6108,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "칼국수 면발이 쫄깃하네요. 음식맛은 좋습니다. 간도 적당히 잘되있고~ 김치는 설탕맛이 강햇니 제 입맛에는 별로네요. 그냥 겉절이를 만드는게 나을듯 합니다~",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-08",
-        "text": "오늘은 범일동 거래처 방문 하기전 이른 점심을 먹었던 손칼국수 집 입니다. 주소 : 부산 부산진구 신암로25번길5 운영시간 : am10:00~pm5:00 (매주 일요일 휴무) 주차장은 별도로 없고 앞쪽 길가...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-07",
-        "text": "위치 · 부산 동래구 충렬대로237번길 31-3 대표메뉴 · 웰빙정림스페셜 (4만원대) 가격대 · 1인 3만원... 밀면 외에도 들깨손칼국수, 웰빙손칼국수 등 다양한 메뉴가 준비되어 있어 취향에 따라 선택하...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -6406,7 +6134,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 89,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -6414,7 +6142,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 132건(긍정 88%) · 구글 ★4.3(89개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 132건(긍정 87%) · 구글 ★4.3(89개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -6457,19 +6185,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnJhbNyM4-6M9Rp5H_RGpP5YwM6q8aZ4UWsX2Vo9oo1dUwo1alqdEMYcGEaZbYUKP-xQjudSiyc3-lS8-J8OrYWBIZobWJ56KVXWJHLybxkLMeiUNsfwg_KwZCzSPsEFH6FV19bg=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 133,
+    "naverReviewCount": 87,
     "naverRating": 4.88,
     "googleReviewCount": 5,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
-    "recentReviewCount30d": 2,
-    "recentReviewCount6m": 2,
+    "recentPositiveRate": 87,
+    "recentReviewCount30d": 1,
+    "recentReviewCount6m": 1,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 133건(긍정 88%) · 구글 ★4.4(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 87건(긍정 87%) · 구글 ★4.4(5개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -6482,14 +6210,15 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-11-23",
-        "text": "부산숙등맛집 내고향추어탕 송호돼지국밥 부산 북구 의성로115번길 43 아는 사람은 아는 찐 숨은 덕천숙등맛집 내고향추어탕 송호돼지국밥 숙등역3번출구로 나와 숙등시장방면으로 올라오면 골목에...",
-        "tag": "최신리뷰"
+        "date": "2026-11-25",
+        "text": "부산 동구 수정동 내고향 추어탕 가게 앞에 도착하니 큼지막한 간판이 눈에 들어온다. 돌솥밥과 추어탕, 순두부를 판매하는 동네 밥집. 간판과 외관에서부터 오래된 동네 식당의 소박하고 정겨운 분위기가...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=8946418019952658244&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-d013106f",
@@ -6508,19 +6237,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfaCVuvitPj1W1fMFToe38_JSuq171a7E-Qc2vcpnQfB5Tvu-wOXuzjAVxkjXKxiMdrkaLf3BnHsT8gOwsi6F4sdZjWX24d5f0tHJOGjgvoqA2chikhbwXC3qWJEIwCS_X9o8sTKA=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 8:00 ~ 오후 8:00",
-    "naverReviewCount": 133,
+    "naverReviewCount": 3,
     "naverRating": 4.88,
     "googleReviewCount": 32,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
-    "recentReviewCount30d": 2,
-    "recentReviewCount6m": 2,
+    "recentPositiveRate": 86,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 133건(긍정 87%) · 구글 ★4.3(32개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 86%) · 구글 ★4.3(32개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -6531,16 +6260,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "단돈 6천원 추어탕 !\n요즘같은 고 물가 시대에 이런 식당 찾기 어렵죠.\n착한 가격에 비해 맛은 고퀄이었네요 ~\n다만 많이 먹는 사람은 양이 조금 부족할수도...\n여자들은 배터지게 먹을 듯 합니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-23",
-        "text": "부산숙등맛집 내고향추어탕 송호돼지국밥 부산 북구 의성로115번길 43 아는 사람은 아는 찐 숨은 덕천숙등맛집 내고향추어탕 송호돼지국밥 숙등역3번출구로 나와 숙등시장방면으로 올라오면 골목에...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=16681957495263602621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": true
   },
   {
     "id": "nv-9f230fe5",
@@ -6563,7 +6288,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -6571,7 +6296,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 136건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 136건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-09",
@@ -6613,7 +6338,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 40,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -6621,7 +6346,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 138건(긍정 88%) · 구글 ★4.3(40개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 138건(긍정 87%) · 구글 ★4.3(40개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -6668,7 +6393,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 121,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -6676,7 +6401,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 138건(긍정 85%) · 구글 ★4.1(121개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 138건(긍정 83%) · 구글 ★4.1(121개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -6718,7 +6443,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 79,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -6726,7 +6451,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 138건(긍정 85%) · 구글 ★4.1(79개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 138건(긍정 83%) · 구글 ★4.1(79개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -6768,7 +6493,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 60,
     "googleRating": 4.6,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -6776,7 +6501,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 93%) · 구글 ★4.6(60개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 92%) · 구글 ★4.6(60개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -6787,11 +6512,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 9달 전",
         "text": "초밥이 정말 신선하고 맛있는 곳이었습니다. 생선의 종류도 다양해서 여러 가지 초밥을 즐길 수 있었고, 한 입 먹는 순간 재료의 신선함과 부드러운 식감이 바로 느껴졌습니다. 초밥 하나하나 정성스럽게 준비된 느낌이라 더...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "뭔가 부럽기도 하고 관광객 많아져서 시끌시끌할거 같기도 하고 그러네요 점심으로 스시 먹었습니다.... 롯데백화점광복점",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -6814,19 +6534,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnYgiKsJdxpy_AaQDHemrmi9yeMhOmc_KjbFWBpRRYZm_QW8UQdOz6hWY3EIvlLH6o9Gc46m5Lug07S7DdNAsoHn2JA9fOJJKRCzf-YaqcgTjF_KNOm5s9JdGbeBQ8iHgf4ZF6V1a5hPQ=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 11:00 ~ 오후 10:00",
-    "naverReviewCount": 140,
+    "naverReviewCount": 26,
     "naverRating": 4.88,
     "googleReviewCount": 48,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
-    "recentReviewCount6m": 4,
+    "recentReviewCount6m": 1,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 91%) · 구글 ★4.5(48개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 90%) · 구글 ★4.5(48개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -6839,19 +6559,15 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★4"
       },
       {
-        "date": "2026-11-08",
-        "text": "[부산진구 착한가격업소] 한식 카테고리별 총정리 어려운 시기, 합리적인 가격과 든든한 맛을... 7,400원 팔딱추어탕 동성로 132 (전포동) 추어탕: 8,500원 황금이네 백양순환로 149-1 (부암동)...",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-10-24",
-        "text": "예쁘니까 만족 공을 회전시키는 게 아직 어려운데 그래도 지난달보단 자세가 많이 좋아진 듯 테니스 치고 헬스장 고 이날은 수업이 없는 날이라 평소보다 가벼운 마음으로 즐겁게 운동 키키 팔딱 추어탕 (부산...",
-        "tag": "최근긍정"
+        "text": "공략해봐야지 전포 다이어트 음식 가게는 해피해피크닉과 알찬보올입니다 이 두 곳을 꼭 기억하세요.... 키키 팔딱 추어탕 (부산/전포동) 지나갈 때마다 사람도 많고 냄새도 좋아서 꼭 한번 가봐야지...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=18386390702239184217&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-c24816ce",
@@ -6870,39 +6586,35 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcCWIqvdIG-k_ZlVJ5g_4uAY5E3CobRLf07Aagvhge4Z3ppHjzpi7-UyNw5ApPTeze7JS44jY5xH7vRicwyyeNVBY2HTrjmFzzcCKeueDQcJcAvUAs0id3VUSnqzWRBgg-HCqAfxtqE73U=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 11:00 ~ 오후 8:00",
-    "naverReviewCount": 140,
+    "naverReviewCount": 3,
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
-    "recentReviewCount6m": 4,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 86%) · 구글 미등록 노포",
     "recentReviews": [
       {
-        "date": "2026-11-08",
-        "text": "[부산진구 착한가격업소] 한식 카테고리별 총정리 어려운 시기, 합리적인 가격과 든든한 맛을... 7,400원 팔딱추어탕 동성로 132 (전포동) 추어탕: 8,500원 황금이네 백양순환로 149-1 (부암동)...",
-        "tag": "최신리뷰"
+        "date": "2026-05-07",
+        "text": "도보 안내 1️⃣ 수안역 4번 출구로 올라오세요 2️⃣ 도보로 1분 직진하시면 바로 미담한의원이... 3️⃣ 팔딱추어탕에서 좌회전 4️⃣ 팔딱추어탕에서 좌회전 하시면 옆에 마더즈 주차장이 있습니다....",
+        "tag": "지점블로그"
       },
       {
-        "date": "2026-10-24",
-        "text": "예쁘니까 만족 공을 회전시키는 게 아직 어려운데 그래도 지난달보단 자세가 많이 좋아진 듯 테니스 치고 헬스장 고 이날은 수업이 없는 날이라 평소보다 가벼운 마음으로 즐겁게 운동 키키 팔딱 추어탕 (부산...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-26",
-        "text": "그렇게 한참 걷고 쇼핑하다가 배가 고프시다면, 주변에 맛집들이 밀집되었지만 저는 든든한 추어탕 한 그릇하고 왔습니다. 팔딱추어탕 부산 북구 낙동대로 1778번길 30 구포시장 내 팔딱추어탕으로, 국내산...",
-        "tag": "최신리뷰"
+        "date": "2024-04-20",
+        "text": "동래 수안동 바우석쇠숯불구이 한우 양념 생갈비 점심특선 부산 동래역 메가마트 정문 근처이면서 수안역 부근에 위치하고 있는 오래된... 생각나는 팔딱 추어탕 집에 방문하여 점심 식사를 든든하게 하려고...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=12369459945155834819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-53852a03",
@@ -6921,19 +6633,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxqMfl-7o6b4mh1K4V0_-Avy8GzIvwS0pQiEHyC5qqtY4Ff5e9w7-mezt_3RgJzGZE_F-_rGD0eunA2nJJOfV_vw7zGAt-GUFsv-gp0UYBiPjQrDY6psaFls4hMt7XDD8j83sDpw=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 140,
+    "naverReviewCount": 6,
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
-    "recentReviewCount6m": 4,
+    "recentReviewCount6m": 1,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 6건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -6941,19 +6653,20 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-11-08",
-        "text": "[부산진구 착한가격업소] 한식 카테고리별 총정리 어려운 시기, 합리적인 가격과 든든한 맛을... 7,400원 팔딱추어탕 동성로 132 (전포동) 추어탕: 8,500원 황금이네 백양순환로 149-1 (부암동)...",
-        "tag": "최신리뷰"
+        "date": "2026-06-11",
+        "text": "술 먹은 다음날 먹으면 해장이 제대로 될 것 같은 맛입니다. 너무 얼큰하고 맛있어서 또 한 번 찾아오고 싶어지는 곳입니다. 사하구 당리동에 추어탕 맛집 팔딱 추어탕 이였습니다.",
+        "tag": "지점블로그"
       },
       {
-        "date": "2026-10-24",
-        "text": "예쁘니까 만족 공을 회전시키는 게 아직 어려운데 그래도 지난달보단 자세가 많이 좋아진 듯 테니스 치고 헬스장 고 이날은 수업이 없는 날이라 평소보다 가벼운 마음으로 즐겁게 운동 키키 팔딱 추어탕 (부산...",
-        "tag": "최근긍정"
+        "date": "2026-01-06",
+        "text": "팔딱추어탕 (하단): 합리적인 가격. 일식/회 오사카 (괴정): 일본인 사장님이 운영하는 일본 가정식 및 분식류. 을숙도횟집 (에덴공원 입구): 100% 자연산 활어 전문점. 가덕횟집 (당리): 회덮밥 맛집. 중식...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=14098592730806533082&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-d018b4bb",
@@ -7031,7 +6744,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 80,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -7039,7 +6752,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 142건(긍정 88%) · 구글 ★4.3(80개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 142건(긍정 87%) · 구글 ★4.3(80개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -7050,11 +6763,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-22",
         "text": "부산 북구 구포동에 있는 원산밀면 소문난 손칼국수입니다. 이름은 밀면집인데 의외로 칼국수랑 수제비를 찾는 분들도 많다고... 특히 손칼국수라는 이름부터 뭔가 기대하게 만드는 부분이 있죠. 기계로 똑같이...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-04",
-        "text": "인지는 모르겠지만 top 3 안에드는 칼국수집! 원산밀면 소문난 손칼국수 원산밀면 외관, 가게 앞 주차가능 남자친구랑 지나가면서 맛집인것같다고 다음에 먹어보자 했었는데 북구에 사는 친구가 여기...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -7081,7 +6789,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 273,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -7089,7 +6797,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 145건(긍정 88%) · 구글 ★4.3(273개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 145건(긍정 87%) · 구글 ★4.3(273개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -7100,11 +6808,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "아구찜 매니아가 인정하는 부산 최고 아구찜집ㅠ\n심지어 활아구로 만드셔서 아구찜/아구탕/아구수육까지 맛없는게 없음ㅠ\n반찬도 맛도리ㅠ\n이전하기 전부터 다닌, 십년 다되가는 단골ㅠ",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-10-30",
-        "text": "푸짐하고 든든한 해물요리를 즐기기에 잘 어울리는 곳이었어요 ✨",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-09-23",
@@ -7136,7 +6839,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 48,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -7144,7 +6847,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 146건(긍정 90%) · 구글 ★4.4(48개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 146건(긍정 89%) · 구글 ★4.4(48개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -7191,7 +6894,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -7199,14 +6902,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 95%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-09-27",
-        "text": "시켜먹은 부산시청 근처에서 교육이 있어서 점심 혼밥으로 선택한 쌀국수 지나가면서... 가게된 흔한 고추장 비빔밥이 아닌 땡초간장과 우렁된장과 비벼먹는 비빔밥! 건강하고 맛있는 한끼...",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 94%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true
   },
   {
@@ -7230,7 +6927,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -7238,7 +6935,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -7280,7 +6977,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -7288,7 +6985,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-09-29",
@@ -7380,7 +7077,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -7388,7 +7085,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 7건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 7건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-10-05",
@@ -7420,7 +7117,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -7428,7 +7125,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 10건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 10건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -7439,11 +7136,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 11달 전",
         "text": "닷지석이 있어서 혼술하기 좋고 음식도 맛있어요 추천합니다!",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-18",
-        "text": "부산대 진짜 맛집 홋코리 솔직 후기 (English summaries are shorter than the Korean) 도입 / Intro... 가게 정보 / Place Info 위치 / Location:...",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-10-27",
@@ -7530,7 +7222,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -7538,7 +7230,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 11건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 11건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-07-29",
@@ -7570,7 +7262,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -7578,7 +7270,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 11건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 11건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -7589,11 +7281,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1달 전",
         "text": "송정에 새로운 맛집 특색이 있는 매장이 생긴것 같네요 맛납니다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-13",
-        "text": "그리고 다음에 가면 키티 굿즈도 또 구경해야지.. 라멘 먹으러 갔다가 키티 구경까지 하고 온 사람^^",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-10-10",
@@ -7625,7 +7312,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -7633,7 +7320,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 11건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 11건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-05",
@@ -7670,7 +7357,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -7678,7 +7365,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 11건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 11건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -7688,11 +7375,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-10",
         "text": "2차로 국물이 삭 땡길때 생각나서 ㅋㅋ 해장이 아닌 한잔하러 갔습죠 홍하노이 부산 기장군 정관읍 구연3로 17 영업시간 09:00 - 22:00 내부 이런 특산품..? 도 팔구 ㅋㅋ 소주 맥주 있씁니다 ^^...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-28",
-        "text": "음식 오랜만에 먹는 울 엄마의 입맛 취향에도 딱 맞았네요",
         "tag": "최신리뷰"
       }
     ],
@@ -7720,7 +7402,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 4,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -7728,7 +7410,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 14건(긍정 89%) · 구글 ★4.5(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 14건(긍정 88%) · 구글 ★4.5(4개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -7775,7 +7457,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 8,
     "youtubeChannel": "",
@@ -7783,7 +7465,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 14건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 14건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -7825,7 +7507,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 14,
     "youtubeChannel": "",
@@ -7833,7 +7515,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 15건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 15건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-19",
@@ -7875,7 +7557,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -7883,7 +7565,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 16건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 16건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-08-15",
@@ -7920,7 +7602,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 14,
     "youtubeChannel": "",
@@ -7928,7 +7610,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 17건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 17건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-07",
@@ -7939,11 +7621,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-24",
         "text": "판매하는 피요피요 테이쇼쿠 리뷰입니다. 피요피요 이름이 너무 귀엽다했는데 일본어로 삐약삐약이란... 영 업 시 간 및 위 치 월 - 일 11:00 - 21:30 라스트 오더 20:30 부산 금정구 부산대학로...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-19",
-        "text": "일본식전골",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -7970,7 +7647,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 7,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -7978,7 +7655,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 19건(긍정 91%) · 구글 ★4.6(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 19건(긍정 90%) · 구글 ★4.6(7개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -8020,7 +7697,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 7,
     "googleRating": 4.1,
-    "recentPositiveRate": 83,
+    "recentPositiveRate": 81,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -8028,13 +7705,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 83%) · 구글 ★4.1(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 81%) · 구글 ★4.1(7개)",
     "recentReviews": [
-      {
-        "date": "구글 · 4년 전 (2022년경)",
-        "text": "등갈비 맛집",
-        "tag": "구글 ★4"
-      },
       {
         "date": "2026-10-02",
         "text": "등갈비는 부산에서 여기가 제일 맛있는것같아요. 명지/중앙동에서는 배달비 비싸도 내고 배달했는데 서면은 멀어서 배달이 안되서 전화로 예약한후, 직접 방문해서 포장해온답니다! 그만큼...",
@@ -8065,7 +7737,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 14,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -8073,7 +7745,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 90%) · 구글 ★4.5(14개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 89%) · 구글 ★4.5(14개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -8105,7 +7777,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "status": "hidden",
     "discoveredDate": "2026-12-09",
     "graduatedDate": "",
-    "name": "빛나라 명성 돼지국밥 뼈해장국",
+    "name": "빛나라 명성 돼지국밥",
     "gu": "부산진구",
     "dong": "전포동",
     "address": "부산광역시 부산진구 동성로118번길 16 102동 105,106호",
@@ -8170,7 +7842,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -8178,14 +7850,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 22건(긍정 93%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-12",
-        "text": "오랜 정성과 손맛으로 지역 단골손님들에게 큰 사랑을 받고 있는 부산 동구 의령오리탕 에 다녀왔습니다. 지글지글 고소한 오리불고기부터 얼큰하고 진한 국물의 오리탕까지, 언제 찾아와도 변함없는 맛을...",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 22건(긍정 85%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=18313376375745471231&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -8210,7 +7876,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -8218,13 +7884,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 23건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 23건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-11-09",
-        "text": "범천동에서 옻닭이나 닭요리 관련 식당을 찾고 계실 때 업체 정보를 참고해보시기 좋아요 ✨",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-09-23",
         "text": "안창팽나무집 ☎️ 문의 전화: 051-635-7955 메뉴 문의·예약 상담은 전화로 편하게 문의해보세요 출처:google검색 정성 가득한 보양식을 즐길 수 있는 안창팽나무집 부산 부산진구 범천동에 위치한.....",
@@ -8255,7 +7916,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 11,
     "youtubeChannel": "",
@@ -8263,7 +7924,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 23건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 23건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -8305,7 +7966,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -8313,13 +7974,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-11-04",
-        "text": "편 ✔️ 전체적으로 자극적이지 않고 담백한 맛",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-10-24",
         "text": ": ) ✔ 한눈에 정리 가게 이름 : 원호정 위치 : 부산 동구 중앙대로361번길 36 (수정시장 안, 동구청 밑 해수부 뒤) 영업시간 : 11:00 ~ 20:00 (브레이크 15:00 ~ 17:00) 전화...",
@@ -8355,7 +8011,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 5,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -8363,7 +8019,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 25건(긍정 91%) · 구글 ★4.6(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 25건(긍정 90%) · 구글 ★4.6(5개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -8400,7 +8056,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -8408,7 +8064,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-11-25",
@@ -8440,7 +8096,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -8448,16 +8104,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-10-08",
         "text": "부산 금정구 감자탕 맛집 뼈대루감자탕은 이름처럼 감자탕과... 우거지와 수제비, 감자도 넉넉하게 들어있었고 뼈다귀 고기들도... 얼큰한 감자탕 맛집 뼈대루 후기였습니다! 옒의 한입평 얼큰한 국물이...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-07",
-        "text": "[부산 금정구] 부산대 근처 24시 헬스장 '피트니스 인앤스타 부산대점... 뼈대루감자탕 킹갓맛집(냄새로 느껴짐), 그러나 안가봄 위치 팁 하나. 1층이 감자탕집이라 건물 앞을 지날 때마다 냄새의 유혹이.....",
         "tag": "최신리뷰"
       },
       {
@@ -8490,7 +8141,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -8498,7 +8149,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-10-23",
@@ -8530,7 +8181,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -8538,7 +8189,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -8604,16 +8255,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3달 전",
         "text": "아주 맛있고 신선한 음식과 함께한 멋진 시간이었어요. 따뜻한 환영과 함께 서비스도 훌륭했습니다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-12",
-        "text": "저는 매콤우엉김밥 먹으러 또 방문할 것 같아요 ㅋㅋㅋ",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-20",
-        "text": "익숙한 메뉴부터 조금 색다른 김밥까지 취향에 맞게 골라보세요 :)",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -8640,7 +8281,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 79,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -8648,7 +8289,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 29건(긍정 85%) · 구글 ★4.1(79개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 29건(긍정 83%) · 구글 ★4.1(79개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -8745,7 +8386,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -8753,7 +8394,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 29건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 29건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -8795,7 +8436,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -8803,13 +8444,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 30건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 30건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
-      {
-        "date": "2026-12-04",
-        "text": "주소 - 부산 영도구 동삼로93번길 13 1층 영업시간 - 17:00-00:30 매주 일 휴무 전화번호 -0507-1358-6793 단체 가능,예약 가능, 포장 가능 https://www.instagram....",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-11-27",
         "text": "안녕하세요, 다숨이에요 :) 오늘은 부산 영도 동삼동에서 건식숙성회로 알려진 이자카야, 네타에... 하얀 간판에 IZAKAYA – NETA – 라고 적혀 있어 밤에도 멀리서 알아보기 쉬워요. 입구 옆 배너에...",
@@ -8845,7 +8481,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -8853,13 +8489,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 30건(긍정 91%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 30건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-08-31",
-        "text": "소주 아이셔 ...",
-        "tag": "최근긍정"
-      },
       {
         "date": "2026-06-26",
         "text": "일인 2식 쌉 불가능 알리앙스 할로윈파티 준비 엄마 공부방에서 호박바구니도 조금 얻어옴 부산외대에... 추천 ‘말순이 포차’ 알리앙스에서 시켜먹은 마라엽떡 아주 기름지고 자극적인 맛 후식 붕어빵...",
@@ -8890,7 +8521,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 93,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -8898,7 +8529,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 31건(긍정 88%) · 구글 ★4.3(93개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 31건(긍정 87%) · 구글 ★4.3(93개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -8962,11 +8593,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       },
       {
         "date": "2026-11-25",
-        "text": "싶으시다면 '야키토리 로만'에 꼭 한 번 들러보세요!",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-25",
         "text": "안녕하세요, 곰삼이입니다! 이제 슬슬 연말이 다가오고 있는데요? (머했다고 연말인가요,,,) 연말되면 이제 슬슬~ 가족 모임, 친구 지인 모임들 엄청 많잖아요 저같은 경우는 결혼을 앞두고 있다보니,, 부산에...",
         "tag": "최신리뷰"
       }
@@ -8980,7 +8606,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "status": "hidden",
     "discoveredDate": "2026-12-09",
     "graduatedDate": "",
-    "name": "모디포차 해물탕 닭도리탕",
+    "name": "모디포차",
     "gu": "영도구",
     "dong": "봉래동",
     "address": "부산광역시 영도구 태종로113번길 36 1층",
@@ -8995,7 +8621,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 16,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -9003,7 +8629,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 33건(긍정 93%) · 구글 ★4.7(16개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 33건(긍정 92%) · 구글 ★4.7(16개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -9045,7 +8671,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -9053,17 +8679,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 33건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 33건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
         "text": "가격이 저렴한에 맛도 훌륭하고 친절하기까지 한 꽉찬 육각형 가게",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-09-09",
-        "text": "가능합니당)",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -9090,7 +8711,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -9098,7 +8719,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 36건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 36건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-09",
@@ -9135,7 +8756,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -9143,7 +8764,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -9175,7 +8796,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 9,
     "googleRating": 4.1,
-    "recentPositiveRate": 83,
+    "recentPositiveRate": 81,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -9183,7 +8804,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 83%) · 구글 ★4.1(9개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 81%) · 구글 ★4.1(9개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -9230,7 +8851,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 12,
     "youtubeChannel": "",
@@ -9238,13 +8859,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 42건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 42건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
-      {
-        "date": "2026-11-23",
-        "text": "브레이크타임: 방문 전 네이버 플레이스 또는 매장 전화 확인 권장",
-        "tag": "최근긍정"
-      },
       {
         "date": "2026-10-27",
         "text": "최초로 흑염소 수육을 맛있게 맛보았던 순수 우리돈산 후기입니다. 방문일 10월 초 사진 글 @ 송 관불심 함박골 흑염소 주소:부산광역시 동래구 온천장로 119번 길 58-19 영업시간 : 11시~21시(라스...",
@@ -9275,7 +8891,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -9283,14 +8899,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 42건(긍정 93%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-12-04",
-        "text": "▪️부산 금정구 남산로 20 ▪️051-581-5559 남편이 먼저 다녀와 보고... 좋은 포차인 만큼 대중교통을 이용하면 더욱 편하게 즐길 수 있을듯!... 미니뽕이 잘 보는 유튜브 채널인데ㅎ 메뉴 소개 ...",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 42건(긍정 85%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=16020059372883275457&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -9365,7 +8975,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 12,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -9373,7 +8983,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 43건(긍정 93%) · 구글 ★4.7(12개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 43건(긍정 92%) · 구글 ★4.7(12개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -9470,7 +9080,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 32,
     "googleRating": 4.2,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -9478,7 +9088,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 45건(긍정 86%) · 구글 ★4.2(32개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 45건(긍정 85%) · 구글 ★4.2(32개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -9489,11 +9099,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3달 전",
         "text": "반찬이 맛있는 곰탕 설렁탕\n재방문한 식당 갈비찜",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-09-24",
-        "text": "가족도 부산 잘 다녀올께요",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-08-17",
@@ -9580,7 +9185,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -9588,7 +9193,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 45건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 45건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -9599,11 +9204,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1달 전",
         "text": "송정에 새로운 맛집 특색이 있는 매장이 생긴것 같네요 맛납니다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-20",
-        "text": "그럼 욤이는 다음 맛집 이야기로 돌아올게요 ♥",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-10-05",
@@ -9654,11 +9254,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "갈비살 먹으러 연산동까지 갔었는데 갈필요없습니다.\n동네맛집인데 줄서서 먹는 집입니다.\n고기에 소주 2병 장조림에 소주 1병.\n아주 술꾼이 좋아하는 간입니다.\n드시려면 8시전으로 오시는게 좋을것같습니다.\n그리고 사장님...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-10-27",
-        "text": "여긴 무조건 또 올 집이다.",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -9685,7 +9280,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 11,
     "youtubeChannel": "",
@@ -9693,7 +9288,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 47건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 47건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -9740,7 +9335,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -9748,16 +9343,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 47건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 47건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
         "text": "떡남(떡볶이 만드는 남자)의\n후속작 떡감(떡볶이&감자튀김)\n서울에 비하면 가성비가 비교가 안됨.\n이전에 비해 가격도 오르고\n맛도 바뀌었지만 아직도 최애\n국물 떡볶이 집이다.\n이전의 매콤함은 줄었지만\n여전히 달콤한 감...",
-        "tag": "구글 ★5"
-      },
-      {
-        "date": "구글 · 2년 전 (2024년경)",
-        "text": "맛있었읍니다.",
         "tag": "구글 ★5"
       },
       {
@@ -9795,7 +9385,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 37,
     "googleRating": 4.1,
-    "recentPositiveRate": 84,
+    "recentPositiveRate": 82,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -9803,7 +9393,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 84%) · 구글 ★4.1(37개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 82%) · 구글 ★4.1(37개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -9814,11 +9404,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 6년 전 (2020년경)",
         "text": "정식을 시켰는데 저녁에 손님이 많아져서 급하게 먹은 감이 있지만 친절하시고 음식도 하나하나 다 맛있어서 맛있게 먹었습니다! 족발이 맛나서 따로 족발먹으러 다시 가보려고요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-10-28",
-        "text": "송도에서 족발이 생각나면 다시 찾고 싶은 곳이다. ⸻",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -9845,7 +9430,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 5,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -9853,7 +9438,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 49건(긍정 91%) · 구글 ★4.6(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 49건(긍정 90%) · 구글 ★4.6(5개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -9945,7 +9530,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -9953,7 +9538,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 51건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 51건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -9964,11 +9549,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5달 전",
         "text": "돈까스 강츄츄츄",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-28",
-        "text": "방문일 25.6.5 하단 경양식 돈까스 맛있는곳이 있다고해서 오빠랑 같이 방문했다 가게명도 독특한데 내부 분위기도 일반 돈까스집이랑은 좀 다른 엔틱한 분위기가 풍겼다 샹들리에까지~ㅋㅋ...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-10-26",
@@ -10023,11 +9603,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-28",
         "text": "이번 글은 내돈내산으로 다녀온 후기예요. 냉정역 맛집 찾고 계셨다면 원샾족발 한 번 가보세요 ♡",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-12",
-        "text": "곳~~~",
         "tag": "최신리뷰"
       }
     ],
@@ -10134,11 +9709,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-17",
         "text": "안녕하세요 >.< 오늘은 부산 부전동에서 맛있는 통닭은 물론, 든든한 식사와 포차 감성의 안주까지 한 번에 즐길 수 있는 치킨 맛집 '복계로 통닭' 내돈내산 후기 입니다! 여기가 마늘 숙성으로 닭 특유의.....",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-30",
-        "text": "부전 와 여기 맛있더라 왜 가자하는 줄 알겠더라 그리고 주씨네 갔다가 진달래 갔는데... 1키로 지점 Apec 나루공원 Apec에서 더베이 가는 시점 이때까진 잘 따라 오던데 ...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -10165,7 +9735,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 12,
     "googleRating": 4.1,
-    "recentPositiveRate": 83,
+    "recentPositiveRate": 81,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -10173,7 +9743,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 54건(긍정 83%) · 구글 ★4.1(12개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 54건(긍정 81%) · 구글 ★4.1(12개)",
     "recentReviews": [
       {
         "date": "구글 · 10달 전",
@@ -10184,11 +9754,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 6년 전 (2020년경)",
         "text": "한우만 사용\n주차장이 두대 주차가능..\n도로에 주차단속 감시카메라있음..\n장도 맛있음\n맛집임",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-15",
-        "text": "14 토 이제 진짜 감 잡았음(아님) 자유형만 하다가 평영하니까 넘 잼 남산... 곰탕류를 그닥 좋아하지 않는다는거..ㅋㅋㅋ다먹고나니 왜 다른 가게 음식들이 더 맛있어 보이노 공주 다녀와서 바로 티켓팅한 부...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -10215,7 +9780,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -10223,17 +9788,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 54건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 54건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-07",
         "text": "부산 사상 찜닭 맛집1등 닥공찜닭에 다녀왔습니다. 입구에 도착하니 찜닭이랑 다양한 안주 배너가 나란히 세워져 있어서 대략 어떤 걸 파는지 훑어보고 들어갔네요. 안으로 들어가니 우드톤 테이블이 정돈되어...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-12-06",
-        "text": "사장님두 너무친절하시고 사상맛집 사상심야맛집입니다. 담에또 꼭꼭 들릴게요 단골될거같아요^^",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -10310,7 +9870,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 38,
     "googleRating": 4.2,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -10318,7 +9878,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 58건(긍정 86%) · 구글 ★4.2(38개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 58건(긍정 85%) · 구글 ★4.2(38개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -10329,11 +9889,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "이집 돈까스는 진짜임! 고기가 기본적으로 두툼하고 양도 많고 맛까지 좋음! 만두집인만큼 만두도 맛있음. 만두는 싸이드로 꼭 시켜드시길 추천!\n쫄면을 엄청 좋아해서 항상 시키는데 2연타로 면이 조금 덜익혀나왔던게 아쉬...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-29",
-        "text": "제1막 — 몰락: 강남가(家)의 가장 긴 겨울 이번 화에서 가장 아픈 장면부터 보겠습니다. 강남구... 후계자 이번 주 대사 해운대 매매 +0.01 전환 · 전세 0.22 \"부산의 봄은 나부터\" — 플러스 ...",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-08-03",
@@ -10365,7 +9920,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -10373,17 +9928,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 59건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 59건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
         "text": "국내산 삼겹살이 쫀득쫀득하니 넘 맛있어요. 된장찌게맛이 기막힙니다...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-09-03",
-        "text": "그래서 방문해본 남포동 인근 보수동 맛집",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -10410,7 +9960,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 48,
     "googleRating": 4.2,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -10418,7 +9968,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 60건(긍정 86%) · 구글 ★4.2(48개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 60건(긍정 85%) · 구글 ★4.2(48개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -10489,11 +10039,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-27",
         "text": "화삼덕 부산 금정구 온천장로 138 1층 화삼덕 매일 11:30 - 22:00 (매월 1번째 월요일 휴무) 라스트오더 20:30 가게 앞 주차가능 화삼덕은 오리고기 전문점이에요 오리 숯불고기, 오리불고기, ...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-05",
-        "text": "콜키지 부산 금정구 온천장로 136 대길건물 1층 화장실 내부 / 남녀 분리 / 깔끔 유아의자 있음 / 하부 흡입 불판 유모차 가능한 편 (테이블 간격 넓음) ♿ 휠체어 어려움 (입구 계단) \" 아이랑③ 화...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -10520,7 +10065,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -10528,7 +10073,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 61건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 61건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-25",
@@ -10560,7 +10105,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -10568,17 +10113,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 62건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 62건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-09-18",
         "text": "부산 진구 범천동 범일역 앞 탱탱족발 상가 철거 현장을 살펴보고 부산상가철거의 모습을 살펴보려고 한다. 철거 전 모습부터 철거가 진행되는 과정, 그리고 깔끔하게 정리된 철거 후 모습까지 순서대로...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-17",
-        "text": "불끈낙지보쌈 범일점 부산범일역낙지맛집 불끈낙지보쌈 범일점은 부산 동구 조방로 48에 자리하고... 정용래한의원이 있는 건물 1층에 GS25 편의점이랑 나란히 자리하고 있고, 바로 옆으로는 조방탱탱족발이 붙어...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -10605,7 +10145,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 27,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -10613,7 +10153,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 63건(긍정 87%) · 구글 ★4.3(27개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 63건(긍정 86%) · 구글 ★4.3(27개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -10660,7 +10200,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 41,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -10668,7 +10208,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 64건(긍정 88%) · 구글 ★4.3(41개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 64건(긍정 87%) · 구글 ★4.3(41개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -10715,7 +10255,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -10723,13 +10263,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 64건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 64건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
-      {
-        "date": "2026-10-31",
-        "text": "표지 이미지는 AI 생성 일러스트로 실제 매장 음식과 다를 수 있습니다.",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-09-08",
         "text": "대만족했어요 사직동 맛집 아이와 함께 가족외식 아이오리 부산 동래구 사직동 98-7 영업시간 : 11시 30분 ~ 22시 (브레이크타임 15 ~ 17시, 토, 일 브레이크타임 없음) 주차 : 주차가능 아기의...",
@@ -10789,11 +10324,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-06",
         "text": "부산 수영 술집 한우모듬곱창 맛집 양의 제곱 © 하마. All rights reserved. 양의 제곱 -영업시간 17:00 - 24:00 매주 일요일 정기 휴무 0507-1...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-12-01",
-        "text": "말이라 양의 제곱근과 같은 뜻이에요. 「양의」 없이 「○의 제곱근」이면 답은 두 개라고 기억하면... 필즈수학원 부산 부산진구 백양대로320번길 10 거림빌딩 3층 전화 051-323-0366 제곱근 단원에...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -10820,7 +10350,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -10828,7 +10358,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 64건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 64건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -10875,7 +10405,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -10883,7 +10413,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 66건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 66건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -10970,7 +10500,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -10978,7 +10508,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 67건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 67건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-10-22",
@@ -11020,7 +10550,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -11028,7 +10558,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 69건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 69건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-14",
@@ -11066,28 +10596,23 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 74,
+    "naverReviewCount": 3,
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 1,
+    "recentPositiveRate": 93,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 74건(긍정 95%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-19",
-        "text": "망미중앙시장 63번 고향보리밥 (간판은 초밥이라 되어있으니 참고하세요)",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 93%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": true
   },
   {
     "id": "nv-1fd328c8",
@@ -11106,19 +10631,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFZe3KCoY_FvQH3IKu3jYJjrQWYtbRmTTob7kZX-0HKXBA4uXluk3knLSRHKS8kw4Qx1Y6ODkqkIuEIvxPaaJGazm8SdqXgmH6LPMG4fv6_mZDcR0Tl3wBvpfUgsFLfs_v92-o4g=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 74,
+    "naverReviewCount": 13,
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 1,
+    "recentPositiveRate": 90,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 74건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 13건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -11126,14 +10651,15 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-11-19",
-        "text": "망미중앙시장 63번 고향보리밥 (간판은 초밥이라 되어있으니 참고하세요)",
-        "tag": "최근긍정"
+        "date": "2025-10-12",
+        "text": "양정밥집 고향보리밥 보리밥 좋아하는편! 범일동 ,범내골에 자주가는집이있는데 오늘은 처음 가본 양정밥집 고향보리밥 요즘 이동네에 아파트가 많이 생겨 맛집들이 늘어나는편!! 전메뉴포장가능 따뜻한 사장님...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=9083808245013398919&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-da0fc155",
@@ -11152,29 +10678,24 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 74,
+    "naverReviewCount": 3,
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 1,
+    "recentPositiveRate": 93,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 74건(긍정 95%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-19",
-        "text": "망미중앙시장 63번 고향보리밥 (간판은 초밥이라 되어있으니 참고하세요)",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 93%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=8098624637027691443&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": true
   },
   {
     "id": "nv-28441b99",
@@ -11197,7 +10718,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 20,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -11205,7 +10726,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 74건(긍정 87%) · 구글 ★4.3(20개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 74건(긍정 86%) · 구글 ★4.3(20개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -11292,7 +10813,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 18,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -11300,7 +10821,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 74건(긍정 88%) · 구글 ★4.4(18개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 74건(긍정 87%) · 구글 ★4.4(18개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -11397,7 +10918,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 80,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -11405,7 +10926,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 87%) · 구글 ★4.2(80개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 86%) · 구글 ★4.2(80개)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -11452,7 +10973,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -11460,7 +10981,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 77건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 77건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-11-05",
@@ -11492,7 +11013,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -11500,7 +11021,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 77건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 77건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 9달 전",
@@ -11511,11 +11032,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-04",
         "text": "금성족발 주소: 경상남도 양산시 물금읍 화합4길 15-18 운영시간 : 17:00... 양산부산대학교병원 앞 물금 중심 상권 일대에 자리 잡고 있어... 대표 메뉴인 금성오리지널, 매콤한 감칠맛을 더한 금성...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-12-03",
-        "text": "쓰면 금성순대, 맵찔이 할매김밥, 크림치즈 크래커 중 하나 골라서 받을 수 있어요 근데 알림받기... 족발맛집",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -11592,7 +11108,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -11600,7 +11116,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 82건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 82건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1주 전",
@@ -11642,7 +11158,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 16,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -11650,7 +11166,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 84건(긍정 93%) · 구글 ★4.7(16개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 84건(긍정 92%) · 구글 ★4.7(16개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -11697,7 +11213,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 14,
     "youtubeChannel": "",
@@ -11705,7 +11221,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 85건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 85건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -11768,11 +11284,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★4"
       },
       {
-        "date": "2026-11-28",
-        "text": "이번에 전시볼겸 바람쐴겸 부산에 다녀왔어요 광안리는 자주 가서 해운대 올만에 다녀왔어요(는 여름에... 갔어요 생맥주랑 기본사시미 그리고 가지구이토마토소스 주문했어요...",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-09-19",
         "text": "해운대 달맞이길에 있는 이자카야 큐노입니다. 부산 해운대구 달맞이길117번나길 141. 이날은 4명이 함께 갔습니다. 덕분에 이것저것 다양하게 주문해서 여러 메뉴를 먹어볼 수 있었는데 사실 저는 대접받으러 ...",
         "tag": "최신리뷰"
@@ -11802,7 +11313,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -11810,17 +11321,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 87건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 87건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 9달 전",
         "text": "포차분위기\n연탄 불맛이 강한 메뉴들\n기본으로주는 주전자 오뎅, 셀프 볶음밥등\n메뉴의 맛도 좋고 분위기좋음",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-03",
-        "text": "함께 일하는 친구와 단둘이 회식~ 메뉴 고르다가 술집이긴 한데 주꾸미 맛있는 곳 있다고 해서 가게 되었다. 우린 술 안 먹고 밥 먹으러~~~ 가게 내부 밥 먹으러 왔는데... 주꾸미 소가 38,000원 ㅠ ...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-07",
@@ -11852,7 +11358,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -11860,17 +11366,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 87건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 87건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
         "text": "저렴하게 제철음식으로 한 잔 할 수 있는 숨은 보석. (사진의 굴은 단 돈 1만원!!!!)",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-23",
-        "text": "경로) · 상품 링크: 네이버 쇼핑 커넥트 (판매 발생 시 수수료를 받아요)",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-05",
@@ -11902,7 +11403,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -11910,7 +11411,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 87건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 87건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-27",
@@ -11920,11 +11421,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-08-07",
         "text": "그래서 점심시간에 부산 사상구청 근처 '호호면옥'에 다녀왔습니다. 얼치기(물비빔냉면)와 평양식 물냉면, 그리고 만족스러웠던 온육수까 직접 맛본 후기를 소개해드리겠습니다. 부산 사상구 사상로71 B동 1층.....",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-07-25",
-        "text": "평양냉면의 '남포면옥'이 소개되어 있고 속초의 50년 역사의 함흥냉면이 있으며 경주 노동동에 있는 평양냉면도 소개되고 부산 동래구 금강공원 앞 호호면옥의 냉면도 적혀 있는데, 그곳에 대전 유성의 숯골원...",
         "tag": "최근긍정"
       }
     ],
@@ -12006,7 +11502,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 30,
     "googleRating": 4.4,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -12014,7 +11510,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 88건(긍정 89%) · 구글 ★4.4(30개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 88건(긍정 88%) · 구글 ★4.4(30개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -12030,11 +11526,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-09",
         "text": "점심은 닛코초밥 8p 초밥세트 11,000원, 모듬초밥 10p 초밥세트 13... 조금 더 욕심내면 맛보기 스페샬 참다랑어회 55,000원! 둘이서... 두세요 더닛코 (부산 동구 초량동) 플레이스 지도: ...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-12-03",
-        "text": "귀여운 나 그냥 박고싶었음 케 어묵을 사랑합니다 어묵을 더 맛있게 먹을 수 있는 겨울을 사랑합니다... 저녁으로 부산역 초량 근처 초밥 맛잇떠욤 참치초밥에서 기름이 가득가득한게 입에 넣자마자...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -12061,7 +11552,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -12069,7 +11560,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 89건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 89건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2주 전",
@@ -12080,11 +11571,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 6달 전",
         "text": "바쁜 하루 끝에 친구랑 기분 좋게 한잔하려고 들른 동래 미친막창! 테이블 간격이 살짝 좁아서 북적이는 느낌은 있지만, 직원분들이 다들 너무 친절하셔서 오히려 기분 좋게 즐기다 왔습니다. 막창 특유의 잡내가 하나도 없...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-17",
-        "text": "얼큰라면 너무 맛있어서 막창이랑 뚝딱. 나.. 막창+라면 조합에 빠짐. 후식까지 이제 동래 가면 미남역까지 올라 가서 이거 먹을 것. 너무 맛있는 막창, 또 갈 테니 기다려주세요..♡",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-10-20",
@@ -12116,7 +11602,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -12124,7 +11610,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 90건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 90건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -12171,7 +11657,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 20,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -12179,7 +11665,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 90건(긍정 92%) · 구글 ★4.6(20개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 90건(긍정 91%) · 구글 ★4.6(20개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -12226,7 +11712,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 36,
     "googleRating": 4.1,
-    "recentPositiveRate": 84,
+    "recentPositiveRate": 82,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -12234,7 +11720,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 91건(긍정 84%) · 구글 ★4.1(36개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 91건(긍정 82%) · 구글 ★4.1(36개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -12276,7 +11762,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 5,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -12284,7 +11770,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 91건(긍정 88%) · 구글 ★4.4(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 91건(긍정 87%) · 구글 ★4.4(5개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -12326,7 +11812,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 91,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -12334,7 +11820,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 91건(긍정 90%) · 구글 ★4.4(91개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 91건(긍정 89%) · 구글 ★4.4(91개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -12350,11 +11836,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-10-04",
         "text": "부산에서 10월 초 꽃구경할 곳을 찾는다면 이번에는 낙동강... 근처 추천 맛집 해남쌈밥 화명생태공원에서 화명동 쪽으로 이동해 식사를 연결하기 좋은 한식당이에요. 쌈밥을 중심으로 여러 반찬이...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-27",
-        "text": "순삭해버린 해남쌈집 동네에서 소소하게 집밥 먹고싶다 할때 한번 들려보세용 :) 부산쌈밥",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -12381,7 +11862,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 117,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -12389,7 +11870,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 92건(긍정 87%) · 구글 ★4.2(117개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 92건(긍정 86%) · 구글 ★4.2(117개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -12476,7 +11957,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -12484,16 +11965,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-10-24",
         "text": "모라 왓쇼이짱 대표이미지 본 포스팅은 직접 방문하여 자비로... 처음에는 왓쇼이짱이라는 이름이 특이해서 어떤 곳인가 검색해 봤는데... 그럼 모라 맛집 왓쇼이짱 후기 시작해 볼게요 :) 모라 왓쇼이짱 내,외...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-28",
-        "text": "왓쇼이짱",
         "tag": "최근긍정"
       },
       {
@@ -12581,7 +12057,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 53,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -12589,7 +12065,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 97건(긍정 88%) · 구글 ★4.3(53개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 97건(긍정 87%) · 구글 ★4.3(53개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -12636,7 +12112,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -12644,7 +12120,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 98건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 98건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-02",
@@ -12741,7 +12217,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 190,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -12749,7 +12225,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 99건(긍정 85%) · 구글 ★4.1(190개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 99건(긍정 83%) · 구글 ★4.1(190개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -12791,7 +12267,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 129,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -12799,7 +12275,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 100건(긍정 85%) · 구글 ★4.1(129개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 100건(긍정 83%) · 구글 ★4.1(129개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -12810,11 +12286,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 6년 전 (2020년경)",
         "text": "숯불에 구워먹는 양곱창이 맛있다. 깨끗하고 홀서비스도 괜찮으편이다.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-06-30",
-        "text": "맛있었을 거다 안매워서 계란찜이 활약을 덜했다 의외로 쌈장도 잘 어울림",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -12860,11 +12331,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "오홋. 부산 태국 국수중에 아주 맛있어요. 해장용으로도 좋고 식사로도 좋아요.\n개인적으로 베트남국수보다 타이국수를 더 좋아하는데.\n완전 강추.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-06",
-        "text": "가 본 지 오래라 음식으로나마 달래보려 태국음식점을 검색해 보니 어랏 집 근처에 랭쌥을 파는 데가 있습니다. 가격도 좋은 8천 원대라 안 가볼 수가 읍습니다. 바로 남천해변시장으로 출동해 봅니다. 영업시간....",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-07-21",
@@ -12915,11 +12381,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5달 전",
         "text": "송도 해수욕장에서 도보 3~5분 여 거리에 있는 식당으로 관광객 위주의 식당이 아니라서인지 가격대비 반찬이 한상 가득 나와서 가성비 좋은 편임. 인당 생선구이 1마리씩 포함 반찬이 모두 맛있고 꼬막이 싱싱해서 더욱 ...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-10-30",
-        "text": "갈치구이만 먹어봤지 서대구이라뉘 ♀️♀️ 쫠깃쫠깃 꼬득꼬득해서 갈비처럼 손으로 잡고 뜯어드세요~~ 설겆이 했다 ㅋㅋ 잘먹었습니다 귀한 서대구이와 꼬막무침 맛집",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-10-25",
@@ -13006,7 +12467,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -13014,7 +12475,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 107건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 107건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -13075,11 +12536,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-02",
         "text": "난로회관은 부산 수영구 광안로61번가길 17 1층에 위치한 소고기구이 업소로, 주소와 전화번호(0507-1458-6393)는 공개되어 있어 사전 연락이 가능합니다. 사진이 많은 이미지 리뷰와 방문자 통계를 ...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-04",
-        "text": "왜 인지는 알수가없슴(난로가 없던디?) 광안리해변을 거닐다 고기고플때면 찾아가 오븟하게...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -13106,7 +12562,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 35,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -13114,7 +12570,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 109건(긍정 92%) · 구글 ★4.6(35개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 109건(긍정 91%) · 구글 ★4.6(35개)",
     "recentReviews": [
       {
         "date": "구글 · 2주 전",
@@ -13161,7 +12617,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -13169,7 +12625,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 112건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 112건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -13211,7 +12667,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 13,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -13219,7 +12675,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 112건(긍정 91%) · 구글 ★4.6(13개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 112건(긍정 90%) · 구글 ★4.6(13개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -13230,11 +12686,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4달 전",
         "text": "호텔에서 가장 가까운 가게에서 소꼬리탕을 먹어보기로 했어요 (약 15,000원). 정말 맛있었어요! 진하고 뽀얀 국물에 부드럽고 쫄깃한 소꼬리, 그리고 풍부한 콜라겐까지 더해져 따뜻하고 든든한 브런치였어요. 😋",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-11",
-        "text": "서울깍두기(서울아님) 부산 부전동(서면역 12번 출구) ⏰ 월~토 09:00-21:00 ✅정기휴무 일요일... 부전수육 ...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -13261,7 +12712,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 15,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -13269,7 +12720,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 113건(긍정 85%) · 구글 ★4.2(15개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 113건(긍정 83%) · 구글 ★4.2(15개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -13280,16 +12731,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "주차장 상사건물o\n식전 바게트 마늘빵 주는게 맛있음.\n추가는 비용.\n대체적으로 파스타 잘 만드심.\n피자도 맛잇음.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-21",
-        "text": "내돈내산 아니다~ 그래서 이렇게 맛있는 곳을 소개시켜주셔서 너무 즐거운 시간이었습니다~ 사진을 조금밖에 못찍어서 이렇게 포스팅 마치네요 ㅎㅎ",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-09",
-        "text": "감사합니다 # #",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -13316,7 +12757,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -13324,7 +12765,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 114건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 114건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-05",
@@ -13421,7 +12862,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 11,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -13429,7 +12870,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 118건(긍정 87%) · 구글 ★4.3(11개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 118건(긍정 86%) · 구글 ★4.3(11개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -13445,11 +12886,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-10",
         "text": "우리가 사랑하는 포헤미안 부산에서 제일 마싯는 분짜집임 아 여기 또 가고 싶네.. 고오급진 맛 그냥 가면 아쉬울 거라며 쿠키를 사주심 결혼식 다녀온다고,, 차려입었다 한 달에 한 번씩 가는 .. 발...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-26",
-        "text": "주소 : 부산 해운대구 해운대로483번길 13-4 지상1층 영업시간 : 월요일 휴무 월~수 11:00am~15:00pm(라스트오더 14:20pm) 금~일 11:00am~20:30pm(라스트오더 19:50pm...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -13476,7 +12912,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -13484,17 +12920,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 118건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 118건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 9달 전",
         "text": "돼지갈비, 장어구이 전문. 주방에서 구워서 나와 먹기 편함. 장어구이는 술안주, 돼지갈비는 아이들 먹기 좋음. 같이 나오는 장어탕 덕택에 먹은 후 속도 편함. 새우장도 나오는데 음식이 전반적으로 맛있음.\n단점 주차가...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-07-26",
-        "text": "남은 휴일 모두 화이팅이에요 ❤️",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -13521,7 +12952,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 11,
     "youtubeChannel": "",
@@ -13529,7 +12960,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 120건(긍정 86%) · 구글 ★4.3(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 120건(긍정 85%) · 구글 ★4.3(3개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -13576,7 +13007,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 46,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -13584,7 +13015,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 120건(긍정 90%) · 구글 ★4.4(46개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 120건(긍정 89%) · 구글 ★4.4(46개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -13595,11 +13026,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "간판은 낙지이지만 사실 낙지보다 오리전골과 오리주물럭이 더 맛있는 집\n밑반찬도 매번 다르게 나와서 먹는 즐거움이 있는 식당입니다\n오리가 질기지 않아서 야들야들 쫄깃쫄깃 해요\n오리주물럭도 양념이 짭쪼롬해서 야채와 함께...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-04",
-        "text": "추천드려요",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -13626,7 +13052,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 20,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -13634,7 +13060,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 125건(긍정 93%) · 구글 ★4.7(20개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 125건(긍정 92%) · 구글 ★4.7(20개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -13645,11 +13071,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4달 전",
         "text": "푸짐한 정식 맛집",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-02",
-        "text": "메뉴 가격과 영업시간, 휴무일은 변경될 수 있으므로 방문 전 매장에 확인하시기 바랍니다.",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-10-12",
@@ -13705,11 +13126,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-08",
         "text": "뚜벅뚜벅 걸어서 도착한 에트렌느 주소 부산광역시 동래구 미남로 47-6 1층 에트렌느 ⏰️ 영업 시간 ⏰️ 월요일 휴무 화 - 금 11:00 ~ 21:00 토 - 일 11:00 ~ 21:30 (마감 1시간 ...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-18",
-        "text": "작년 기억 완전히 이자뿌쓰요~ 배불러서 온천천 걷다가 동래역 구경까지! 그리고 돌아오는 길에 다시 팥빙수 먹기",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -13736,7 +13152,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -13744,7 +13160,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 126건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 126건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-22",
@@ -13806,11 +13222,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-10-22",
-        "text": "위치 부산 기장군 일광읍 화용길 53-47 1층 영업시간 10:00-17:00(월-금)... 메뉴판 추천하는 메뉴로는 아워 플레이트랑 유자 닭다리 스테리크... 커피와 함께 브런치를 즐기고 싶은 날, 친구와...",
-        "tag": "최근긍정"
-      },
-      {
         "date": "2026-09-21",
         "text": "서울 리크커피클럽/ 광나루한강공원/ 광진교8번가/ 굴래/ 노타임포유 부산 웨이다오/ 김종구 치킨/ 달맞이길/ 브라운핸즈 통영 동피랑... 와ㅏㅏㅏㅏㅏ진짜 커피 너무 맛있어 하나 더먹고 싶었음,, 감성 한가득...",
         "tag": "최근긍정"
@@ -13840,7 +13251,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 91,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -13848,7 +13259,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 128건(긍정 87%) · 구글 ★4.2(91개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 128건(긍정 86%) · 구글 ★4.2(91개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -13864,11 +13275,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-08",
         "text": "초량이바구양지국밥 대표 음식: 양지국밥, 스지국밥, 도가니국밥 주소: 부산광역시 동구 초량로 117 연락처: 051-467-0847 3....",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-29",
-        "text": "돼지고기 국밥과는 다른 담백한 소고기 국물 요리를 맛볼 수 있으며, 양지와 한우 스지, 도가니 등을... 필요",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -13895,7 +13301,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 10,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -13903,7 +13309,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 129건(긍정 90%) · 구글 ★4.5(10개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 129건(긍정 89%) · 구글 ★4.5(10개)",
     "recentReviews": [
       {
         "date": "구글 · 12달 전",
@@ -13950,7 +13356,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 42,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -13958,7 +13364,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 130건(긍정 88%) · 구글 ★4.3(42개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 130건(긍정 87%) · 구글 ★4.3(42개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -13969,11 +13375,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "국밥은 그저그렇지만 반찬은 자유롭게 다양한 종류를 먹을수 있어서 좋아요",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "개맛도리 돼지국밥을 못 먹는거임 ㅜㅜ 서울엔 순대국밥은 넘쳐나는데 부산식 돼지국밥은 잘 없거나 맛... 메뉴는 이렇다 나는 섞어국밥(내장+돼지고기)랑 돼지국밥만 먹어봄! 돌곱창도 존맛일거같은데...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -14000,7 +13401,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 49,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -14008,7 +13409,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 133건(긍정 88%) · 구글 ★4.3(49개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 133건(긍정 87%) · 구글 ★4.3(49개)",
     "recentReviews": [
       {
         "date": "구글 · 1주 전",
@@ -14019,11 +13420,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "크리스마스 이브에 구글평점과 주인장의 댓글 응답이 성실해서 방문, 냉채족발 포장을 했는데, 기본 반찬부터 아주 신선하고, 냉채 족발도 아주 맛있었음.\n와이프 부터 아이들까지 모두 만족한 음식이었음.\n초심을 잃지말...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-04",
-        "text": "가능 조아보쌈은 용호동에서 입소문난 맛집인데 범일동에도 직영점이 오픈했더라구요! 집 근처에 있는... 부산가성비맛집",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -14050,7 +13446,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 110,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -14058,7 +13454,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 135건(긍정 85%) · 구글 ★4.1(110개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 135건(긍정 83%) · 구글 ★4.1(110개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -14100,7 +13496,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 105,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 13,
     "youtubeChannel": "",
@@ -14108,7 +13504,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 137건(긍정 85%) · 구글 ★4.1(105개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 137건(긍정 83%) · 구글 ★4.1(105개)",
     "recentReviews": [
       {
         "date": "구글 · 1주 전",
@@ -14155,7 +13551,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 38,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -14163,7 +13559,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 137건(긍정 92%) · 구글 ★4.6(38개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 137건(긍정 91%) · 구글 ★4.6(38개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -14210,7 +13606,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -14218,7 +13614,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 137건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 137건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -14260,7 +13656,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -14268,13 +13664,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 137건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 137건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-12-04",
-        "text": "많다 15분 만에 22접시 푸파 끝내고 나옴 토요일 아침부터 비염 ㅠ 진송추어탕 몸보신하러... 남편 부산 나가려다가 그냥 동네에서 양고기 냠냠 프렌치렉이 역시 맛있어욤 오랜만에 네컷.....",
-        "tag": "최근긍정"
-      },
       {
         "date": "2026-11-03",
         "text": "즌함니다 부산와서 우리집오면 맛난거 해주께 유니정 _< 정순씨가 싸준 나물 짬처리하러 바리바리... 역시나 우마스기 이짜식 이거 진짜 사진 핑계로 나 부려먹는다니까? 얼마나 박박 닦았으면 광이 화면 뚫고.....",
@@ -14306,39 +13697,30 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 138,
+    "naverReviewCount": 49,
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
-    "recentReviewCount30d": 4,
+    "recentPositiveRate": 90,
+    "recentReviewCount30d": 3,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 138건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 49건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
-        "date": "2026-12-03",
-        "text": "모정식은 부산광역시 수영구 광남로 22(남천동 11-1) 1층에 위치한 로컬 한식당입니다. 화려한 관광객용 맛집이라기보다 동네 단골이나 직장인, 운동하는 분들이 든든한 집밥 스타일의 한 끼를 해결하러 찾는....",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-27",
-        "text": "만들어놓고주시는분위기다 식당이름처럼 화려한 음식은 아니지만 집밥처럼 편안하게 먹을 수 있는 한...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-11",
-        "text": "❷[점심] 카페에서 빵과 커피 | -₩19,400원 [변동][필요] 부산에... ❺[저녁] 모정식당 | ₩20,000원 [변동][필요][흡족한] 불꽃축제 보기전 맛집을 가려다 줄이 너무 길어 옆에 있는 식당...",
-        "tag": "최신리뷰"
+        "date": "2026-11-29",
+        "text": "장쑥뜸 뜨고 든든하게 한 끼, 남천동맛집 모정식당 다녀온 후기 이거 인스타 뜰 때부터 가고 싶었던... 남천동 계신 분들 꼭 가보세요. 정관 살 때 집 근처에 식당이 있었는데, 4남매 키우면서 밥을 제대로...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=15870691604159301533&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-0a254747",
@@ -14357,39 +13739,24 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 139,
+    "naverReviewCount": 3,
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 7,
+    "recentPositiveRate": 93,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 139건(긍정 96%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-23",
-        "text": "부산 서면 카와루라멘 배달 차슈 추가해서 먹어본 후기 매일 AM 09:00 ~ PM 21:00(목요일은 ~15:00까지)... 카와루라멘 서면점 점보 카와루 돈코츠라멘 후기 시작할게요~ 갑자기 무슨 할인 떠...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-08-08",
-        "text": "카와루라멘은 목포를 시작으로 부산에도 가맹점이 계속 생기고 있고 이번에 남악점도 오픈했더라구요... 느껴졌던 카와루라멘! 라멘 좋아하시는 분들 정통 일본식 라멘맛을 느끼고 싶으신 분들 아이와 함께...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-08-01",
-        "text": "ㅎㅎㅎ 카와루 라멘 @kawaru_official 11:00 ~ 20:30 (14:50 ~ 17:00 브레이크 타임) (14... 특히 부산, 경남 쪽으로 지점이 정말 많던데 본점이 목포에 있다는 사실이 너...",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 93%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=8219236756567214703&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": true
   },
   {
     "id": "nv-7bcd970a",
@@ -14408,39 +13775,35 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 139,
+    "naverReviewCount": 3,
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 7,
+    "recentPositiveRate": 93,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 139건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
-        "date": "2026-11-23",
-        "text": "부산 서면 카와루라멘 배달 차슈 추가해서 먹어본 후기 매일 AM 09:00 ~ PM 21:00(목요일은 ~15:00까지)... 카와루라멘 서면점 점보 카와루 돈코츠라멘 후기 시작할게요~ 갑자기 무슨 할인 떠...",
-        "tag": "최신리뷰"
+        "date": "2023-06-23",
+        "text": "지도보고 찾아가실 분은 카와루라멘 검색하시면 옆옆집이에요. 해운대 반여동 맛집 할매국수 원래 있던곳에서 이전해 깔끔해요. 내부도 그렇고 식기류도 진짜 빤딱빤딱하게 관리하셨어요. 조리하는 곳도 다...",
+        "tag": "지점블로그"
       },
       {
-        "date": "2026-08-08",
-        "text": "카와루라멘은 목포를 시작으로 부산에도 가맹점이 계속 생기고 있고 이번에 남악점도 오픈했더라구요... 느껴졌던 카와루라멘! 라멘 좋아하시는 분들 정통 일본식 라멘맛을 느끼고 싶으신 분들 아이와 함께...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-08-01",
-        "text": "ㅎㅎㅎ 카와루 라멘 @kawaru_official 11:00 ~ 20:30 (14:50 ~ 17:00 브레이크 타임) (14... 특히 부산, 경남 쪽으로 지점이 정말 많던데 본점이 목포에 있다는 사실이 너...",
-        "tag": "최근긍정"
+        "date": "2021-04-03",
+        "text": "2021/02/15 군침 도네 내 최애 라멘집이 된 카와루 라멘 주소 : 부산광역시 해운대구 반여동 1291-984 1층 폭탄 규동 제발 드셔주세요 ,,, 퐁신퐁신 귀엽군 스타벅스 부드러운 생크림 카스텔라 너무 맛있오 산책...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=16229606699291234387&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-ee95a0e2",
@@ -14459,39 +13822,35 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 139,
+    "naverReviewCount": 4,
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 7,
+    "recentPositiveRate": 94,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 139건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
-        "date": "2026-11-23",
-        "text": "부산 서면 카와루라멘 배달 차슈 추가해서 먹어본 후기 매일 AM 09:00 ~ PM 21:00(목요일은 ~15:00까지)... 카와루라멘 서면점 점보 카와루 돈코츠라멘 후기 시작할게요~ 갑자기 무슨 할인 떠...",
-        "tag": "최신리뷰"
+        "date": "2021-09-01",
+        "text": "그래도 좋아하셨당 ㅋㅋㅋㅋㅋ 평일 낮에 오니 사람도 없어서 더 좋았움 8/10 점심 하단 카와루라멘... 역시 네일리즈 언니가 최고 ㅋㅋㅋㅋㅋㅋ 원하는 디자인 보여주면 척척해주심 8/25...",
+        "tag": "지점블로그"
       },
       {
-        "date": "2026-08-08",
-        "text": "카와루라멘은 목포를 시작으로 부산에도 가맹점이 계속 생기고 있고 이번에 남악점도 오픈했더라구요... 느껴졌던 카와루라멘! 라멘 좋아하시는 분들 정통 일본식 라멘맛을 느끼고 싶으신 분들 아이와 함께...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-08-01",
-        "text": "ㅎㅎㅎ 카와루 라멘 @kawaru_official 11:00 ~ 20:30 (14:50 ~ 17:00 브레이크 타임) (14... 특히 부산, 경남 쪽으로 지점이 정말 많던데 본점이 목포에 있다는 사실이 너...",
-        "tag": "최근긍정"
+        "date": "2021-06-13",
+        "text": "해서 당리동맛집 카와루라멘에서 돈코츠라멘을 시켜 봤습니다 ~! 우선 여기는 배달밖에 안되는 곳인것 같아요 ~! 돈코츠라멘 2개에 차돌라멘 매운정도는 2단계 미니미니 만두튀김 1개 빅 왕새우튀김 이렇게 시켜...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=15485852275626122495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-a166c919",
@@ -14510,39 +13869,30 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 139,
+    "naverReviewCount": 3,
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 7,
+    "recentPositiveRate": 90,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 139건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
         "text": "이집작년에 맛나게먹었는데 어디로 가셨는지 아시는분?",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-23",
-        "text": "부산 서면 카와루라멘 배달 차슈 추가해서 먹어본 후기 매일 AM 09:00 ~ PM 21:00(목요일은 ~15:00까지)... 카와루라멘 서면점 점보 카와루 돈코츠라멘 후기 시작할게요~ 갑자기 무슨 할인 떠...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-08-08",
-        "text": "카와루라멘은 목포를 시작으로 부산에도 가맹점이 계속 생기고 있고 이번에 남악점도 오픈했더라구요... 느껴졌던 카와루라멘! 라멘 좋아하시는 분들 정통 일본식 라멘맛을 느끼고 싶으신 분들 아이와 함께...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=1797246763439347106&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": true
   },
   {
     "id": "nv-0afd57d4",
@@ -14565,7 +13915,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -14573,22 +13923,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
         "text": "금요일 저녁 시간에 방문 했는데 자리가 없을만큼 손님이 많음.\n주로 포장했었는데 매장에서 먹으니 매운탕과 야채밥이 저렴하게 제공되고 따로 뒷처리할 필요없어 좋음.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "횟집1980 위치와 영업시간 매장은 경남 양산시 물금읍 화합4길 17-10에 있어요. 양산부산대학교병원 앞 범어 택지에 자리해... 있는 횟집1980으로 갈것 같아요.",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-20",
-        "text": "양산물금회식장소 양산두꺼비횟집방어",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -14615,7 +13955,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.7,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -14623,7 +13963,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 92%) · 구글 ★4.7(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 91%) · 구글 ★4.7(3개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -14634,11 +13974,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "정말 맛있는 쌀국수 🍲😋",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-24",
-        "text": "감사합니다 # #",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-19",
@@ -14670,7 +14005,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 6,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -14678,7 +14013,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 93%) · 구글 ★4.7(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 92%) · 구글 ★4.7(6개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -14689,11 +14024,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "국보집은 부산의 오래된 노포이다. 국수와 보쌈이 맛있는 해운대, 구포 맛집이다. 60년 이상 전통의 양푼이 멸치국수 전문점으로 기본 육수는 남해산 멸치와 디포리로 국물을 내는 맛집이다. 가격이 적당하고 좋은 집으로 ...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-05",
-        "text": "이용)",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -14720,7 +14050,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -14728,7 +14058,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -14820,7 +14150,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 98,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -14828,7 +14158,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 144건(긍정 87%) · 구글 ★4.2(98개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 144건(긍정 86%) · 구글 ★4.2(98개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -14839,11 +14169,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "화명동에서 맥주를 마고싶다? 킹베 싸악~\n맥주에 미뗘버린 녀석이 소개를 해준 화명동 맥주집\n퇴근 또는 운동 후 킹베에서 기린이찌방 생맥주를 마시면 그날의 피로는 끝!!!\n라면, 꼬지, 가라아게 시켜서 생맥 두잔 후 ...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-28",
-        "text": "⏰️영업시간: 월요일~토요일 18:00 ~ 24:00 (일요일 휴무) 화명역 1번 출구에서 334m ☎️051-362-7634",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-26",
@@ -14875,7 +14200,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 17,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -14883,7 +14208,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 144건(긍정 90%) · 구글 ★4.5(17개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 144건(긍정 89%) · 구글 ★4.5(17개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -14930,7 +14255,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 8,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -14938,7 +14263,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 146건(긍정 86%) · 구글 ★4.3(8개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 146건(긍정 85%) · 구글 ★4.3(8개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -14985,7 +14310,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 73,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -14993,7 +14318,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 148건(긍정 90%) · 구글 ★4.4(73개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 148건(긍정 89%) · 구글 ★4.4(73개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -15035,7 +14360,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 11,
     "youtubeChannel": "",
@@ -15043,13 +14368,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 148건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 148건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-09-28",
-        "text": "☘️",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-08-25",
         "text": "그날은 사케를 마셔볼 생각입니다. [정보 정리] 상호: 이자카야 데부(でぶ) 위치: 부산 북구 덕천2길 98-1 1층 예약: 필수 좌석: 다찌석 약 10석 + 룸 테이블 주차: 골목 안쪽, 인근 주차공간 없...",
@@ -15085,7 +14405,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 262,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -15093,7 +14413,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 150건(긍정 87%) · 구글 ★4.2(262개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 150건(긍정 86%) · 구글 ★4.2(262개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -15135,7 +14455,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 42,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -15143,7 +14463,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 150건(긍정 91%) · 구글 ★4.5(42개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 150건(긍정 90%) · 구글 ★4.5(42개)",
     "recentReviews": [
       {
         "date": "구글 · 10달 전",
@@ -15185,7 +14505,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -15193,13 +14513,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 152건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 152건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-11-08",
-        "text": "광주토속정 (서구 치평동) - 남도 젓갈과 제철 나물로 차려낸 건강한 쌈밥 정식 * 남도향토음식점 (북구... 동동 부산식 밀면 * 광주 콩국수 명가 (설탕 vs 소금) (서구 농성동) - 여름철 진하게 갈...",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-09-05",
         "text": "본점> *관철동 <토속정> 대방어회,홍어삼합,민어회,병어조림 관철동 <황소고집> 종각역4번. 10:30~21.... 관훈동 <부산식당> 관훈동 <선천> 한정식 관훈동 <산내리한정식> 한정식 관훈동 <양반댁>...",
@@ -15253,11 +14568,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-05",
         "text": "바로 포스팅해보겠습니닷 ⁼³₌₃ 고봉식당 위치 & 영업정보 부산 영도구 태종로65번길 5 1층 [우리은행 영도지점 옆 골목] (영도경찰서 버스정류장 도보1분거리) 매주 일요일 휴무 월-토 11:00 - 21...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-31",
-        "text": "감천문화마을축제 ㆍ영도다리축제ㆍ고봉식당 ㆍ부산비엔날레 (남고 ㆍ영도물양장 스페이스 원지 카페) ㆍ 광안리 드론쇼 7시 ㆍ9시 트로이의 신화 코스 추천! [네이버지도]...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -15284,7 +14594,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -15292,7 +14602,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 152건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 152건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -15303,11 +14613,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-04",
         "text": "부산여행 평범한 코스는 지루한 당신 시장투어 어떠세요? 부산... 근처 숙박하시는 분들은 포장해서 술 안주로도 딱 좋을 것 같더라구요 2.백피그족 족발 색깔부터 눈길을...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-06-20",
-        "text": "토성동 부산대학교 병원에 볼일이 있어 점심을 먹은 곳은 볶음밥은 맛있었지만 물만두는... 가족들은 이 입에 착착 붙었음. 5월 어느 날의 아침 식사. 5월 어느 날의 점심식사.",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -15334,7 +14639,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 51,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -15342,7 +14647,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 152건(긍정 87%) · 구글 ★4.2(51개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 152건(긍정 86%) · 구글 ★4.2(51개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -15389,7 +14694,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 60,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -15397,7 +14702,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 152건(긍정 85%) · 구글 ★4.1(60개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 152건(긍정 83%) · 구글 ★4.1(60개)",
     "recentReviews": [
       {
         "date": "구글 · 9달 전",
@@ -15444,7 +14749,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -15452,7 +14757,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 152건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 152건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -15462,11 +14767,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-12-02",
         "text": "9 돈까스 데미그라스 세트 15,500원 사케동, 오픈 주방 상황별 한 줄 정리 상황 추천 식당 이유 한 줄 가장 저렴하게 츠카정 · 부산대 카츠안 등심카츠 8,900원 / 10,000원 치즈카츠 츠카정 ·...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-07",
-        "text": "ㅎㅎ ✏️총평 부산여행을 하거나~ 기장에 방문할 일이 있다면 방문해서 먹어봐도 손색없을 맛있는 선택!",
         "tag": "최근긍정"
       }
     ],
@@ -15494,7 +14794,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 6,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -15502,7 +14802,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 153건(긍정 85%) · 구글 ★4.2(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 153건(긍정 83%) · 구글 ★4.2(6개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -15549,7 +14849,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 17,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -15557,7 +14857,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 153건(긍정 91%) · 구글 ★4.6(17개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 153건(긍정 90%) · 구글 ★4.6(17개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -15604,7 +14904,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 29,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -15612,7 +14912,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 153건(긍정 93%) · 구글 ★4.7(29개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 153건(긍정 92%) · 구글 ★4.7(29개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -15623,11 +14923,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4달 전",
         "text": "내부도 깨끗하고 물, 비빔냉면 정말 맛있게 먹었습니다 !\n직원분들도 친절하고 사상역이랑 가까워서 부산 방문하게되명 자주올게요 !",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "쌀쌀한 날씨에 ~~~~~ 몸 보신할때 ~~~~~ 생각나는 갈비탕, 설렁탕 추천드려요",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-24",
@@ -15714,7 +15009,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 83,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -15722,7 +15017,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 156건(긍정 87%) · 구글 ★4.2(83개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 156건(긍정 86%) · 구글 ★4.2(83개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -15769,7 +15064,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 28,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 8,
     "youtubeChannel": "",
@@ -15777,7 +15072,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 158건(긍정 87%) · 구글 ★4.3(28개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 158건(긍정 86%) · 구글 ★4.3(28개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -15879,7 +15174,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 23,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -15887,7 +15182,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 159건(긍정 90%) · 구글 ★4.5(23개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 159건(긍정 89%) · 구글 ★4.5(23개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -15898,16 +15193,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "재첩 잔뜩 들어간 국물이 아주 시원하고 좋습니다.\n해장으로 완벽한 음식!",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "정갈한 밑반찬과 특제양념소스에 알이 꽉찬 재첩이 듬뿍들어간다. 슥슥 비벼서 먹으면 든든한 한끼가 된다. 시원한 재첩국은 해장으로도 최고의 식사이다.",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-14",
-        "text": "할매재첩국 주차장을 끼고 같이 운영하는 식당이 양쪽으로 있다 양쪽으로 있는... 그릇에 재첩과 밥을 조금 올려 비벼먹는다 반찬들 올려 한입 두입~ 흰밥을 부르는 김치와 고등어조림이다...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -15934,7 +15219,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 6,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -15942,7 +15227,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 160건(긍정 85%) · 구글 ★4.2(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 160건(긍정 83%) · 구글 ★4.2(6개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -16039,7 +15324,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 21,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -16047,7 +15332,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 165건(긍정 93%) · 구글 ★4.7(21개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 165건(긍정 92%) · 구글 ★4.7(21개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -16063,11 +15348,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-09",
         "text": "챙기기 부산에~ 도착을~ 했습니다~ 이재모가 아니라 임실N치즈화덕피자 맛있었어용 >_< 팡쟝이 추천해준... 생각보다는 치즈가 많이 안들어있던? 담엔 포테이토피자 먹으러 갈래 날씨와 거리가 좋아서 찍어봄.....",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-12-03",
-        "text": "열린 창으로는 금빛 화덕도 보이고, 안쪽에서는 손으로 피자 도우를... 입구 옆에는 보라색 임실치즈 사용 인증 배너가 서 있어요. 배너... 부산화덕피자",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -16094,7 +15374,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 7,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 14,
     "youtubeChannel": "",
@@ -16102,7 +15382,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 165건(긍정 91%) · 구글 ★4.6(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 165건(긍정 90%) · 구글 ★4.6(7개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -16113,11 +15393,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "일본 6년 살았는데 전혀 맛에서 안 꿀림\n겉바속촉 확실함 ㅇㅇ 카레도 굳\n가게 위치를 어느정도 포기, 두명이서 영업, 브라질산 닭으로 코스크 절감하고 그만큼 경제적으로 맛있는 식사를 제공해주심. 집 가까와서 정말 자...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-21",
-        "text": "나는 치킨카츠 또 먹을 듯 2년 동안 추천만 받다가 뒤늦게 먹어본 사람의 결론 진작 갈걸ㅎ",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-20",
@@ -16149,7 +15424,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -16157,22 +15432,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 166건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 166건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
         "text": "오리불고기 대체불가.... 냉*탕가든이랑은 다른 진한 양념소스! 사장님께서 직접 양념을 만드시는것 같아요~~\n찐 로컬들만 아는 숨은 맛집... 가족들이랑 갔는데 어른들도 다 좋아해요!",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-10-31",
-        "text": "Tr_부산_연제구_배산_2026-10-31_1218.gpx 첨부파일 배산 2차 탐방__20261031_1218.gpx 코스 : 배산역 → 연제고교 → 유아숲 → 멍에정 → 산불초소 → 멍에정 → 목계단 → ...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-18",
-        "text": "<매장 정보> 주소: 부산 수영구 망미배산로 63 돈마마레스토랑 (망미동 병무청 근처) 영업시간: 11:30 - 21:00 주차: 매장 주차 공간 이용 바로 옆 배산정 건물 주차 공간 4개 이용 가능 돈마마...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -16223,11 +15488,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-12",
         "text": "내려서 진곰탕진해장가서 밥 먹었어요. 저는 간장맛 불백 먹고 박여사 왕갈비대곰탕 드심. 왕갈비대곰탕 고기 양도 많고 부드러워서 매우 야미했습니다. 리뷰 야무지게 써서 현금 2,000원 할인받았어요. 부산.....",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-13",
-        "text": "6225 08:30~24:00 금요일 08:30~14:00 수영구청 주차장 이용 가성비좋은곰탕",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -16364,7 +15624,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 221,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -16372,7 +15632,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 170건(긍정 85%) · 구글 ★4.1(221개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 170건(긍정 83%) · 구글 ★4.1(221개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -16443,11 +15703,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-07",
         "text": "11월 부산 영도 여행을 계획하고 계신가요? 부산 하면 해운대와 광안리를 먼저 떠올리기 쉬운데요... 가족은 육미당찬이에요 흰여울문화마을에서 차량으로 약 3km 거리예요 고기 무한리필과 셀프바가 있어...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-07-19",
-        "text": "장어구이 육미당찬 시그니처, 프리미엄 등대횟집 모듬회, 물회, 회비빔밥 장어마을 장어구이, 장어정식, 장어탕 부산 강서구 우체국맛집 식당명 주요메뉴 고귀관 돼지갈비정식 공항족발 삼미리앞발...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -16474,7 +15729,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 8,
     "youtubeChannel": "",
@@ -16482,7 +15737,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 171건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 171건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -16493,11 +15748,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-05",
         "text": "부산 남구 용호동과 대연동을 중심으로 소상공인 가게 홍보를 돕고... 횟집이라면 오늘 먹을 수 있는 메뉴와 포장 여부, 카페라면 디저트... 용호동 욕지도횟집 홍보에서는 계절 메뉴인 대방어와 홍뽈락 매운탕을...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-01",
-        "text": "Q. 정기 휴무일은 언제인가요? A. 매주 화요일은 휴무이므로 방문 전 일정을 꼭 확인해 주세요.",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -16524,7 +15774,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -16532,7 +15782,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 172건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 172건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-01",
@@ -16574,7 +15824,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 27,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -16582,7 +15832,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 173건(긍정 90%) · 구글 ★4.5(27개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 173건(긍정 89%) · 구글 ★4.5(27개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -16593,11 +15843,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "진짜 맛있어요! 입안에서 사르르 녹습니다\n전골을 조금 맵긴하지만 술 안주로 제격이에요!",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "위치 부산 북구 만덕대로 16번길 32-12 영업시간 16:00-02:00 주차 별도 주차장 없음 여긴 양념구이랑... 들어오시고요 곱창,막창은 연탄불에 구워먹는곳이랑 일반 가스불이랑 천지차이라고 생각해요 ...",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-10-25",
@@ -16629,7 +15874,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 39,
     "googleRating": 4.4,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -16637,7 +15882,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 175건(긍정 89%) · 구글 ★4.4(39개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 175건(긍정 88%) · 구글 ★4.4(39개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -16684,7 +15929,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 45,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -16692,7 +15937,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 176건(긍정 91%) · 구글 ★4.5(45개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 176건(긍정 90%) · 구글 ★4.5(45개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -16703,11 +15948,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "곱창이 싱싱하고 누린내는 안납니다 괜찮아요 분위기도 좋고 사장님도 친절합니다 곱창전골도 맛있고 볶음밥은 꼭드세요! 다만 곱창은 익혀나오기때문에 20분 걸립니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-09",
-        "text": "내 정신머리 정신 좀 챙기자 옒아 곱창전골 먹고... 화딱지 났지만 델꾸 와줘서 봐줌 찾으시는 분들? 거창반점 사천짜...",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-12-03",
@@ -16739,7 +15979,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 105,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -16747,7 +15987,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 177건(긍정 87%) · 구글 ★4.2(105개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 177건(긍정 86%) · 구글 ★4.2(105개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -16794,7 +16034,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -16802,7 +16042,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 178건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 178건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -16818,11 +16058,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-01",
         "text": "해운대 상가들 중에 오래된 맛집 기승이네 왕족발. 뽀얀 국물의 돼지국밥. 생각 이상으로 맛있었던 족발, 냉채족발. 양이 많았다. 친절했던 사장님 내외가 많이 생각나는 추억속의 맛집.",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-27",
-        "text": "부산영도할머니",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -16849,7 +16084,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 45,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 13,
     "youtubeChannel": "",
@@ -16857,7 +16092,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 180건(긍정 88%) · 구글 ★4.3(45개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 180건(긍정 87%) · 구글 ★4.3(45개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -16904,7 +16139,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -16912,7 +16147,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 184건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 184건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-25",
@@ -16923,11 +16158,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-08",
         "text": "분위기도 좋고 제가 좋아하는 사시미 사상 이자카야 사시미맛집은 립이자카야 리뷰 시작합니다 :) 립이자카야 위치 - 부산 사상구 광장로87번길 20 1층 영업시간 - 17:00 ~ 01:00 라스트 오더 - ...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-05",
-        "text": "바랄게요❣️",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -16973,11 +16203,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "와~~ 지점마다 샐러드 구성이 다른가요??\n다른 곳에서 회식 여러번했는데~~ 여기 샐러드바 화려하네요^^ 너무 종류가 많아서 다 체크는 못하고 선호하는 것들만 챙겨왔어요!!\n삼겹살 너무 담백하고 맛나요😘 마지막은 소...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "먹고 왔어요 아이 있는 집이라면 정말 추천드려요!!",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-17",
@@ -17033,11 +16258,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-10-10",
         "text": "오늘은 부산대 초밥집을 다녀와 포스팅을 한 번 해보려고 합니다ㅎㅎ 혼토스시 위치 : 부산광역시 금정구 동부곡로 8. 1층 대중교통: 지하철 부산대역 2번 출구 도보 10분 신호 건너 좀 걸어가야하기...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-08-09",
-        "text": "야무지게 뇸뇸 새우튀김, 치킨가라아게 바삭바삭 갓 튀긴 튀김 말해 뭐해 냉우동으로 마무리 오늘도 다이어트 실패",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -17064,7 +16284,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 8,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -17072,7 +16292,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 187건(긍정 90%) · 구글 ★4.5(8개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 187건(긍정 89%) · 구글 ★4.5(8개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -17083,16 +16303,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "고기맛 일품, 밑반찬 특급, 사장님 최고!\n너무 좋은 식당입니다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "초량시장맛집",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-08-13",
-        "text": "--- 한 접시에 나오는 양곱창 주문하고 나온 양곱창 한 접시. 양, 곱창, 특양 등 여러 부위가 푸짐하게...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -17119,7 +16329,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 32,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -17127,7 +16337,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 187건(긍정 91%) · 구글 ★4.5(32개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 187건(긍정 90%) · 구글 ★4.5(32개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -17165,19 +16375,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_RhPOSAmvmGkOpfepVuZ6IqB6_x_zKhsVY5mhdYnDyPqbY6iNxTe6bFYgbWHHu4T2emA3p8wC7Vg2n8CyG_kFDlbN-gj6O0PvqdouZBPQeGhfh_9VM9CFQuCoc8eObORD3pEsCjQCDDdW=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 187,
+    "naverReviewCount": 4,
     "naverRating": 4.88,
     "googleReviewCount": 14,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
-    "recentReviewCount30d": 2,
-    "recentReviewCount6m": 3,
+    "recentPositiveRate": 87,
+    "recentReviewCount30d": 1,
+    "recentReviewCount6m": 1,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 187건(긍정 88%) · 구글 ★4.4(14개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 87%) · 구글 ★4.4(14개)",
     "recentReviews": [
       {
         "date": "구글 · 2주 전",
@@ -17190,19 +16400,15 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★4"
       },
       {
-        "date": "2026-11-29",
-        "text": "■ 용원 만복식당은 어떤 곳? 경남 창원시 진해구 용원동에 있는 꽃게찜으로 유명한 식당이에요. 원래 부산 감만동에서 운영하다가 진해 용원으로 옮겨온 곳으로 알려져 있어요. 메뉴는 꽃게찜과...",
-        "tag": "최근긍정"
-      },
-      {
         "date": "2026-11-26",
         "text": "[위치]",
-        "tag": "최근긍정"
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=3168804150144829190&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-224f7cce",
@@ -17246,11 +16452,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-11-30",
-        "text": "시리뷰티 서면눈썹문신&속눈썹 부산점 부산 부산진구 서전로37번길 14 2층 204호 전포소방서와 토요코인 호텔 도보1분거리,동백한상/ 휘난새 건물 2층입니다 영업시간⏰️ 9:00~21:00 매장 안으로 들어...",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-11-24",
         "text": "서면눈썹문신&속눈썹 부산점은 전포공구길에 위치해있어요. 동백한상/휘난새 건물 2층에 위치해있고, 2층으로 올라오면 깔끔한 입구를 보실 수 있답니다!! 매장 안으로 들어가면 화이트톤의 인테리어와 아늑한...",
         "tag": "최근긍정"
@@ -17280,7 +16481,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -17288,13 +16489,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 188건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 188건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
-      {
-        "date": "구글 · 8년 전 (2018년경)",
-        "text": "갠찬슴",
-        "tag": "구글 ★5"
-      },
       {
         "date": "2026-12-09",
         "text": "나의 피는 라멘으로 되어있어 (나피라) 부산진 콜라보 진행했던 날... 칠성동 일미반점. 밸런스 좋은 고추짬뽕 노포. 시지 홍리면관.... 황금동 대공원반점. 중독성 있는 매콤함. 황금동 중국가. 볶음짜장이...",
@@ -17435,7 +16631,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 10,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -17443,7 +16639,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 191건(긍정 88%) · 구글 ★4.4(10개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 191건(긍정 87%) · 구글 ★4.4(10개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -17454,11 +16650,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "돈코츠라멘 먹었습니다.\n아주 맛있어요. 강추합니다.^-^*",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "'진한 돼지 사골 육수의 세계' 라멘을 먹고 나니 왜 이런 주제로 소개됐는지 알 것 같았다. 우마이라멘 부산교대점 주소 : 부산 연제구 중앙대로 1204 1층 위치 : 교대역 4번 출구에서 약 24m 영업시...",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-15",
@@ -17490,7 +16681,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 99,
     "googleRating": 4.6,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -17498,7 +16689,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 192건(긍정 93%) · 구글 ★4.6(99개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 192건(긍정 92%) · 구글 ★4.6(99개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -17545,7 +16736,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 42,
     "googleRating": 4.2,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -17553,7 +16744,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 192건(긍정 86%) · 구글 ★4.2(42개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 192건(긍정 85%) · 구글 ★4.2(42개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -17564,11 +16755,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 10달 전",
         "text": "돌솥밥 전문인데 찬들이 다 맛있어서 추천함. 주차장만 전용 주차장 잘 찾아서 가고, 예약하고 가면 더 편리함.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-09-09",
-        "text": "추천가게 방문을 위해 네이버 지도를 클릭할수 있게 정리해줘 - 결과물생성(50초) 부산 연제구... 5km 약 4~5분 바로가기 정식 매장명 직선거리 승용차 예상거리 예상 소요시간 네이버지도 오복정...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-09-01",
@@ -17600,7 +16786,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -17608,7 +16794,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 193건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 193건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 10달 전",
@@ -17669,11 +16855,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-30",
         "text": "부산진우체국을 지나고ㅡ 가야로ㅡ길건너 저뒤로는 어릴때... 2층,남보현국수ㅡ인기있는집. 가야로 건너편 모습. 20261125_161352... 눈구경하기위해서다 영자면옥 칼국수...가격 저렴한곳. 20261...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-29",
-        "text": "혼자 오신분은 합석도 자연스러운 곳 12시 피크 시간 전, 1시 이후에 가면 안기다리고 먹을 수 있어유 가격 보세요~~~ 제일 비싼게 불백정식 7,000원 비빔밥 6,000원 칼국수 5,000원 들깨 칼국수...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -17750,7 +16931,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 10,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 8,
     "youtubeChannel": "",
@@ -17758,7 +16939,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 198건(긍정 93%) · 구글 ★4.7(10개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 198건(긍정 92%) · 구글 ★4.7(10개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -17769,11 +16950,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "저렴한가격에 맛난쌈들과 고등어김치찜, 계란찜, 청국장까지 맛볼수있어요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-10-12",
-        "text": "오예~~~~ 이것저것 담다보니 ㅎㅎ.. 이만큼 사버렸다고... 그래도 맛은 있옸다 ㅋㅋㅋ 전 날 사 온 베이글 냠냠 소금 베이글은 소금빵같댜 이 땡겨서.....",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-09-29",
@@ -17805,7 +16981,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 63,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -17813,7 +16989,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 198건(긍정 88%) · 구글 ★4.3(63개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 198건(긍정 87%) · 구글 ★4.3(63개)",
     "recentReviews": [
       {
         "date": "구글 · 3주 전",
@@ -17824,11 +17000,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "김치온칼국수랑 기본칼국수, 해물파전 먹었습니다! 해물파전은 약간 더 빠삭하게 구워달라고 부탁드렸더니 흔쾌히 해주시겠다하셨고 너무 맛있었습니다. 가격도 착하고 재방문 의사있습니다🥲",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-29",
-        "text": "퇴근하고 해물파전이랑 칼국수 꿀맛 내가 나이 젤 많은데 다 얻어먹음 다들... 맛있농~고마워❤️ 빼꼼 백산 안희제 선생님의 항일 독립운동을 기념하기 위해...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-24",
@@ -17860,7 +17031,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 39,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -17868,7 +17039,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 198건(긍정 85%) · 구글 ★4.1(39개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 198건(긍정 83%) · 구글 ★4.1(39개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -17883,11 +17054,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-16",
         "text": "매장 바로 옆에 메가MGC커피, 파리바게뜨가 있어 눈에 잘 띄며, 맞은편에는 남천삼계탕이 자리하고... 광안리맛집추천",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-09",
-        "text": "분위기 부산 수영구 남천동 215-2 추어탕 입문자도 부담없이 맛있게 먹을 수 있는 송담추어탕 남천... 삼계탕이나 갈비탕, 돈까스 같은 메뉴도 있어 추어탕을 못먹는 사람들이나 아이와 함께 와도 좋을 것 같...",
         "tag": "최근긍정"
       }
     ],
@@ -17915,7 +17081,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 131,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -17923,7 +17089,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 87%) · 구글 ★4.2(131개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 86%) · 구글 ★4.2(131개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -17970,7 +17136,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 97,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -17978,7 +17144,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 87%) · 구글 ★4.2(97개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 86%) · 구글 ★4.2(97개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -18025,7 +17191,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 59,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -18033,7 +17199,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 206건(긍정 87%) · 구글 ★4.2(59개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 206건(긍정 86%) · 구글 ★4.2(59개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -18044,11 +17210,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "산속에서 보약을 먹었습니다\n닭도리탕 60.000 시켰어요\n국산 고춧가루로 양념한 빨간양념이\n넘 맛있었어요\n밑반찬 하나하나 다 맛있고\n짜지도 않았고요 유기농 장에 건강한 반찬들\n넘 감사하게 먹었습니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-27",
-        "text": "서울 부산 대구 광주 전국 대리 어플 추천 '히어대리' 1877 - 5151 안녕하세요! 히어대리 상황실 상담원... 계곡, 산장, 캠핑장, 해수욕장도 OK! 여름엔 해운대 대리운전 어플 추천해 달라는 문의...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -18075,7 +17236,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -18083,7 +17244,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 206건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 206건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -18125,7 +17286,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 11,
     "youtubeChannel": "",
@@ -18133,17 +17294,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 209건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 209건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
         "text": "막창집이 없는데 생겨서 좋습니다. 숯향도 나고 매장분위기도 아주좋아요 직원분들도 파이팅 넘치고 활기찹니다. 배가불러서 마지막에 주시는 과일 못먹고 온게 아쉽네요 ^^ 막창도 순대도 사이드메뉴도 맛있었습니다.👍",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-17",
-        "text": "* 막창순대는 쏘쏘",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-17",
@@ -18175,7 +17331,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 8,
     "youtubeChannel": "",
@@ -18183,7 +17339,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 209건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 209건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-27",
@@ -18225,7 +17381,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -18233,17 +17389,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 210건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 210건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
         "text": "부산 동래구 명륜동에 위치한 크루아타이는 태국 여성분과 한국 남편이 함께 운영하는 아기자기한 태국 음식점이에요. 규모는 크지 않지만 내부가 깔끔하고 분위기가 좋아요. 무엇보다 저렴한 가격에 다양한 태국 음식을 맛볼...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-09-10",
-        "text": "이거랑 이거요.' 팟타이는 눅진소스. 달달 짭짭하고 찐득하게 잘 볶아서 맛있습니다. 돼지고기덮밥은... 맛집여행",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-09-08",
@@ -18275,7 +17426,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 15,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -18283,7 +17434,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 210건(긍정 85%) · 구글 ★4.2(15개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 210건(긍정 83%) · 구글 ★4.2(15개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -18325,7 +17476,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.7,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -18333,7 +17484,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 211건(긍정 92%) · 구글 ★4.7(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 211건(긍정 91%) · 구글 ★4.7(3개)",
     "recentReviews": [
       {
         "date": "2026-12-03",
@@ -18370,7 +17521,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 10,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -18378,7 +17529,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 212건(긍정 93%) · 구글 ★4.7(10개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 212건(긍정 92%) · 구글 ★4.7(10개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -18386,19 +17537,9 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "구글 · 2년 전 (2024년경)",
-        "text": "맛있어요!!",
-        "tag": "구글 ★5"
-      },
-      {
         "date": "2026-09-15",
         "text": "안녕하세요 윪무입니다 오늘은 부산광역시 북구 구포동에 있는 \"양철집\"를 소개할게요! 덕천양철집 위치 : 부산 북구 덕천로25번길 28 1층 영업시간 : 월-일 15:00 ~ 02:00 (매달 첫번째 월요일 ...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-08-31",
-        "text": "# #",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -18425,7 +17566,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -18433,7 +17574,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 213건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 213건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-29",
@@ -18465,7 +17606,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 116,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -18473,7 +17614,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 214건(긍정 85%) · 구글 ★4.1(116개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 214건(긍정 83%) · 구글 ★4.1(116개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -18520,7 +17661,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 42,
     "googleRating": 4.2,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -18528,7 +17669,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 214건(긍정 86%) · 구글 ★4.2(42개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 214건(긍정 85%) · 구글 ★4.2(42개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -18575,7 +17716,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 61,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -18583,7 +17724,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 215건(긍정 91%) · 구글 ★4.5(61개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 215건(긍정 90%) · 구글 ★4.5(61개)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -18630,7 +17771,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 172,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -18638,7 +17779,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 216건(긍정 85%) · 구글 ★4.1(172개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 216건(긍정 83%) · 구글 ★4.1(172개)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -18649,11 +17790,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 9년 전 (2017년경)",
         "text": "설농탕 맛보러 갑니다. 가격(7000원), 맛있습니다. 설농탕 고기 넉넉하구요. 전구지 무침도 제 입엔 딱소 위? 부위를 수육처럼 5~6첨 주이는데 전 이거때문에 가요. 사진속 좌측 하단에 접시가 그거입니다.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "은솔이가 부산가서 먹은 이재모보다 맛있다고 해주었다 2026 피자... 행복하게 이숙캠 보면서 혼자만의 시간 즐기고 있는데 갑자기 우리... (사실 이건 냉면육수빨인 음식이지만요) 도가니탕에다가 칼국수 넣어...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -18680,7 +17816,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -18688,7 +17824,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 217건(긍정 86%) · 구글 ★4.3(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 217건(긍정 85%) · 구글 ★4.3(3개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -18703,11 +17839,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-12-04",
         "text": "부산 동래구 금강로 4 2층 필링굿 예전부터 먹으러 가봐야지 하던곳 오늘 가보았다. 크리스마스 분위기 연말은 크리스마스 분위기가 어디가도 나서 행복해진다. 인테리어가 깔끔 소품도 겨울느낌 혼자와서...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-24",
-        "text": "이러다 부산 여행 자주 오게 생겼어요ㅎㅎ 이번 부산 여행에서 가장 맛있게 먹었던 오니의 맛집 TOP 1, 필링굿 리뷰 끝!",
         "tag": "최근긍정"
       }
     ],
@@ -18735,7 +17866,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -18743,7 +17874,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 217건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 217건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-04",
@@ -18780,7 +17911,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -18788,7 +17919,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 219건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 219건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-04",
@@ -18825,7 +17956,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -18833,17 +17964,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 219건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 219건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
         "text": "맛나고 친절한곳!",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-09-29",
-        "text": "푸짐하다능~~~ 이제 어디 가볼까낭",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -18870,7 +17996,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 122,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -18878,7 +18004,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 222건(긍정 85%) · 구글 ★4.1(122개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 222건(긍정 83%) · 구글 ★4.1(122개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -18980,7 +18106,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 29,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -18988,7 +18114,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 229건(긍정 92%) · 구글 ★4.6(29개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 229건(긍정 91%) · 구글 ★4.6(29개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -19004,11 +18130,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-09",
         "text": "이자카야계주 부산 강서구 명지오션시티4로 96 1층 101호 18:00~다음날02:00 0507-1458-4448 https://www.instagram.com/izakaya_geaju?igsh=aWhsOG...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-19",
-        "text": "생맥주에 은마 튀김 추천⭐️⭐️ 위치 : 부산 강서구 명지국제1로 60-1 104호 계주 ⏰ 시간 : 19:00 - 02:00 라스트 오더 : 23:15 ** 정기휴무 : 매주 월요일 ☎ 전화번호 : 050...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -19035,7 +18156,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 4,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -19043,7 +18164,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 230건(긍정 89%) · 구글 ★4.5(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 230건(긍정 88%) · 구글 ★4.5(4개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -19090,7 +18211,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 14,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -19098,7 +18219,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 230건(긍정 88%) · 구글 ★4.4(14개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 230건(긍정 87%) · 구글 ★4.4(14개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -19114,11 +18235,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-09",
         "text": "홍서초밥 주소 : 부산 동래구 중앙대로1285번길 32 홍서초밥 영업시간 : 11:30~21:00 14:30~17:00 브레이크 타임... 안녕~",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-26",
-        "text": "부산 사직동 정형외과 전문 거인병원은 10층 옥상에 이렇게 넓고 쾌적한 공간이 있었어요.... https://blog.naver.com/bumblehong/224411794080 너무 감탄하며 먹었던 수제초...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -19200,7 +18316,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -19208,7 +18324,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 232건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 232건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 일주일 이내",
@@ -19240,7 +18356,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -19248,7 +18364,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 232건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 232건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-23",
@@ -19285,7 +18401,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 6,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -19293,17 +18409,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 234건(긍정 93%) · 구글 ★4.7(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 234건(긍정 92%) · 구글 ★4.7(6개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
         "text": "맛있는 계란말이김밥과 냄비우동",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "구글 · 1년 전 (2025년경)",
-        "text": "찐맛집",
-        "tag": "구글 ★5"
       },
       {
         "date": "2026-12-04",
@@ -19335,7 +18446,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -19343,14 +18454,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 235건(긍정 91%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-12-06",
-        "text": "쌍둥이네 보리밥 반찬 덕분에 건강한 밥상을 맞이하게됩니다~ 현지인추천건강밥상",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 235건(긍정 83%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=9206794217815612618&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -19399,11 +18504,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-02",
         "text": "오늘은 부산 수영구 망미동에 위치한 분위기 좋은 이탈리안 양식당, '라르게토(Larghetto)' 내돈내산 솔직 방문 후기를 들고 왔습니다! 셰프님 한 분께서 요리와 서빙을 정성껏 다 해주시는 아늑한 곳으로...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-23",
-        "text": "점심으론 간만에 양식이 땡겨서 망리단길 양식집 찾다가 젤 끌렸던 여기로 왔어요 무화과... 서울, 부산 다 흩어져서 얼굴 보기도 쉽지않은데 이렇게 또 생일 핑계로 본다 ㅎㅎ 늘 우리의 마지막은.....",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -19430,7 +18530,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 19,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -19438,7 +18538,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 239건(긍정 92%) · 구글 ★4.6(19개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 239건(긍정 91%) · 구글 ★4.6(19개)",
     "recentReviews": [
       {
         "date": "구글 · 2주 전",
@@ -19485,7 +18585,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 38,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 12,
     "youtubeChannel": "",
@@ -19493,7 +18593,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 240건(긍정 92%) · 구글 ★4.6(38개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 240건(긍정 91%) · 구글 ★4.6(38개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -19509,11 +18609,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-09",
         "text": "ㅎㅎ 바로 부산진역 카레 맛집 규봉카레였는데요. 평소 먹던 음식과는 조금 다른 메뉴가 당기기도 했고, 함박스테이크까지 함께 즐길 수 있다는 점이 마음에 들어 방문해 봤습니다. 부산진역 카레 맛집 위치 및.....",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-25",
-        "text": "휴무!)",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -19540,7 +18635,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 12,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -19548,7 +18643,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 242건(긍정 91%) · 구글 ★4.6(12개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 242건(긍정 90%) · 구글 ★4.6(12개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -19595,7 +18690,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -19603,21 +18698,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 244건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 244건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-07",
-        "text": "장소를 찾으신다면 모밀세트 조합으로 꼭 한번 드셔보시길 추천합니다!",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-12-07",
         "text": "오늘은 부산 BIFC몰에 위치한 일식 맛집, 미도방 돈까스를 소개해... 부드러운 돈까스 ★ BIFC몰에서 주말에도 영업하는 반가운 식당!... 부산일식맛집",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-13",
-        "text": "'돈까스 카레정식' 솔직 후기 오늘 제가 주문한 메뉴는 바로 미도방의 인기 메뉴인 '돈까스 카레정식...",
         "tag": "최신리뷰"
       }
     ],
@@ -19645,7 +18730,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -19653,7 +18738,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 246건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 246건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -19690,7 +18775,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 10,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -19698,7 +18783,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 246건(긍정 85%) · 구글 ★4.2(10개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 246건(긍정 83%) · 구글 ★4.2(10개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -19706,18 +18791,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★4"
       },
       {
-        "date": "구글 · 7년 전 (2019년경)",
-        "text": "맛있음.",
-        "tag": "구글 ★5"
-      },
-      {
         "date": "2026-11-23",
         "text": "제가 엄췅나게 먹고다니기 때문이죠 이번 포스팅은 쭈꾸미 맛집 !! 부산 정관에 위치한 정관 쭈꾸미 입니다 기장 정관에 위치한 곳이구여 정관 사람들에겐 참 인기가 많은 외식 장소 및 술 안주 딱인 곳...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-04",
-        "text": "생각남 정관 맛집 top 3 왕감자탕 삼대째 장가네 칼국수 정관쭈꾸미 이상 끝 넹 루루 퇴원 기다리면서 빵... 쏠랑 부산 감 원래 계획은 옥동식을 가려 했으나 웨이팅 마감으로 망원 회 어쩌구 회랑 밥이랑 ...",
         "tag": "최신리뷰"
       }
     ],
@@ -19745,7 +18820,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 8,
     "youtubeChannel": "",
@@ -19753,7 +18828,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 248건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 248건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-12-04",
@@ -19795,7 +18870,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 16,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -19803,7 +18878,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 248건(긍정 93%) · 구글 ★4.7(16개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 248건(긍정 92%) · 구글 ★4.7(16개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -19814,16 +18889,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 11달 전",
         "text": "가격 저렴하고 맛있었습니다. 두루치기 시키니까 묵은지 고등어조림도 주고 쌈 야채도 많고 점심시간 사람이\n가득 차네요.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "있는걸까부리 허겁지겁 맛있게 먹어서 잠깐 앞이 안 보이는 현상이 있었던 것 같음 다음은 소품샵 투어띠 ㅈㅇㅇ ㄱㅇㅎ 왔다감 맘에드는샤진 ♀️ 뭘 따라하고 싶은진 알겠는데 결과는 처참...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-12-01",
-        "text": "있음",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -19850,7 +18915,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 16,
     "googleRating": 4.1,
-    "recentPositiveRate": 84,
+    "recentPositiveRate": 82,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -19858,7 +18923,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 251건(긍정 84%) · 구글 ★4.1(16개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 251건(긍정 82%) · 구글 ★4.1(16개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -19960,7 +19025,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 210,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 8,
     "youtubeChannel": "",
@@ -19968,7 +19033,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 255건(긍정 87%) · 구글 ★4.2(210개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 255건(긍정 86%) · 구글 ★4.2(210개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -20015,7 +19080,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -20023,14 +19088,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 255건(긍정 91%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-08-25",
-        "text": "뿌려주면 더 맛있었을 듯",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 255건(긍정 83%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=2815761042418998175&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -20055,7 +19114,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 80,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -20063,7 +19122,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 257건(긍정 87%) · 구글 ★4.2(80개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 257건(긍정 86%) · 구글 ★4.2(80개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -20110,7 +19169,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -20118,13 +19177,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 258건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 258건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-10-27",
-        "text": "보겠습니다~ 위치 및 지도",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-09-09",
         "text": "부산으로 레츠고 -!! 집에서 준비하는데 오랜만에 가는 야구장이라고 화장에 힘줬더니 화장 망함... 오빠가 사직 근처 족발 맛집 찾았다 그래서 사온 종갓집 족발 테이블이 없어서 먹기는 좀 힘들었는데 진짜.....",
@@ -20160,7 +19214,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 6,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -20168,7 +19222,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 258건(긍정 89%) · 구글 ★4.5(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 258건(긍정 88%) · 구글 ★4.5(6개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -20215,7 +19269,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -20223,7 +19277,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 259건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 259건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-06",
@@ -20233,11 +19287,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-27",
         "text": "쪽갈비,닭발,연탄닭갈비들도 담엔 먹어볼게요!",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-19",
-        "text": "먹었습니다 :)",
         "tag": "최신리뷰"
       }
     ],
@@ -20265,7 +19314,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -20273,7 +19322,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 263건(긍정 86%) · 구글 ★4.3(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 263건(긍정 85%) · 구글 ★4.3(3개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -20320,7 +19369,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 57,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "먹쮸 muk_jjyu",
@@ -20328,7 +19377,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "https://www.youtube.com/watch?v=I5kM1iW4Rws",
     "youtubeViews": 47189,
     "youtubeDate": "2026-09-06",
-    "curatorNote": "유튜브(먹쮸 muk_jjyu) 발굴 · 네이버 블로그 검색량 33건(긍정 88%) · 구글 ★4.3(57개)",
+    "curatorNote": "유튜브(먹쮸 muk_jjyu) 발굴 · 네이버 블로그 검색량 33건(긍정 87%) · 구글 ★4.3(57개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -20343,11 +19392,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-12-07",
         "text": "어부사시사 | 부산진구 동평로 40 [대방어] 석이네횟집 | 안락동 [예약 필수] [대방어] 자갈치만선1호 남포동본점 | 중구 중구로... 연산동 [밀면] 오미자 밀면 | 동래구 충렬대로410번길 31-3 ...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-23",
-        "text": "1,국도밀면 부산연제구중앙대로1150,051-867-0480(최저가맛은평범) 2.오미자밀면... 19,전통쑥밀면부산본점 부산금정구부산대학로38,051-515-9337(족발존맛탱) 20,옥이네밀면칼국수...",
         "tag": "최근긍정"
       }
     ],
@@ -20425,7 +19469,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 8,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -20433,7 +19477,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 10건(긍정 88%) · 구글 ★4.4(8개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 10건(긍정 87%) · 구글 ★4.4(8개)",
     "recentReviews": [
       {
         "date": "구글 · 9달 전",
@@ -20480,7 +19524,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 27,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -20488,7 +19532,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 159건(긍정 92%) · 구글 ★4.6(27개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 159건(긍정 91%) · 구글 ★4.6(27개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -20499,11 +19543,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "젊은 감성의 주점은 아니지만, 전체적으로 가게도 깔끔한 편이고, 재료들도 신선하여 신경을 많이 쓴 것이 느껴집니다. 막걸리와 소주의 종류도 많은 편이라 이것 저것 먹을 수 있는 선택지가 다양해 좋아요~~^^",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-12",
-        "text": "수육은 꼭 주문할 것 같아요:)",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-05",
@@ -20535,7 +19574,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -20543,7 +19582,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 73건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 73건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-07",
@@ -20575,7 +19614,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -20583,17 +19622,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 210건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 210건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
         "text": "아구찜 가게같지 않고 카페같아요. 아구불고기가 맛있어요.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-14",
-        "text": "안녕하세요 :) 부산 사상구에서 편안한 생활공간을 소개하는 더쉼표레지던스입니다. 오늘은 부산... 좋아하신다면 국민아구찜을 살펴보세요. 아구찜과 해물찜, 아구불고기 등을 즐길 수 있는 곳입니다. 매콤하고.....",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -20620,7 +19654,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 8,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 12,
     "youtubeChannel": "",
@@ -20628,7 +19662,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 145건(긍정 90%) · 구글 ★4.5(8개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 145건(긍정 89%) · 구글 ★4.5(8개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -20643,11 +19677,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-12-03",
         "text": "안락동 소림대풍 동래점 부산 동래구 안락동에 위치한 소림대풍 동래점에 다녀왔어요 짜장면과 짬뽕... 시작하는 소림세트예요 ✔ 소림세트 기본 구성 ▪ 식사 메뉴 2개 ▪ 미니탕수육 ▪ 새우춘권 2개 ▪ 음료....",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-12-01",
-        "text": "않지만 와봤어요 찰칵 bbq 핫크리스피 먹어보고 싶다 해서 먹으러 왔어요 2차 맥주 한 잔... 추적추적 비 오는 날 중식과 맥주 한 잔 우리의 내년 계획을 짜며~ 한잔해~",
         "tag": "최신리뷰"
       }
     ],
@@ -20675,7 +19704,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -20683,7 +19712,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-07-20",
@@ -20714,7 +19743,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -20722,7 +19751,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 255건(긍정 91%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 255건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-08",
@@ -20764,7 +19793,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 7,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -20772,7 +19801,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 207건(긍정 91%) · 구글 ★4.6(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 207건(긍정 90%) · 구글 ★4.6(7개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -20814,7 +19843,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -20822,7 +19851,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-12-01",
@@ -20864,7 +19893,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 13,
     "youtubeChannel": "",
@@ -20872,7 +19901,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 43건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 43건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -20964,7 +19993,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 49,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -20972,7 +20001,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 68건(긍정 87%) · 구글 ★4.2(49개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 68건(긍정 86%) · 구글 ★4.2(49개)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -21038,11 +20067,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "Yang-cheol Tong Intestine is one of the best restaurants in town.\nMany kinds of intestines and hotpot dishes made with t...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "진주곱창맛집 제주도카페",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-24",
@@ -21124,7 +20148,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -21132,14 +20156,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 95%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-29",
-        "text": "오늘의 리뷰 부산 사상 오리고기 신상 맛집 팔수오리하우스 글 그림 리미 위치 부산 사상구 사상로 162 1층 시간 매일 10:30 - 22:30 런치타임 10:30 - 15:00 전화 051 - 322 -3...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 94%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=17734788014901602643&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -21164,7 +20182,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 213,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -21172,7 +20190,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 91%) · 구글 ★4.5(213개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 90%) · 구글 ★4.5(213개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -21214,7 +20232,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 19,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -21222,7 +20240,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 73건(긍정 92%) · 구글 ★4.6(19개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 73건(긍정 91%) · 구글 ★4.6(19개)",
     "recentReviews": [
       {
         "date": "구글 · 3주 전",
@@ -21233,11 +20251,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5달 전",
         "text": "숯불향 가득한 닭갈비와 닭목살이 정말 맛있었던 1989참숯닭갈비&닭발 주례본점! 직원분이 직접 구워주셔서 편하게 먹을 수 있었고, 소금구이와 양념구이 모두 매력이 달라 만족스러웠습니다. 직접 만든 소스와 푸짐한 닭볶...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-03",
-        "text": "사상닭갈비 전문점, 위치: 부산 사상구 학장로 326 1989 참숯닭갈비 찾아가는 길...",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-12-02",
@@ -21269,7 +20282,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -21277,7 +20290,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 102건(긍정 86%) · 구글 ★4.3(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 102건(긍정 85%) · 구글 ★4.3(3개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -21288,11 +20301,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 8달 전",
         "text": "쿠시카츠 먹으로갔다가 꼬지모음 먹고왓는데 맛도 분위기도 너무 좋았습니다 꼬지 너무 맛잇고 기본안주도 매우 훌령햇어요",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-27",
-        "text": "얼큰한 오뎅탕과 그리고 시원한 아사히 생맥주 땡기실 때 꼭 한번 들러보세용 강추함!!",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -21319,7 +20327,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 58,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -21327,7 +20335,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 253건(긍정 88%) · 구글 ★4.3(58개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 253건(긍정 87%) · 구글 ★4.3(58개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -21338,11 +20346,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "맛도 있도 양도 넉넉......샐로드 피자 파스타 뇨끼 다 맛있네요....재료를 아끼지 않는 느낌???",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "얏호 시골쥐눈 친구들 먹이려고 농장가서 멜론도 사서 들고 갑니다 줄기 너무 길어요 ㅋ 기차타고 유니차타고 도착한 식당 앞 풍경부터 미쳤다리~~~ 청량하잖아 배고파서 고양이를 봐도 빨리...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-12-08",
@@ -21374,7 +20377,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -21382,7 +20385,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 20건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 20건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3주 전",
@@ -21424,7 +20427,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 153,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -21432,7 +20435,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 106건(긍정 87%) · 구글 ★4.2(153개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 106건(긍정 86%) · 구글 ★4.2(153개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -21443,11 +20446,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "가게도 엄청 크고 주차장도 잘 되어 있는데 맛집이리 사람도 엄청 많아요. 돈까스도 바삭바삭하고 애들도 좋아하고 감자탕의 고기도 참 좋네요. 너무 맛있고 규기도 부드러우데 직원분들도 친절 하십니다. 그리고 식당이 무엇...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-26",
-        "text": "부산토곡맛집",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-23",
@@ -21479,7 +20477,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 153,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -21487,7 +20485,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 171건(긍정 90%) · 구글 ★4.4(153개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 171건(긍정 89%) · 구글 ★4.4(153개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -21529,7 +20527,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -21537,7 +20535,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-29",
@@ -21569,7 +20567,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 79,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -21577,7 +20575,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 83건(긍정 87%) · 구글 ★4.2(79개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 83건(긍정 86%) · 구글 ★4.2(79개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -21614,7 +20612,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -21622,7 +20620,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 153건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 153건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-22",
@@ -21664,7 +20662,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -21672,17 +20670,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 190건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 190건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-09",
         "text": "스시웨이브 청해상가 맞은편 테이크아웃 초밥집 외국인분들도 기장시장에 엄청 많았는데 초밥이랑... 기장시장주차",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-07",
-        "text": "시장 공영주차장에서 2~3분 거리에 있어요. 여기도 온누리 결제가 가능해서 저녁으로 먹을 초밥을 사왔어요. 가성비로 좋다고 생각됩니다. 맛있었어요. 다만 아쉬웠던건 포장 전문이다 보니까 모양...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-10-29",
@@ -21725,11 +20718,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 88건(긍정 97%) · 구글 ★5.0(3개)",
     "recentReviews": [
       {
-        "date": "구글 · 3년 전 (2023년경)",
-        "text": "맛점",
-        "tag": "구글 ★5"
-      },
-      {
         "date": "구글 · 1년 전 (2025년경)",
         "text": "산책로를 걸어 왔습니다. 아직 아침에 아무도 없고 아저씨 혼자서 조용히 준비중 방해했습니다.\n따뜻한 맛으로 매우 안심하는 맛이었습니다.",
         "tag": "구글 ★5"
@@ -21769,7 +20757,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 40,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -21777,7 +20765,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 111건(긍정 85%) · 구글 ★4.1(40개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 111건(긍정 83%) · 구글 ★4.1(40개)",
     "recentReviews": [
       {
         "date": "구글 · 3주 전",
@@ -21835,11 +20823,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "구글 · 6달 전",
-        "text": "모친생신 파뤼",
-        "tag": "구글 ★5"
-      },
-      {
         "date": "2026-12-09",
         "text": "특히 메뉴로는 산더미오리불고기 강추! ✔ 평강오리 주례점 OPEN AM 11:30 CLOSE PM 09:00 화요일 휴무 문의 051-311-0165 평강오리는 40년 전통의 오리고기 맛집. 주차는 가게 바...",
         "tag": "최근긍정"
@@ -21874,7 +20857,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 93,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 14,
     "youtubeChannel": "",
@@ -21882,7 +20865,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 259건(긍정 90%) · 구글 ★4.4(93개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 259건(긍정 89%) · 구글 ★4.4(93개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -21929,7 +20912,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 33,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -21937,7 +20920,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 274건(긍정 87%) · 구글 ★4.3(33개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 274건(긍정 86%) · 구글 ★4.3(33개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -21984,7 +20967,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -21992,7 +20975,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 274건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 274건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-12-09",
@@ -22034,7 +21017,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -22042,7 +21025,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 193건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 193건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-11-23",
@@ -22052,11 +21035,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-10",
         "text": "맛집 육수당입니다. 부산으로 간만에 SRT 타러 수서역에 간 김에 식당을... 메뉴판은 이렇게, 팔도국밥 육수당과 마성떡볶이가 같이 붙어있어요. 육수당의 대표 메뉴는 국밥, 육개장 ,뚝불 등등인데 뭔가 육칼...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-13",
-        "text": "정보 부산광역시 부산진구 중앙대로691번길 48 완뚝순두부 서면일번가점 서면에서 순두부찌개 맛집... 4) 팔도국밥 육수당 서면롯데점에서 왼쪽방향 5) 세계주류할인점 서면점에서 오른쪽방향 라고 해요 운영시간...",
         "tag": "최신리뷰"
       }
     ],
@@ -22084,7 +21062,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 27,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -22092,7 +21070,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 269건(긍정 92%) · 구글 ★4.6(27개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 269건(긍정 91%) · 구글 ★4.6(27개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -22139,7 +21117,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -22147,7 +21125,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 6건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 6건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-12-08",
@@ -22157,11 +21135,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-12-05",
         "text": "지금 시키바바치킨집에서는 오픈이벤트로 치킨한마리 주문시 닭다리가 4개 ! 이런 이벤트 놓치면 아쉽잖아요 ? 저희는 시키바바의... 시키바바, 디지바바, 적셔바바 ㅋㅋㅋㅋㅋㅋㅋㅋ 아니 부산사람아니랄까봐...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-26",
-        "text": "맛있는 치킨 꼭 드셔보셔요~",
         "tag": "최근긍정"
       }
     ],
@@ -22189,7 +21162,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -22197,7 +21170,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 8건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 8건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-06-15",
@@ -22228,7 +21201,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -22236,7 +21209,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 13건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 13건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-01",
@@ -22272,7 +21245,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 17,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -22280,7 +21253,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 15건(긍정 88%) · 구글 ★4.4(17개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 15건(긍정 87%) · 구글 ★4.4(17개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -22291,11 +21264,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "7000원 백반 구성으로 제육볶음과 생선구이, 게를 넣은 된장까지 참 혜자스럽다. 이 돈주고 먹기 미안할정도. 저녁에는 삼겹살, 오리고기 먹으러 오는 손님들도 많다.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-29",
-        "text": "든든하고 속 편한 한식 당길 때 무조건 재방문할 예정입니다",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-17",
@@ -22327,7 +21295,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 12,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -22335,7 +21303,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 17건(긍정 91%) · 구글 ★4.6(12개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 17건(긍정 90%) · 구글 ★4.6(12개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -22382,7 +21350,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -22390,7 +21358,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -22427,7 +21395,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 6,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -22435,7 +21403,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 89%) · 구글 ★4.5(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 88%) · 구글 ★4.5(6개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -22446,11 +21414,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "가성비 최고! 생맥주가 진짜 좋습니다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-08-02",
-        "text": "아늑한 분위기에서 피맥 즐기기 좋은 '홍대앞맥주' 방문 후기를 들고 왔어요 ✨ 매장 정보 & 위치 홍대앞맥주집 주소: 부산 부산진구... 양정 홍대앞,맥주집은 무려 새벽5시까지 운영하고 계셔서 2차 3차로....",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -22477,7 +21440,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 51,
     "googleRating": 4.6,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -22485,7 +21448,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 93%) · 구글 ★4.6(51개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 92%) · 구글 ★4.6(51개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -22496,11 +21459,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3달 전",
         "text": "부산 와서 먹은 첫끼. 해운대 국밥 맛집. 사골국물 굳.\n자세한건 블로그 확인",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-23",
-        "text": "온 마라탕 내 슬랙 프사 이거 거든요? 눈으로 욕설 내뱉는 듯한 저 눈빛이 나랑... 목금토 부산에 출장갔다왔어요 겨울 바람이 쌀쌀하네요. 물론 내 통장은 이미 한겨울. 감사하게 매체에서.....",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -22527,7 +21485,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 63,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -22535,7 +21493,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 85%) · 구글 ★4.1(63개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 83%) · 구글 ★4.1(63개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -22577,7 +21535,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -22585,7 +21543,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 31건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 31건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -22627,7 +21585,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 9,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 14,
     "youtubeChannel": "",
@@ -22635,7 +21593,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 31건(긍정 85%) · 구글 ★4.2(9개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 31건(긍정 83%) · 구글 ★4.2(9개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -22646,16 +21604,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "오픈한지 얼마 되지 않은 것 같은데 메뉴판에 곱창전골 시키니 \"이거 안합니다\" 짧은 답변이 돌아오네요. 손님 혼란 없도록 메뉴판에서 삭제를 하던지 아니면 프렌차이즈 본사에 문의 할까 생각 드네요.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-20",
-        "text": "곳입니다",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-12",
-        "text": "그래서 이번 주말에 재방문하려고 합니다.",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -22682,7 +21630,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.7,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -22690,7 +21638,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 35건(긍정 92%) · 구글 ★4.7(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 35건(긍정 91%) · 구글 ★4.7(3개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -22732,7 +21680,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 58,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -22740,7 +21688,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 88%) · 구글 ★4.3(58개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 87%) · 구글 ★4.3(58개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -22842,7 +21790,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -22850,17 +21798,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
         "text": "2023-11-18 청가옥 항상 가던 고깃집을 뒤로하고\n가던 길에 가끔 보이던 곳으로 가보았다. 반찬도 괜찮고\n고기 질도 위치를 생각하면 상당히 좋긴 한데\n그만큼 가격도 위치랑 어울리지 않는 가격. 하지만 마지...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-09-08",
-        "text": "제목 : 신호 '청가옥숯불갈비' (부산 강서구 신호동 돼지갈비 맛집) 상호 : 청가옥숯불갈비 명지신호본점 주소 : 부산광역시 강서구 신호동 219-1 (신호이로 43-10 ) 전화 : 0507-1317-86...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-09-06",
@@ -22892,7 +21835,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 34,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -22900,7 +21843,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 91%) · 구글 ★4.5(34개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 90%) · 구글 ★4.5(34개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -22942,7 +21885,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -22950,7 +21893,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 51건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 51건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-10-28",
@@ -22982,7 +21925,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -22990,7 +21933,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 51건(긍정 86%) · 구글 ★4.3(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 51건(긍정 85%) · 구글 ★4.3(3개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -23001,11 +21944,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "맛 괜춘하구요 일광일대에 닭발집이 있는진 모르겠지만 여기를 꺾긴 쉽진 않아보입니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-10",
-        "text": "맛집 되겠습니다 닭발은 진짜 맨날 가던...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-08-27",
@@ -23092,7 +22030,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 13,
     "youtubeChannel": "",
@@ -23100,7 +22038,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 53건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 53건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -23142,7 +22080,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 12,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -23150,7 +22088,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 55건(긍정 90%) · 구글 ★4.5(12개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 55건(긍정 89%) · 구글 ★4.5(12개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -23192,7 +22130,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -23200,16 +22138,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 55건(긍정 91%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 55건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-09",
         "text": "안녕하세요 맛집을 좋아하는 사공입니다 ~ 오늘은 대학 친구들과 같이 명지 술집을 다녀왔어요 옛추억을 떠올릴 맛집을 찾다가 명지 다찌를 찾게 되었답니당 ㅎ 위치 : 부산 강서구 명지국제1로 56-1 108호....",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-04",
-        "text": "쟈근의 생활백서에서 또 다른 부산 맛집과 일상 리뷰로 돌아올게요 :)",
         "tag": "최근긍정"
       }
     ],
@@ -23237,7 +22170,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -23245,7 +22178,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 55건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 55건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -23287,7 +22220,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -23295,7 +22228,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -23337,7 +22270,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 49,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -23345,7 +22278,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 59건(긍정 88%) · 구글 ★4.3(49개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 59건(긍정 87%) · 구글 ★4.3(49개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -23392,7 +22325,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 20,
     "googleRating": 4.1,
-    "recentPositiveRate": 84,
+    "recentPositiveRate": 82,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -23400,7 +22333,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 62건(긍정 84%) · 구글 ★4.1(20개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 62건(긍정 82%) · 구글 ★4.1(20개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -23442,7 +22375,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -23450,13 +22383,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 63건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 63건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-12-01",
-        "text": "종착지 에서 에 에 비빔밥까지 밥공기를 싹싹~~~ 아까 배부르다던 사람 어디 갔나요? ㅋㅋㅋ 아름다운 이기대의 바다도 좋았고, 함께 걸어준 부산핀...",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-07-29",
         "text": "전에 이기대 입구에 오픈한 신상 맛집 \"이기대 해장국\"집이 있더라고요!!!!! 바로 방문했는데 기대... ᐟ 완전 추천합니다",
@@ -23487,7 +22415,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 154,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -23495,7 +22423,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 65건(긍정 88%) · 구글 ★4.3(154개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 65건(긍정 87%) · 구글 ★4.3(154개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -23537,7 +22465,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 264,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -23545,7 +22473,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 74건(긍정 87%) · 구글 ★4.2(264개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 74건(긍정 86%) · 구글 ★4.2(264개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -23592,7 +22520,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 31,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -23600,7 +22528,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 75건(긍정 90%) · 구글 ★4.5(31개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 75건(긍정 89%) · 구글 ★4.5(31개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -23642,7 +22570,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 236,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -23650,7 +22578,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 75건(긍정 88%) · 구글 ★4.3(236개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 75건(긍정 87%) · 구글 ★4.3(236개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -23692,7 +22620,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -23700,7 +22628,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-11-24",
@@ -23792,7 +22720,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 26,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -23800,7 +22728,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 77건(긍정 87%) · 구글 ★4.3(26개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 77건(긍정 86%) · 구글 ★4.3(26개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -23815,11 +22743,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-10-21",
         "text": "부산시청 치킨맛집추천 진주통닭 2호점 영업시간 ) 11:00 - 23:00 라스트오더 ) 22:00 안녕하세요 거제시장 부산시청 맛집 진주통닭 소개해요 :) 거제시장에는 안동장터이모통닭 / 진주통닭이 핫플이...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-20",
-        "text": "ㅎㅎ 오랜만에 가는 노포맛집인데 닭똥집 튀김도 서비스로 나오고 통닭 양념이 엄청 맛있었다.... 2. 맛있는 음식을 먹어서 감사합니다.",
         "tag": "최근긍정"
       }
     ],
@@ -23847,7 +22770,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 110,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -23855,7 +22778,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 80건(긍정 87%) · 구글 ★4.2(110개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 80건(긍정 86%) · 구글 ★4.2(110개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -23902,7 +22825,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -23910,17 +22833,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 81건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 81건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
         "text": "아름다운 인테리어 덕분에 어디서 찍어도 멋진 사진이 나옵니다. 커피 홍차 음료도 너무 맛있고 브런치 메뉴도 진짜 다양해요. 👍🏼",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-11",
-        "text": "제가 그동안 가본 부산 카페 중에 요 홍차 취급하는 곳이 거의 없었거든요~~ 있어도 마르코 폴로랑 웨딩 임페리얼 정도?? 여기는 8종류나...! 게다가 시향이 가능했어요 ㅠㅠ (감격...ㅠ) 시향 트레이 T...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -23947,7 +22865,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 22,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -23955,7 +22873,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 82건(긍정 92%) · 구글 ★4.6(22개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 82건(긍정 91%) · 구글 ★4.6(22개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -23997,7 +22915,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 13,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -24005,7 +22923,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 83건(긍정 85%) · 구글 ★4.2(13개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 83건(긍정 83%) · 구글 ★4.2(13개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -24016,16 +22934,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "모든 해산물이 신선한 영도 현지인 맛집. 특히 아구수육은 존맛도리... 미리 예약하고 가세요, 두번 가세요!",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-09",
-        "text": "생아구로 살결 자체가 냉동이랑 달랐어요. 위치정보",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-09",
-        "text": "엔돌핀 가득한 도르빈이에요 :)",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -24052,7 +22960,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 29,
     "googleRating": 4.1,
-    "recentPositiveRate": 84,
+    "recentPositiveRate": 82,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -24060,7 +22968,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 85건(긍정 84%) · 구글 ★4.1(29개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 85건(긍정 82%) · 구글 ★4.1(29개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -24107,7 +23015,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -24115,7 +23023,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 87건(긍정 86%) · 구글 ★4.3(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 87건(긍정 85%) · 구글 ★4.3(3개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -24126,11 +23034,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "구포시장 안에 위치한 보리밥집입니다.\n카드결재는 안되고 현금결재만 가능합니다",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-13",
-        "text": "* 황금보리밥보쌈: 갓 지은 보리밥에 보쌈과 칼국수까지 푸짐하게 차려 나오는 보리밥 정식(8,000원)도... 단체도시락 백만김밥 부산점 부산 부산진구 성지로 158 1층 백만김밥 https://naver....",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -24157,7 +23060,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 110,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -24165,7 +23068,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 91건(긍정 87%) · 구글 ★4.2(110개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 91건(긍정 86%) · 구글 ★4.2(110개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -24212,7 +23115,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 10,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -24220,7 +23123,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 87%) · 구글 ★4.3(10개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 86%) · 구글 ★4.3(10개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -24267,7 +23170,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -24275,7 +23178,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 95건(긍정 91%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 95건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-09-30",
@@ -24307,7 +23210,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -24315,13 +23218,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 95건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 95건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
-      {
-        "date": "구글 · 1달 전",
-        "text": "굿굿굿굿굿",
-        "tag": "구글 ★5"
-      },
       {
         "date": "2026-11-21",
         "text": "사실 여기는 저희 아부지 단골 소고집인데요 저도 저번에 한 번갔다가 블로그 후기 썼었는데 최근에 또 다녀와서 후기 다시 들고 왔어요 ㅋㅋㅋ 만덕 우사케 위치·영업 안내 부산 북구 덕천로276번길 32-38....",
@@ -24357,7 +23255,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 17,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -24365,7 +23263,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 96건(긍정 91%) · 구글 ★4.6(17개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 96건(긍정 90%) · 구글 ★4.6(17개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -24376,16 +23274,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "가볍게 한잔하기 좋은곳~!",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-14",
-        "text": "특히 짚불 향이 은은하게 배어 있는 모듬꼬치와 바삭한 닭껍질튀김이 기억에 남았습니다. 다만...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "위치: 부산 사하구 장림번영로41 1층 단체, 아기의자 ok 주차 도보 2분... 소주부터 맥주, 생맥주, 청하, 하이볼까지 주류도 다양하게... 좋은 짚불 맥주 도보 5분 거리에 있는데 팔각도 갔다가 가기...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -24412,7 +23300,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -24420,7 +23308,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 102건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 102건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 10달 전",
@@ -24462,7 +23350,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -24470,13 +23358,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 103건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 103건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
-      {
-        "date": "구글 · 5달 전",
-        "text": "좋아요~~",
-        "tag": "구글 ★5"
-      },
       {
         "date": "2026-12-01",
         "text": "약간 매웠는데 다른분들은 괜찮다고 하네요 가격이 너무 좋아서 가성비가 좋은 술집 입니다 다른 메뉴 먹으러 또 방문을 해봐야 겠어요 부산 서면 가성비 술집 씨네마맥주 부산 서면점 방문후기 입니다",
@@ -24507,7 +23390,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 66,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -24515,7 +23398,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 104건(긍정 88%) · 구글 ★4.3(66개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 104건(긍정 87%) · 구글 ★4.3(66개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -24557,7 +23440,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 39,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -24565,7 +23448,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 111건(긍정 88%) · 구글 ★4.3(39개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 111건(긍정 87%) · 구글 ★4.3(39개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -24612,7 +23495,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -24620,13 +23503,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 111건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 111건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
-      {
-        "date": "2026-12-09",
-        "text": "간만에 여긴 정말 메뉴 하나하나 도장깨기 하고 싶은 맘이다 엄마 소중한 친구 아버지... 부산 살면서는 잘 안와졌던것 같은데~ 가슴이 뻥~~뚫리는 곳이다 세히랑 윤필라 선생님들...",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-12-03",
         "text": "장소명 : 기장 파도실비 • 위치 : 부산 기장군 기장읍 대청로 34, 1층 • 영업시간 : 매일 16:30 ~ 다음 날 01:00 • 휴무 : 연중무휴 안내 • 대표메뉴 : 실비김치와 항정삼합, 파도치는대...",
@@ -24662,7 +23540,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 94,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -24670,7 +23548,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 114건(긍정 90%) · 구글 ★4.4(94개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 114건(긍정 89%) · 구글 ★4.4(94개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -24717,7 +23595,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -24725,7 +23603,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 114건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 114건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-24",
@@ -24767,7 +23645,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -24775,7 +23653,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 115건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 115건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -24812,7 +23690,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 27,
     "googleRating": 4.1,
-    "recentPositiveRate": 84,
+    "recentPositiveRate": 82,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -24820,7 +23698,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 116건(긍정 84%) · 구글 ★4.1(27개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 116건(긍정 82%) · 구글 ★4.1(27개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -24867,7 +23745,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 81,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 8,
     "youtubeChannel": "",
@@ -24875,7 +23753,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 118건(긍정 85%) · 구글 ★4.1(81개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 118건(긍정 83%) · 구글 ★4.1(81개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -24891,11 +23769,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-06",
         "text": "다양한 찜 요리 ✔ 매운맛 조절 가능 ✔ 서면 가족 외식 및 모임 추천 서면과 부전시장 인근에... 명자네아구찜 ✔ 부산 유명 대구뽈찜 전문점 김유순대구뽈찜, 박경례대구뽈찜 ✔ 국물 있는 대구뽈찜...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-11",
-        "text": "부산에 맛집이 워낙 많아서, 진짜 현지에서 많이 먹는 음식들로 먹어보고 싶었던 터라. 대구뽈찜을 먹으러 왔다 ! 박경례씨라고 부르길래 뭔가 했더니 이름이 떡하니 있는 40년 전통의 맛집이었다! 영업시간이.....",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -24922,7 +23795,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 195,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -24930,7 +23803,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 118건(긍정 85%) · 구글 ★4.1(195개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 118건(긍정 83%) · 구글 ★4.1(195개)",
     "recentReviews": [
       {
         "date": "구글 · 10달 전",
@@ -24941,11 +23814,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 6년 전 (2020년경)",
         "text": "한줄평\n: 큼직한 파무소고기, 깔끔한 국물, 수영강뷰.\n총평\n: 주차장 넓직하고\n테이블수가많고 회전이빠르며\n의자가 굉장히 편했음.\n이모님들 친절하셨고 밑반찬도 다 괜찮았다.\n통유리로 보이는 수영강을보면서 국밥을먹을수...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-09",
-        "text": "좋은 부산 수영 맛집, 온천골에 다녀왔어요. 온천골은 뭐 재재재재재재재방문하는 가게라는 점! 요즘처럼 쌀쌀한 날씨에는 따뜻한 국밥... 요즘 물가에 국내산 한우국밥 한 그릇이 8,000원이라니! 가격 맘에....",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -24972,7 +23840,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 100,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -24980,7 +23848,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 121건(긍정 90%) · 구글 ★4.4(100개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 121건(긍정 89%) · 구글 ★4.4(100개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -25027,7 +23895,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -25035,7 +23903,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 121건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 121건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -25072,7 +23940,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 10,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -25080,7 +23948,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 125건(긍정 88%) · 구글 ★4.4(10개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 125건(긍정 87%) · 구글 ★4.4(10개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -25123,19 +23991,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-CUbwECptnak3RO250UuwkLvl8GYSXOggK6RFPYMoXbMihUqnAYlXPI_A7jqm6f8YT7-2RzsO7tdv608RHm2Rvnba9VmTN_6P0VdvxyvTGrUU5KQTvP8_bnvsD4gUP509r6Xa=s4800-w640",
     "priceRange": "1원 ~ 10,000원",
     "openHours": "월요일: 오전 11:00 ~ 오후 8:30",
-    "naverReviewCount": 138,
+    "naverReviewCount": 71,
     "naverRating": 4.88,
     "googleReviewCount": 37,
     "googleRating": 4.2,
-    "recentPositiveRate": 86,
-    "recentReviewCount30d": 3,
-    "recentReviewCount6m": 5,
+    "recentPositiveRate": 85,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 13,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 138건(긍정 86%) · 구글 ★4.2(37개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 71건(긍정 85%) · 구글 ★4.2(37개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -25148,19 +24016,20 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-12-03",
-        "text": "모정식은 부산광역시 수영구 광남로 22(남천동 11-1) 1층에 위치한 로컬 한식당입니다. 화려한 관광객용 맛집이라기보다 동네 단골이나 직장인, 운동하는 분들이 든든한 집밥 스타일의 한 끼를 해결하러 찾는....",
-        "tag": "최근긍정"
+        "date": "2026-09-09",
+        "text": "기장 두루치기 맛집 두루치기, 묵은지 대표 메뉴 정갈한 집밥 스타일 가성비 좋은 식당 위치 ㅡ 부산 기장군 기장읍 청강로 14 모정식당",
+        "tag": "지점블로그"
       },
       {
-        "date": "2026-11-27",
-        "text": "만들어놓고주시는분위기다 식당이름처럼 화려한 음식은 아니지만 집밥처럼 편안하게 먹을 수 있는 한...",
-        "tag": "최근긍정"
+        "date": "2026-08-23",
+        "text": "모정식당 위치: 부산광역시 기장군 기장읍 청강로 14 모정식당 엉업시간: 매일 05:30-20:00... 정말 부지런하게 운영하시는 가게인거 같았다 요즘 같은 고물가 시대에 너무 착한 가격 모정적식 8,000원...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=521366365010071486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-82f6efbb",
@@ -25183,7 +24052,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -25191,7 +24060,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-02",
@@ -25202,11 +24071,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-10-06",
         "text": "덤앤덤쪽갈비 부산 북구 와석장터로7-1 ⏰16:00-23:00 라스트오더21:30 0507-1460-3652 저희는 최근에 새로오픈한 쪽갈비집이 있다그래서 오게 되었는데요! 가볍게 먹고 가려고왔다가 맛있어서...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-04",
-        "text": "집에서 쪽갈비 뜯으며 즐긴 오늘도, 다음에 매장에서 함께할 한 끼도 미주로운 일상에 차곡차곡 담아볼게요 :)",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -25233,7 +24097,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -25241,7 +24105,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4주 전",
@@ -25256,11 +24120,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-12-08",
         "text": "부산 1,3호선 연산역 10번 출구로 나와, '참숯왕코쪽갈비'에서 왼쪽 방향으로 가세요. '한창오돌뼈'에서 오른쪽 방향으로 가면 바로 위치해있어요. 전화번호 0507-1434-0446 매일 18:30 - 0...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-09",
-        "text": "소금구이 부산 연제구 고분로13번길 62, 1층 ⏰ 월~금 16:00 ~ 01:00 토... 후 참숯왕코쪽갈비에서 좌회전한 뒤에 쭉 직진하면 임장군... 돼지갈비, 빨간껍데기 이렇게 딱 4가지만 판매하구요 ...",
         "tag": "최신리뷰"
       }
     ],
@@ -25288,7 +24147,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -25296,7 +24155,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -25338,7 +24197,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 22,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 8,
     "youtubeChannel": "",
@@ -25346,7 +24205,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 144건(긍정 87%) · 구글 ★4.3(22개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 144건(긍정 86%) · 구글 ★4.3(22개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -25357,11 +24216,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "직접 기른 무농약 채소와 허브를 사용하신다 합니다. 세트A로 포테이토 수프, 샐러드, 치킨그릴 라따뚜이 파니니, 아메리카노 먹었는데 딱 알맞게 배차고 너무 맛있었습니다. 특히 샐러드에 뿌리는 드레싱이 처음 먹어보는 ...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-01",
-        "text": "❤️",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-10-15",
@@ -25393,7 +24247,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -25401,7 +24255,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 145건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 145건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -25438,7 +24292,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -25446,17 +24300,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 146건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 146건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-10-26",
         "text": "자성화코다리였는데 아마 상호만 변경된 거 같습니다!! ✔️상호명: 미조코다리 * 주소: 부산광역시 강서구 명지오션시티8로 29, 1층 * 지번: 부산 강서구 명지동 3261-7 * 전화번호: 051-294-...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-10",
-        "text": "에타리 에그타르트 너무 맛있음 !!!! 남펴니 에타 싫어하는데 두개 연달아... 가주세요 진짜 네 ,, 매일 하는 중입니다 원래 자성화코다리였는데 가게 이름만 바...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-08-15",
@@ -25543,7 +24392,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 65,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -25551,7 +24400,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 147건(긍정 87%) · 구글 ★4.2(65개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 147건(긍정 86%) · 구글 ★4.2(65개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -25593,7 +24442,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -25601,17 +24450,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 148건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 148건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-01",
         "text": "안락동 ~ 금비갈비탕 ~ 소머리수육...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-21",
-        "text": "저도 다음에는 다른 식사 메뉴도 한 번 먹어보려고 합니다. 재방문 의사 100%!",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -25638,7 +24482,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 52,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -25646,7 +24490,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 148건(긍정 91%) · 구글 ★4.5(52개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 148건(긍정 90%) · 구글 ★4.5(52개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -25688,7 +24532,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 16,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 11,
     "youtubeChannel": "",
@@ -25696,7 +24540,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 149건(긍정 88%) · 구글 ★4.4(16개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 149건(긍정 87%) · 구글 ★4.4(16개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -25707,11 +24551,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "가격은 조금 있지만 다른 딤섬집보다는 나았어요.\n맛은 전반적으로 좋아요. 만두 안에 고기속이 가득 차있어요.\n면류는 그냥 무난하고 약간 옛날 스타일이였어요.\n군만두를 추천드려요. 정말 바삭해서 다른 집이랑 차원이 달...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-22",
-        "text": "만두 부인이 속 터지는 거 아니고, 내 속이 터질 수도 있어요~ ㅋㅋㅋ",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-11",
@@ -25743,7 +24582,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 30,
     "googleRating": 4.2,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -25751,7 +24590,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 149건(긍정 86%) · 구글 ★4.2(30개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 149건(긍정 85%) · 구글 ★4.2(30개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -25793,7 +24632,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 18,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -25801,7 +24640,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 152건(긍정 90%) · 구글 ★4.5(18개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 152건(긍정 89%) · 구글 ★4.5(18개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -25848,7 +24687,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -25856,7 +24695,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 155건(긍정 91%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 155건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-09-24",
@@ -25893,7 +24732,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -25901,7 +24740,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 156건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 156건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -25938,7 +24777,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 87,
     "googleRating": 4.6,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -25946,7 +24785,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 160건(긍정 93%) · 구글 ★4.6(87개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 160건(긍정 92%) · 구글 ★4.6(87개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -26038,7 +24877,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 14,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -26046,7 +24885,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 162건(긍정 88%) · 구글 ★4.4(14개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 162건(긍정 87%) · 구글 ★4.4(14개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -26057,11 +24896,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "시원하게 해장 잘 했습니다!!!\n아주머니들 투박하지만 친절하시구요👍👍👍\n맛있게 잘 먹었습니다~~",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-25",
-        "text": "초량맛집",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-09-22",
@@ -26143,7 +24977,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 86,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -26151,7 +24985,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 168건(긍정 91%) · 구글 ★4.5(86개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 168건(긍정 90%) · 구글 ★4.5(86개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -26198,7 +25032,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -26206,7 +25040,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 169건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 169건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-02",
@@ -26243,7 +25077,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -26251,7 +25085,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 171건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 171건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-02",
@@ -26288,7 +25122,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 37,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -26296,7 +25130,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 175건(긍정 91%) · 구글 ★4.5(37개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 175건(긍정 90%) · 구글 ★4.5(37개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -26393,7 +25227,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.7,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -26401,7 +25235,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 184건(긍정 92%) · 구글 ★4.7(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 184건(긍정 91%) · 구글 ★4.7(3개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -26444,39 +25278,24 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 187,
+    "naverReviewCount": 3,
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
-    "recentReviewCount30d": 2,
-    "recentReviewCount6m": 3,
+    "recentPositiveRate": 90,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 187건(긍정 97%) · 구글 ★5.0(1개)",
-    "recentReviews": [
-      {
-        "date": "2026-11-29",
-        "text": "■ 용원 만복식당은 어떤 곳? 경남 창원시 진해구 용원동에 있는 꽃게찜으로 유명한 식당이에요. 원래 부산 감만동에서 운영하다가 진해 용원으로 옮겨온 곳으로 알려져 있어요. 메뉴는 꽃게찜과...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-26",
-        "text": "[위치]",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-06",
-        "text": "대박사건 부산에 올해 첫 비☔️ 얼마나 감격스러우면 이걸 찍어놨음 하루에 8팀만 받는다는 굉장한 맛집 11시 반 오픈인데 8시부터 웨이팅 작성해야 먹을 수 있단다.. 그 정도 자신은 없어서.....",
-        "tag": "최신리뷰"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=7936039413263249315&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": true
   },
   {
     "id": "nv-fd4c35d5",
@@ -26544,7 +25363,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -26552,14 +25371,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 189건(긍정 95%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-24",
-        "text": "(아빠의 최애 치킨임) 오랜 시간 사랑받아 온 추억의 옛날통닭을 먹고 왔어요. 그럼 아빠와 함께한 동키치킨 리뷰 시작해 볼게요 위치 및 정보 DK동키치킨 해운대직영점 주소 부산 해운대구...",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 189건(긍정 94%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=17299939923436493030&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -26634,7 +25447,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 9,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -26642,7 +25455,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 189건(긍정 91%) · 구글 ★4.6(9개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 189건(긍정 90%) · 구글 ★4.6(9개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -26653,11 +25466,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 6년 전 (2020년경)",
         "text": "오래하신많큼 맛은 기본으로 맛나고 여사장님이 아주 친절하십니다.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-24",
-        "text": "(아빠의 최애 치킨임) 오랜 시간 사랑받아 온 추억의 옛날통닭을 먹고 왔어요. 그럼 아빠와 함께한 동키치킨 리뷰 시작해 볼게요 위치 및 정보 DK동키치킨 해운대직영점 주소 부산 해운대구...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -26739,7 +25547,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 158,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -26747,7 +25555,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 192건(긍정 85%) · 구글 ★4.1(158개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 192건(긍정 83%) · 구글 ★4.1(158개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -26789,7 +25597,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 55,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -26797,7 +25605,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 194건(긍정 87%) · 구글 ★4.2(55개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 194건(긍정 86%) · 구글 ★4.2(55개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -26808,11 +25616,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4달 전",
         "text": "광안리 주민입니다\n명가참치 무조건 추천합니다\n참치가 너무 신선하고 맛있고 사장님도 친절하세요\n이런곳이 유명해져야하는데\n내부도 너무 깔끔하고 진짜 유명해졌으면 좋겠어서\n자진해서 리뷰를 남깁니다\n사장님 최고입니다👍음식맛...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-09",
-        "text": "제격인 부산 참치 맛집 이더라고요. 드디어 주문한 명가한상 한 상이 푸짐하게 차려졌어요. 영롱한... 신선한 제철 음식들로 알차게 구성되어 맛있는 즐거움을 느낄 수 있었답니다.",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-12-07",
@@ -26844,7 +25647,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -26852,7 +25655,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 194건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 194건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -26899,7 +25702,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 69,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -26907,7 +25710,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 195건(긍정 88%) · 구글 ★4.3(69개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 195건(긍정 87%) · 구글 ★4.3(69개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -26954,7 +25757,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -26962,14 +25765,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 198건(긍정 89%) · 구글 ★4.5(2개)",
-    "recentReviews": [
-      {
-        "date": "2026-10-16",
-        "text": "부산 그래도 요즘 평일에 술 조절 하는 (아마도) 나 멋져 .. 커피와 집김밥 최고였다 . . ! 남자친구보다 더 연락많이 올 듯 ; 직장 근처에 이런 예뿐 카페가 있었다니 .. 2주만에 주유소 완전체 모임...",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 198건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=17897723331653610889&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -26994,7 +25791,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 25,
     "googleRating": 4.4,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -27002,7 +25799,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 89%) · 구글 ★4.4(25개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 88%) · 구글 ★4.4(25개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -27049,7 +25846,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 62,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -27057,7 +25854,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 91%) · 구글 ★4.5(62개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 90%) · 구글 ★4.5(62개)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -27068,11 +25865,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "노포같은 느낌에 닭볶음탕 전문점... 수북히 올라간 간마늘이 인상적인.. 낙지도 한마리 턱하니 올라가네요.. 국물이 진득하니 좋네요.. 맛나요.. 곱창, 차돌, 꽃게등 각종 토핑도 가능.. 식사시간은 바글바글..",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-07-14",
-        "text": "(감사합니다) 부산으로 돌아와 다같이 회식~~ 뒷고기, 껍데기 미쳤구요 바위굴 미친다..진짜로 또 먹고싶네 관장님 도대체 몇차까지 가나요 ㅎㅎㅎ...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -27099,7 +25891,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 80,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -27107,7 +25899,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 202건(긍정 87%) · 구글 ★4.2(80개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 202건(긍정 86%) · 구글 ★4.2(80개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -27204,7 +25996,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 44,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -27212,7 +26004,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 204건(긍정 88%) · 구글 ★4.3(44개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 204건(긍정 87%) · 구글 ★4.3(44개)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -27223,11 +26015,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "제주 생고기 맛있어요.\n같이 나온 무생채도 괜찮아요.\n고기 가격이 저렴해서 가봤는데\n사람이 많아서 대화가 힘들었구요.\n술 물 컵 셀프고 반찬은 테이블\n버튼이 없어 주문하기 불편했어요.\n조금 한가할때 가야겠어요 ㅋ\n암...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "저는 유튜버 ‘퇴근남유경우’님 영상보고 다녀왔습니다 위치 : 부산 사상구 모덕로 32 (삼락동...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -27254,7 +26041,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 4,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -27262,7 +26049,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 206건(긍정 89%) · 구글 ★4.5(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 206건(긍정 88%) · 구글 ★4.5(4개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -27309,7 +26096,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 31,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -27317,7 +26104,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 210건(긍정 87%) · 구글 ★4.3(31개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 210건(긍정 86%) · 구글 ★4.3(31개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -27328,11 +26115,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "해물불고기가 예전보다\n불향이 안나요.\n뭔가 예전이랑 맛이 달라졌어요.\n여직원이랑 사장님은 친절합니다.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-06",
-        "text": "(아들을 위해서요! ) 와이프의 손맛 가득한 반찬, 부산까지 직접 배송 완료! ❤️ 집에 도착하자마자... 군고구마의계절",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-14",
@@ -27364,7 +26146,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 19,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -27372,7 +26154,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 214건(긍정 88%) · 구글 ★4.4(19개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 214건(긍정 87%) · 구글 ★4.4(19개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -27443,11 +26225,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-10",
         "text": "춘양가｜양고기 & 소고기 위치 : 부산 서구 구덕로226번길 17, 1층 영업시간 * 월-금 11:00 - 23:00 (브레이크타임 15:00 - 17:00) * 토-일 12:00 - 23:00 전화번호 :...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-07",
-        "text": "가족과 든든하게 잘 먹었던 날, 오늘도 대체로 맑음 :)",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -27474,7 +26251,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 19,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -27482,7 +26259,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 219건(긍정 90%) · 구글 ★4.5(19개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 219건(긍정 89%) · 구글 ★4.5(19개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -27493,11 +26270,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "연어랑 육회 둘다 정말 맛잇어요\n소고기 무국이랑 감자샐러드도 맛잇는데\n어쩔때는 감샐 없어서 슬펐어요 ㅠㅠ\n직원분들도 모두 친절하세요 !!!",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "지원이집 쳐들어가서 육회시켜먹었어요 여기 맛집인데 배달 맛집 소고기 뭇국이 미친 존맛 강민주랑 광안리에서 수영... 많다 부산 갈매기들은 다 태닝해서 비둘기가 된건 아닐까 얘드라 이거...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-24",
@@ -27553,11 +26325,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-03",
         "text": "부산대 고깃집 매일꽃돈 주소 : 부산 금정구 장전동 293-60 영업시간... 이미... 사장님이 직접 손질하여 뼈를 제거하고, 강한 힘으로 꽃 모양을...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-30",
-        "text": "뒤, 꽃 모양을 만들기 위해 정성스럽게 작업한다고 하는데요 예쁜 꽃...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -27584,7 +26351,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -27592,13 +26359,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 219건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 219건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-12-05",
-        "text": "위치 부산 금정구 금정로207번길 32 1층 구서역 1번 출구에서 598m 영업시간 평일 16:00 - 23:00 주말 12:00 - 23:00 평일 오전 12:00 - 15:00까지만 예약 가능 전화번호 ...",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-11-16",
         "text": "부산 금정구 양기사, 친구랑 토요일 저녁에 다녀왔는데요! 잡내 하나 없이 쫄깃하고 깔끔해서 완전 만족하면서 저녁 먹고 온 곳이에용‼️ 목차 01 기본 정보 02 매장 분위기 03 메뉴 & 가격 04 먹은 메...",
@@ -27634,7 +26396,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 9,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -27642,7 +26404,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 222건(긍정 86%) · 구글 ★4.3(9개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 222건(긍정 85%) · 구글 ★4.3(9개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -27689,7 +26451,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -27697,7 +26459,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 226건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 226건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -27708,11 +26470,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 8달 전",
         "text": "통 한마리 바삭하게 먹고 싶으면 들리는 곳.\n튜닝의 끝은 순정이라 하지 않는가 본연의 튀김닭맛 그대로 바삭하고 살은 촉촉합니다 맥주랑 딱입니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-01",
-        "text": "부산 동래구 온천동에는 시장 골목 한가운데에서 긴 시간 단골을 지켜 온 밥집이 하나 있어요. 온천인정시장 입구에서 대동마트 쪽으로 들어서면 멍석포차와 백년가마솥옛날통닭 사이에 노란 둥근 간판의...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-30",
@@ -27744,7 +26501,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -27752,17 +26509,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 229건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 229건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
         "text": "짭쪼름하면서 살짝 매콤도 있는거 같은 맛. 내부는 선술집처러뮤좁지만 화장실도 깨끗하고 괜찮음. 맛있어서 둘이서 순삭하고 한마리씩 포장해갔음. 사이즈가 작지만 그래도 10000원이면 가성비갑의 합리적 가격임",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-04",
-        "text": "가마치통닭 부산지사점 주소 : 부산광역시 강서구 과학산단2로20번길 24, 1층 전화번호 : 051-971-1599... 지사동포장맛집",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-30",
@@ -27794,7 +26546,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 254,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -27802,7 +26554,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 230건(긍정 87%) · 구글 ★4.2(254개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 230건(긍정 86%) · 구글 ★4.2(254개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -27899,7 +26651,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -27907,17 +26659,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 238건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 238건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-08",
         "text": "지금부터 반여동 닭발 맛집 닭발의 명가를 소개해 드릴게요~! <위치> 부산 해운대구 선수촌로 162 <영업시간> 월-토 16:00 ~ 다음날 01:00 <내부> 내부는 4인 테이블 8개 정도가 있어요! 배달...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-11",
-        "text": "부산 연제구 과정로 332 ⏰영업시간 : 월~토 17:00 - 01:00 정기휴무 : 매주 일요일 주차장 없음 오랜만에 매콤한 닭발이 생각나서 방문한 부산 연산동 닭발에명가! 오랫동안 한자리를 지켜온 닭발 ...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -27944,7 +26691,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -27952,7 +26699,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 246건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 246건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-04",
@@ -27989,7 +26736,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -27997,16 +26744,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 251건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 251건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-12-03",
         "text": "온다면 스마일 마라탕은 꼭꼭 가보셔라 휴학생은 학교를 놀러가요 ! 고양아 자세 무슨 일이니... 한다 부산 왔어ㅓ 부산 롯데월드도 갔는디 사람이 진짜 웂었어 4시간인가 있었는데 놀이기구 다 탔더...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-25",
-        "text": "스마일마라탕 전포점 부산 부산진구 진남로 372 B101호 매일 10:00~22:00 0507-1386-8192 포장, 배달 온몸이 꽁꽁!... 전포마라탕",
         "tag": "최신리뷰"
       },
       {
@@ -28039,7 +26781,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -28047,13 +26789,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 254건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 254건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-11-14",
-        "text": "주소: 부산 사하구 다대로 131-12 2층 ⏰ 영업시간 월-금 11:30 ~ 23:00 토 09:00 ~21:30 일 14:00 ~ 21:30 전화: 0507-1439-9107 주차: 대진 주차장 이용 예...",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-08-08",
         "text": "있음 부산 2부 촬영 드레스 6곳 업체 방식 가격 특징 무몽 구매 (대여) 6만~10만원 무제한 피팅, 주문... 걸어가기 ✔️ 신신불닭발 간판 옆 건물 2층 (내비만 믿으면 헤맴) ✔️ 대기 공간이 따로 ...",
@@ -28089,7 +26826,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 260,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -28097,7 +26834,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 254건(긍정 87%) · 구글 ★4.2(260개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 254건(긍정 86%) · 구글 ★4.2(260개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -28108,11 +26845,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "화교가 요리하고 운영하는 정통 중국집\n요리가격이 적당해서 여러가지 요리를 맛 볼 수 있어 좋다.\n맛은 간이 세고 진한 편.\n주말에는 오픈시간 전부터 식당앞 대기줄이 있어 서둘러야 함.\n친절함.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "배추만두 새우만두 중국전통만두 현지인 4명이 밤낮으로 만두를 만든다~ 오픈한지 얼마 안되어 네이버엔 안나온다. 그냥 이런 가게들도 있다고만 봐주시길 . . .",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-12-04",
@@ -28144,7 +26876,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 75,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -28152,7 +26884,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 260건(긍정 87%) · 구글 ★4.2(75개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 260건(긍정 86%) · 구글 ★4.2(75개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -28199,7 +26931,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 64,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -28207,7 +26939,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 261건(긍정 91%) · 구글 ★4.5(64개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 261건(긍정 90%) · 구글 ★4.5(64개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -28254,7 +26986,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 5,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -28262,7 +26994,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 264건(긍정 88%) · 구글 ★4.4(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 264건(긍정 87%) · 구글 ★4.4(5개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -28273,16 +27005,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "부대찌개 오랜만에 먹으니 맛있네요\n세트메뉴로해서\n계란말이 추가했는데\n부드럽고 좋아요\n라면이랑 밥이 무한리필되서\n양이 많은 분들도 좋을것같아요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-09",
-        "text": "다음에도 든든하게 식사하고 싶을 때 생각날 것 같아요 ㅎㅎ",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "도톰한 계란말이 조합이 찰떡이었어요 ㅎㅎ 부산대·부곡동 밥집으로 추천합니다",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -28309,7 +27031,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -28317,7 +27039,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 265건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 265건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-11-08",
@@ -28327,11 +27049,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-08",
         "text": "' 안녕하세요, 도찌에요 오늘은 일산 대화동에서 칼국수 한 그릇 먹고 온 내돈내산 후기를 가져왔어요!... 1985년 부산 배화교회 앞 분식에서 시작해 오랜 세월 이어온 음식 이야기가 담겨 있더라구요. 특히...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-11",
-        "text": "살짝 늦어서 매장 사진을 못찍었는데 거리가 굉장히..할렘가스러웠습니다...ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 이런분위기 마치 부산의 서면이 생각난달까? 사람들 기개가 장난이 아니였습니다. 주말 저녁이였어서 더...",
         "tag": "최신리뷰"
       }
     ],
@@ -28359,7 +27076,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -28367,7 +27084,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 266건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 266건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-08",
@@ -28409,7 +27126,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.7,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -28417,24 +27134,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 267건(긍정 92%) · 구글 ★4.7(3개)",
-    "recentReviews": [
-      {
-        "date": "2026-12-07",
-        "text": "하면서 사진 정리하고 하다보니 9월 반도 후딱 적게 되었네요ㅎㅎㅎ",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-29",
-        "text": "정담마늘보쌈 연산점 후기 들고 왔어요!! 과거에는 남자마늘보쌈이... 상호명: 정담마늘보쌈 연산 · 주소: 부산 연제구 고분로 7 1층... 당연 보쌈정식(2인 이상)을 주문했습니다!! 모든건 다 태블릿으로...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-02",
-        "text": "8월 4일 화요일 점심으로 왔어요 이제 너무 자주봐서... 맨날가는 마늘보쌈집 사진찍을때마다 블로그 하냐고 물어보는데... 토요일 부산에서 민음사 팝업이 열려서 카톡으로 얼른 신청했어요...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 267건(긍정 91%) · 구글 ★4.7(3개)",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=10716286057380241503&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -28459,7 +27160,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -28467,14 +27168,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 94%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-12-08",
-        "text": "아구찜 계속 드시고 싶다 해서 여기저기 시켜봤던. 어머니가 맛나다고 칭찬하심. 푸짐한 양으로 왔고... 분들 드시기 좋은 거 같아요. 또 재주문할 거 같습니다.",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 93%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=18090460123295106076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -28499,7 +27194,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 7,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -28507,7 +27202,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 88%) · 구글 ★4.4(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 87%) · 구글 ★4.4(7개)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -28518,11 +27213,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "아구찜이 신선하고 맛있어요 미나리와콩나물식감도 좋고 방아잎향이 좋습니다!",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "아구찜 계속 드시고 싶다 해서 여기저기 시켜봤던. 어머니가 맛나다고 칭찬하심. 푸짐한 양으로 왔고... 분들 드시기 좋은 거 같아요. 또 재주문할 거 같습니다.",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -28549,7 +27239,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -28557,14 +27247,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 94%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-12-08",
-        "text": "아구찜 계속 드시고 싶다 해서 여기저기 시켜봤던. 어머니가 맛나다고 칭찬하심. 푸짐한 양으로 왔고... 분들 드시기 좋은 거 같아요. 또 재주문할 거 같습니다.",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 93%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=12786843276266589520&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -28589,7 +27273,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 21,
     "googleRating": 4.1,
-    "recentPositiveRate": 84,
+    "recentPositiveRate": 82,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -28597,7 +27281,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 84%) · 구글 ★4.1(21개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 82%) · 구글 ★4.1(21개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -28608,11 +27292,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "맛있어요. 단골입니다 포장말고 배달도 됐음 좋겠어요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "아구찜 계속 드시고 싶다 해서 여기저기 시켜봤던. 어머니가 맛나다고 칭찬하심. 푸짐한 양으로 왔고... 분들 드시기 좋은 거 같아요. 또 재주문할 거 같습니다.",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -28639,7 +27318,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 20,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -28647,7 +27326,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 269건(긍정 92%) · 구글 ★4.6(20개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 269건(긍정 91%) · 구글 ★4.6(20개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -28662,11 +27341,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-27",
         "text": "부산수산 : 홍게 5만 원어치 부산회수산 : 광어·우럭 모둠회 6만 5천 원 홍게는 구매한 뒤 위층으로... https://naver.me/FZ2sPSRK ③ 조마루뼈다귀해장국｜차량 약 6분 다음 날 해장은...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-25",
-        "text": "안쪽에 4인 테이블도 2개 정도 더 있어요 감자탕뿐만 아니라 1인 메뉴인 뼈다귀 해장국도 판매하고... 해운대감자탕",
         "tag": "최신리뷰"
       }
     ],
@@ -28694,7 +27368,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 13,
     "youtubeChannel": "",
@@ -28702,7 +27376,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 269건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 269건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-04",
@@ -28823,11 +27497,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-20",
         "text": "술 한잔 땡기는 날, 추천받아서 다녀온 부산 비안리안! 집에서 거리가 좀 있어서 갈까 말까 엄청 망설였는데, 다녀오고 나서는 '갈 만했다'는 말이 절로 나왔어요 가게는 크지 않고 아담한 편인데 그릇이나...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-14",
-        "text": "부산중식당",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -28854,7 +27523,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 38,
     "googleRating": 4.4,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -28862,7 +27531,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 277건(긍정 89%) · 구글 ★4.4(38개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 277건(긍정 88%) · 구글 ★4.4(38개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -28877,11 +27546,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-16",
         "text": "추천했던 더노이 반쎄오 바삭하니 맛있고 분짜도 맛있었다 재방문의사 있는데 까먹고있었네; 사직동 외근갔다가 그김에 케이닥 갓튀긴 치킨 맛있지 근데 감동은 없네요 회식 부산댁... 부산댁노맛 ㅜ...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-05",
-        "text": "맛있게 먹고 온천천 산책으로 마무리",
         "tag": "최근긍정"
       }
     ],
@@ -28909,7 +27573,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 44,
     "googleRating": 4.2,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -28917,7 +27581,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 277건(긍정 86%) · 구글 ★4.2(44개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 277건(긍정 85%) · 구글 ★4.2(44개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -28964,7 +27628,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -28972,7 +27636,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 278건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 278건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-10-01",
@@ -29014,7 +27678,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 20,
     "googleRating": 4.7,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 11,
     "youtubeChannel": "",
@@ -29022,7 +27686,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 278건(긍정 93%) · 구글 ★4.7(20개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 278건(긍정 92%) · 구글 ★4.7(20개)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -29179,7 +27843,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 18,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -29187,7 +27851,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 285건(긍정 91%) · 구글 ★4.6(18개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 285건(긍정 90%) · 구글 ★4.6(18개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -29289,7 +27953,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 89,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -29297,7 +27961,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 285건(긍정 88%) · 구글 ★4.3(89개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 285건(긍정 87%) · 구글 ★4.3(89개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -29344,7 +28008,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -29352,17 +28016,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 285건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 285건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
         "text": "The best brunch–café I’ve visited in Busan! Eggs of Heaven and Kimchi Fried Rice are exceptional. Offers free wifi and p...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-06-15",
-        "text": "같습니다~",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -29389,7 +28048,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 34,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -29397,7 +28056,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 286건(긍정 91%) · 구글 ★4.5(34개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 286건(긍정 90%) · 구글 ★4.5(34개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -29439,7 +28098,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -29447,16 +28106,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 286건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 286건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
         "text": "점심특선 완전 맛집입니다. 오늘 넘 맛있게 먹었고, 담번에 또 오고싶네요. 이 메뉴에 이가격이면 완전 꿀입니다. 주변 지나시는분들 한번 들러서 꼭 드셔보세요!!구름다리 강추합니다. ^^",
-        "tag": "구글 ★5"
-      },
-      {
-        "date": "구글 · 8달 전",
-        "text": "맛있어요 집밥",
         "tag": "구글 ★5"
       },
       {
@@ -29494,7 +28148,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 13,
     "googleRating": 4.2,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -29502,7 +28156,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 286건(긍정 85%) · 구글 ★4.2(13개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 286건(긍정 83%) · 구글 ★4.2(13개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -29549,7 +28203,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 34,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -29557,7 +28211,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 286건(긍정 87%) · 구글 ★4.3(34개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 286건(긍정 86%) · 구글 ★4.3(34개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -29604,7 +28258,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -29612,7 +28266,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 287건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 287건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-09",
@@ -29654,7 +28308,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 63,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 12,
     "youtubeChannel": "",
@@ -29662,7 +28316,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 289건(긍정 88%) · 구글 ★4.3(63개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 289건(긍정 87%) · 구글 ★4.3(63개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -29673,11 +28327,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "밀면국물이 아주 깔끔함. 만두가 너무 노멀한 느낌임.\n최근 갔더니 바로 앞 교회주차장을 쓸 수 있게되어 편함",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-01",
-        "text": "설탕과 냉면 및 밀면에 가미할 식초도 자리 잡고 있어요. 처음 자리에 앉았을 때는 테이블 위에 겨자가... 가능",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-10",
@@ -29731,11 +28380,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       },
       {
         "date": "2026-12-07",
-        "text": "부산 찐맛집 로드 싱싱함 그 자체! 실패 없는 회 · 해산물 대연횟집 | 대연동 [모듬 대 40,000원]... [삼겹살] 정육단 | 동구 범일로90번길 7 [오징어꽃삼겹] 푸주인 | 남구 수영로334번길 ...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-12-07",
         "text": "덕천동에서 삼겹살에 한잔할 곳을 찾는다면 정육단 덕천점도 기억해 둘 만해요.",
         "tag": "최신리뷰"
       }
@@ -29764,7 +28408,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 281,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -29772,7 +28416,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 289건(긍정 90%) · 구글 ★4.4(281개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 289건(긍정 89%) · 구글 ★4.4(281개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -29814,7 +28458,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -29822,7 +28466,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 290건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 290건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -29859,7 +28503,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 109,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -29867,7 +28511,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 290건(긍정 87%) · 구글 ★4.2(109개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 290건(긍정 86%) · 구글 ★4.2(109개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -29993,11 +28637,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-09",
         "text": "화 안내려 수 십번 생각하는 요즘 광안리 달팽이 여기는 진짜... 분위기는 좋지만 맛은 쏘쏘 광안리 하츠 오빠랑 또 갔던 날 엉엉... 이 슈 끊는 법 좀 알려주세요... 몰라 ,,, 내일 또 사먹어야지.....",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-12-06",
-        "text": "여기는 광안리 달팽이!! 놀러오면 꼬옥 가보시긔 진짜 하나같이 다... 예동이가 부산을 다녀갔어요 근데 저 안주는 토맛이었음 술만... 선정) 광안리삼겹살 맛집 top 3 정보 궁금하시면 댓글에 삼겹살 남겨...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -30024,7 +28663,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 40,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -30032,7 +28671,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 293건(긍정 88%) · 구글 ★4.3(40개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 293건(긍정 87%) · 구글 ★4.3(40개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -30047,11 +28686,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-12-06",
         "text": "퇴근하고 빵 사서 집 가는 길 빵봉지 소중하게 들고 있는 지우니... 다복집 퇴근하고 회식을 했다. 메뉴는 굴보쌈 생굴 잘 못먹었는데 정말... 부산은 어딜가나 국밥이 참 맛있어. 윈터 뱅쇼 아직 나의 주말...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-12-06",
-        "text": "부산대 병진이랑 허심청 갔다가 저녁 메뉴 고르는데 뭔 대화를 하다가 엉뚱하게 홍어 도전해 보기로 결정 진이나 내나 둘 다 유튜브로 홍어먹방보고 개 맛있게 들 먹길래 호기심으로 도전 병진이나...",
         "tag": "최근긍정"
       }
     ],
@@ -30134,7 +28768,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -30142,7 +28776,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 295건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 295건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -30184,7 +28818,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -30192,7 +28826,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 296건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 296건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -30239,7 +28873,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 18,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 14,
     "youtubeChannel": "",
@@ -30247,7 +28881,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 296건(긍정 87%) · 구글 ★4.3(18개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 296건(긍정 86%) · 구글 ★4.3(18개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -30294,7 +28928,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -30302,7 +28936,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 296건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 296건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -30454,7 +29088,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -30462,17 +29096,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 298건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 298건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-07",
         "text": "12월 5일 1일차는 김해공항에서 내려서 남자친구 접선 후 서면역 개미집 낙곱새 먹으러 고고... 고베 규카츠 갔을때 12시에 열자마자 갔고 웨이팅 없었어용 배 든든하게 채우고 바로 허심청으로 온천하러 .....",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "그래서 일요일에는 원도심에서 연중무휴 초량밀면·개미집 본점·부산족발을, 해변 쪽은 24시 수변최고·금수복국과 상국이네로 잡으세요. 사상구 합천일류돼지국밥 역시 24시간 연중무휴라 일요일에...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-29",
@@ -30504,7 +29133,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -30512,7 +29141,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 299건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 299건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-09",
@@ -30522,11 +29151,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-27",
         "text": "부산수산 : 홍게 5만 원어치 부산회수산 : 광어·우럭 모둠회 6만 5천 원 홍게는 구매한 뒤 위층으로... https://naver.me/FZ2sPSRK ③ 조마루뼈다귀해장국｜차량 약 6분 다음 날 해장은...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-25",
-        "text": "안쪽에 4인 테이블도 2개 정도 더 있어요 감자탕뿐만 아니라 1인 메뉴인 뼈다귀... 해운대중동맛집",
         "tag": "최신리뷰"
       }
     ],
@@ -30609,7 +29233,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.72,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 13,
     "youtubeChannel": "",
@@ -30617,7 +29241,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 44건(긍정 96%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 44건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-12-02",
@@ -30709,7 +29333,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.68,
     "googleReviewCount": 77,
     "googleRating": 4.1,
-    "recentPositiveRate": 84,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 13,
     "youtubeChannel": "",
@@ -30717,7 +29341,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 84%) · 구글 ★4.1(77개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 83%) · 구글 ★4.1(77개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -30869,7 +29493,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -30877,7 +29501,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -30959,7 +29583,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -30967,7 +29591,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -31018,18 +29642,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 8건(긍정 86%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-17",
-        "text": "휴무 뭔가 제대로 된 홍어삼합을 목포아닌 부산에서!! 먹을 수 있다니 감탄만 천번 넘게 한 홍어삼합 완전 내돈내산 리뷰는 여기까지:)",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-07-01",
-        "text": "평일 동네 외식 자주하는 우리집..ㅎ 피곤?하니 밖에서 먹기로했지만 갈곳은 없고...... 지나다니며 본 홍어집인데 쭈꾸미볶음이랑 수육 판다는 간판보고 가게 입성 ㅋㅋ 메뉴판 들어줘서 감사요 ㅋㅋㅋㅋ 처음....",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=3029897737763055079&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -31054,7 +29667,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 31,
     "googleRating": 5.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 98,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -31062,7 +29675,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 9건(긍정 96%) · 구글 ★5.0(31개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 9건(긍정 98%) · 구글 ★5.0(31개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -31104,7 +29717,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -31112,7 +29725,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 9건(긍정 95%) · 구글 ★5.0(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 9건(긍정 97%) · 구글 ★5.0(4개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -31199,7 +29812,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -31207,13 +29820,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 15건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 15건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
-      {
-        "date": "구글 · 2년 전 (2024년경)",
-        "text": "맛집",
-        "tag": "구글 ★5"
-      },
       {
         "date": "2026-11-22",
         "text": "새까남 덕포에 맛집을 찾았어요 돌돔에 벤자리였나?... 아 작은고모네인 ㅁㅈ이 오빠 부산으로 휴가와서 같이 논 날! 1차 돈천지 2차... 시장 안에 불오뎅에서 간단하게 먹고 무조건 사먹어야하는 초밥...",
@@ -31253,13 +29861,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 16건(긍정 84%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-07-10",
-        "text": "부산 북구 만덕 3로 57번 길 5 051-332-9612 화 수 목 금 14:00-24:00 토 일 12:00-23:00 정기휴무 매주 월요일 아주... 메뉴 및 가력 남편님과 오랜만에 한잔하러 집 근처 ...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=8980109435508593951&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -31374,7 +29976,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 19,
     "googleRating": 4.9,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 96,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -31382,7 +29984,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 94%) · 구글 ★4.9(19개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 96%) · 구글 ★4.9(19개)",
     "recentReviews": [
       {
         "date": "구글 · 4주 전",
@@ -31424,7 +30026,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 14,
     "googleRating": 4.6,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -31432,7 +30034,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 89%) · 구글 ★4.6(14개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 90%) · 구글 ★4.6(14개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -31483,13 +30085,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 84%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-08-26",
-        "text": "지쳐갈쯤에 단백질이 당기는 것 사람의 생존본능이라 생각하기도 해요 삼계탕 사달라고했더니 어디갈꺼냐 묻길래 아무데나 가자고하니 시청앞 사직동 교대 그 중 안가본 곳으로 가기로했다.",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=12809974009351711857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -31593,7 +30189,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -31601,7 +30197,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 23건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 23건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -31612,11 +30208,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "오리지널 충무김밥을 먹은듯.\n따끈한 흰쌀밥의 김밥을 먹으며\n오징어다리는 없지만 그 맛을 느끼기에\n충분한 곳이었다.\n나와서보니 간판에 20년이 넘은 곳이라 하는데 잘 모르겠지만 칠천원의 값은 충분했다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-09-23",
-        "text": "사진 기준으로 보면 형제우동 7,000원 유부초밥 7,000원 충무김밥 8,000원... 먹었습니다",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -31702,13 +30293,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 87%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-09",
-        "text": "찜닭이 땡기는 날 ! 요달의찜닭 내가닭도리탕이다 에서는 처음 주문해봤는데, 사이즈 '소'로 주문하면... :) 요달의찜닭 덕천점 정보 ⬇️ 주소: 부산 북구 만덕3로16번길 89 한성아파트상가 1층 11호1...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=3600771869325383574&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -31742,13 +30327,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 87%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-03",
-        "text": "덩치있는 직원들과 회식하러 보쌈집으로... 더워서 고기굽지말자고 간건데 갑자기 시원해졌던 9월..... ㅋ",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=10424218342520218824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -31813,7 +30392,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 38,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -31821,7 +30400,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 89%) · 구글 ★4.5(38개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 90%) · 구글 ★4.5(38개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -31863,7 +30442,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 35,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -31871,7 +30450,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 86%) · 구글 ★4.3(35개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 87%) · 구글 ★4.3(35개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -31913,7 +30492,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 82,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -31921,7 +30500,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 25건(긍정 89%) · 구글 ★4.5(82개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 25건(긍정 90%) · 구글 ★4.5(82개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -31963,7 +30542,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 5,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -31971,16 +30550,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 25건(긍정 95%) · 구글 ★5.0(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 25건(긍정 97%) · 구글 ★5.0(5개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
         "text": "숨은맛집.줄은서지않지만 맛있는집.밑반찬이 성의있음 참 딱좋겠구마.아쉽네요.그래두 고기집에 고기만 맛있음되죠.입맛까탈스러운 딸들 멀리안가도 좋아해요.",
-        "tag": "구글 ★5"
-      },
-      {
-        "date": "구글 · 6년 전 (2020년경)",
-        "text": "넘맛있음",
         "tag": "구글 ★5"
       },
       {
@@ -32063,7 +30637,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -32071,7 +30645,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 92%) · 구글 ★4.8(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 93%) · 구글 ★4.8(4개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -32153,7 +30727,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -32161,17 +30735,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
         "text": "정말 맛있고 저렴한 라멘, 친절한 직원, 숨겨진 보석 같은 곳! 💎",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-22",
-        "text": "부산족발맛집",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -32257,13 +30826,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 85%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-10-14",
-        "text": "주소: 부산광역시 사상구 광장로 108-1, 3층 오시는 길 대중교통: 지하철/동해선 '사상역' 하차 후... 주최: 사상구지역아동센터협의회 주관: 사상구 19개 지역아동센터 후원: 사상구, 해미루, 예스밥...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=3064191638739985330&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -32333,7 +30896,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -32341,7 +30904,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 29건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 29건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -32463,7 +31026,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -32471,7 +31034,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 31건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 31건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -32508,7 +31071,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 6,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -32516,7 +31079,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 32건(긍정 92%) · 구글 ★4.8(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 32건(긍정 93%) · 구글 ★4.8(6개)",
     "recentReviews": [
       {
         "date": "구글 · 8년 전 (2018년경)",
@@ -32608,7 +31171,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -32616,7 +31179,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 33건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 33건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -32649,19 +31212,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0BJffLX0rhRIMhR_TthiLsQY6Q-lBwHfrITYCq3CD9kE3upPEiut20YaF6hbMYZ1Vt7mIJ3FEZnfOYJulcPge8QTe2ZNqIqov-yWs589yr6Tfm08oCYGMrMO2aKG_0f_XV2r2jLKdMCc8=s4800-w640",
     "priceRange": "20,000원 ~ 30,000원",
     "openHours": "월요일: 오전 10:30 ~ 오후 8:00",
-    "naverReviewCount": 34,
+    "naverReviewCount": 3,
     "naverRating": 4.6,
     "googleReviewCount": 15,
     "googleRating": 5.0,
-    "recentPositiveRate": 96,
-    "recentReviewCount30d": 1,
+    "recentPositiveRate": 98,
+    "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 34건(긍정 96%) · 구글 ★5.0(15개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 98%) · 구글 ★5.0(15개)",
     "recentReviews": [
       {
         "date": "구글 · 3주 전",
@@ -32674,14 +31237,15 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-12-01",
-        "text": "(근데 겨울인) @백년토종삼계탕 주차가능한 식당 찾다가 들어갔는데 외국인이 진짜 가아아아득한... 무한반복되는 요즘 주식장 그리고 쉬는날이생겨서 1박2일로 부산 우리엄마빠가 날 너무 걱정하고...",
-        "tag": "최신리뷰"
+        "date": "2026-11-03",
+        "text": "중구 남포동 업종: 삼계탕 전문 식당 (백년토종삼계탕 남포점) 작업 내용: 천장형 시스템에어컨 이전설치 + 클리닝 작업 수량: 총 6대 실내기: LG 휘센 천장형 4방향 카세트 실외기: 건물 사이 외벽 앵글 거치대...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=11478613549237949382&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-1761ea6a",
@@ -32713,13 +31277,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 34건(긍정 87%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-07-14",
-        "text": "다시 부산으로 넘어왔다 저녁 먹기 전 친구가 급한 일정이 있어서 잠깐 친구네 집에 들렀다 친구네 고양이 대패는 주기적으로 생각나는 메뉴다 대패 삼겹살도...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=5503814891745882662&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -32790,19 +31348,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLezjHmlrvrs9rKysHUdSMsaIbx9bw6GjY4Rc8NAAhiBEV0Ob7kniC3f2wEXALyr1_cnXdmLmxPu6rHCH_uCeN6nlFF-7s6TVcjhjOU-8pd9-x2p7H4mB28GaeBog1fXghN1F0IsTmLjx9bT=s4800-w640",
     "priceRange": "20,000원 ~ 30,000원",
     "openHours": "월요일: 오전 10:00 ~ 오후 8:00",
-    "naverReviewCount": 34,
+    "naverReviewCount": 18,
     "naverRating": 4.6,
     "googleReviewCount": 134,
     "googleRating": 4.8,
-    "recentPositiveRate": 94,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 1,
+    "recentPositiveRate": 96,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 34건(긍정 94%) · 구글 ★4.8(134개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 18건(긍정 96%) · 구글 ★4.8(134개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -32815,14 +31373,15 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-12-01",
-        "text": "(근데 겨울인) @백년토종삼계탕 주차가능한 식당 찾다가 들어갔는데 외국인이 진짜 가아아아득한... 무한반복되는 요즘 주식장 그리고 쉬는날이생겨서 1박2일로 부산 우리엄마빠가 날 너무 걱정하고...",
-        "tag": "최신리뷰"
+        "date": "2026-05-29",
+        "text": "위에 옷은 긴가민가 해서 바지만 사기로 했더용 홍대와 합정 사이에 있는 삼계탕 집 백년토종삼계탕... 와이드핏 좋아하는 사람만 추천 그리거 바지 기장은.. 무조건 깁니다 ㅜ 나도 한 5-6센치 자른 듯 0923 그리구...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=11246551939667227114&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-2fc2dccb",
@@ -32885,7 +31444,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 9,
     "googleRating": 4.9,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 96,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -32893,7 +31452,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 36건(긍정 94%) · 구글 ★4.9(9개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 36건(긍정 96%) · 구글 ★4.9(9개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -32984,13 +31543,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 36건(긍정 84%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-12",
-        "text": "저는 부산 사람인데, 부산에도 상록회관이라는 곳이 있거든요. 그런데 그 상록 회관은 음식점이... 자리마다 연탄 넣어두고 손님 오기를 기다리는 테이블들! 수일간 저온숙성한 고기를 연탄불에 굽굽 예정...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=17009409419900730422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -33024,13 +31577,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 36건(긍정 84%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-20",
-        "text": "하겠습니다",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=17345539349300058265&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -33055,7 +31602,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 5,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -33063,7 +31610,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 38건(긍정 92%) · 구글 ★4.8(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 38건(긍정 93%) · 구글 ★4.8(5개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -33110,7 +31657,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 16,
     "googleRating": 4.8,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -33118,7 +31665,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 38건(긍정 93%) · 구글 ★4.8(16개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 38건(긍정 94%) · 구글 ★4.8(16개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -33179,11 +31726,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "전국을 따져봐도 뒤지지 않는 최애 숨은 돼갈집...\n봉피양, 최대포, 양재 마포네, 성수 대성 결코 뒤지지않는... 가성비 갑갑갑...\n메뉴는 단 하나! 생갈비를 슴슴하니 양념한 돼지갈비...\n첨보면 어라 양념이 된...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-27",
-        "text": "이름부터 뭔가 동네 주민들이 편하게 들르는 밥집 느낌이죠 ㅎㅎ 미남보리밥 시시 주소: 부산 동래구 아시아드대로219번길 18, 미남상가 1층 대표 메뉴: 가마솥 보리밥 공개 가격: 8,000원부터 영업시간:...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -33250,7 +31792,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -33258,22 +31800,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
         "text": "2023-04-24 찬돌이네 떡갈비\n2023-07-26 찬돌이네 떡갈비 오리훈제\n2023-09-06 찬돌이네 떡갈비 수제 떡갈비",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-09",
-        "text": "부산시민공원 직원식당 부산시민공원 직원식당은(는) 부산진구 범전동에 위치합니다. 산업체 업종... 건강기능식품일반판매업, 찬돌이네 떡갈비 즉석판매제조가공업, 오월에 플라워 케이크(오월에 flower...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-02",
-        "text": "달의케이크 달의케이크은(는) 부산진구 범전동에 위치합니다. 즉석판매제조가공업 업종... 즉석판매제조가공업, 찬돌이네 떡갈비 즉석판매제조가공업, 모든이에 도넛 제과점영업, 해인식품...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -33300,7 +31832,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 8,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -33308,7 +31840,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 42건(긍정 92%) · 구글 ★4.8(8개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 42건(긍정 93%) · 구글 ★4.8(8개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -33323,11 +31855,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-09-02",
         "text": "뒷편 골목에 위치하고 있는 영도 유일한 숙성회전문점 정실장 S골목참치 내부은 조금 협소한 분위기 메뉴판 평일 점심에는 참치점심세트뿐이 없고 오후 5시이후에는 참치코스로만 판매해요 *점심세트는...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-08-04",
-        "text": "정실장's 골목참치 주소: 부산 영도구 절영로19번길 46-1 1층 ⏰ 영업시간: 점심특선 11:30 ~ 13:30 / 참치회... 정실장's 골목참치 후기를 가져왔어요 정실장's 골목참치는 정말 골목에 있...",
         "tag": "최신리뷰"
       }
     ],
@@ -33499,7 +32026,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 119,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -33507,7 +32034,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 45건(긍정 91%) · 구글 ★4.6(119개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 45건(긍정 92%) · 구글 ★4.6(119개)",
     "recentReviews": [
       {
         "date": "구글 · 1주 전",
@@ -33549,7 +32076,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 54,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -33557,7 +32084,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 46건(긍정 89%) · 구글 ★4.5(54개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 46건(긍정 90%) · 구글 ★4.5(54개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -33724,7 +32251,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 28,
     "googleRating": 4.8,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -33732,7 +32259,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 93%) · 구글 ★4.8(28개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 94%) · 구글 ★4.8(28개)",
     "recentReviews": [
       {
         "date": "구글 · 1주 전",
@@ -33743,11 +32270,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "한국식 라멘집.\n미소라멘을 먹었는데, 라멘 특유의 느끼하고 꿉꿉한맛을 매운맛으로 덮은 느낌이었고, 은은하게 돈코츠라멘 특유의 맛도 느껴져서 좋았어요.\n한국사람에게 호불호 없을 맛입니다. 다만 일본식 스타일을 드시려면...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-16",
-        "text": "안에 아주머니 많이 타고 계셔서 걱정됐지만 난 호다닥 집 가기 중구 남포동 라멘 맛집... 않도랴 부산 송도 고깃집 규랑 내가 제일 좋아하는 고깃집 가자마자 늘 선택1...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -33824,7 +32346,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 27,
     "googleRating": 4.5,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -33832,7 +32354,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 88%) · 구글 ★4.5(27개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 89%) · 구글 ★4.5(27개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -33879,7 +32401,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -33887,7 +32409,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -33932,17 +32454,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 49건(긍정 87%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 49건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
         "text": "가격 저렴하고 맛있음",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "나들이 다녀오는 날 행사가 있었어요!... 먹던 아구찜 배달집이 맛이 변해서 안시켜먹다가 어딜 뚫어보지하고 고민하다 시켜먹게 된 에요!!!! 양도 엄청 많이....",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -33969,7 +32486,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 15,
     "googleRating": 4.9,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 96,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -33977,7 +32494,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 52건(긍정 94%) · 구글 ★4.9(15개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 52건(긍정 96%) · 구글 ★4.9(15개)",
     "recentReviews": [
       {
         "date": "구글 · 2주 전",
@@ -34019,7 +32536,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 6,
     "googleRating": 4.5,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -34027,7 +32544,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 52건(긍정 87%) · 구글 ★4.5(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 52건(긍정 88%) · 구글 ★4.5(6개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -34069,7 +32586,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 7,
     "googleRating": 4.7,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -34077,7 +32594,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 54건(긍정 91%) · 구글 ★4.7(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 54건(긍정 92%) · 구글 ★4.7(7개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -34169,7 +32686,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 7,
     "googleRating": 4.7,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -34177,7 +32694,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 91%) · 구글 ★4.7(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 92%) · 구글 ★4.7(7개)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -34219,7 +32736,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -34227,16 +32744,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
         "text": "후띠우, 국물이 굉장히 깔끔한 맛이다.\n레몬그라쓰도 있어서인지 향기롭다.\n고기는 조금 퍽퍽하다.\n면은 얇은 편이다. 서버분이 먹는 방법 설명해주시던데\n고추 1개 넣어봤는데\n넣기만 했는데도 알싸하게 매워지더라\n라임소...",
-        "tag": "구글 ★5"
-      },
-      {
-        "date": "구글 · 2달 전",
-        "text": "부산 최고",
         "tag": "구글 ★5"
       },
       {
@@ -34269,7 +32781,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 78,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -34277,7 +32789,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 89%) · 구글 ★4.5(78개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 90%) · 구글 ★4.5(78개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -34327,7 +32839,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 87%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -34369,7 +32881,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 15,
     "googleRating": 4.5,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -34377,7 +32889,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 88%) · 구글 ★4.5(15개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 89%) · 구글 ★4.5(15개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -34419,7 +32931,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 169,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -34427,7 +32939,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 57건(긍정 88%) · 구글 ★4.4(169개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 57건(긍정 89%) · 구글 ★4.4(169개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -34571,11 +33083,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       },
       {
         "date": "2026-10-13",
-        "text": "idxno=869005 모두 모여 함께하개! 성동구, 17일 ‘반려동물 축제’ 개최 https://sports.... idxno=556869 부산 송정해수욕장서 가을 축제…레저·공연·반려동물 체험 한자리 h...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-13",
         "text": "교감하는 '함께하개! 댕댕이가'를 비롯해, 참여자 모두가 즐기는 '받아보개! 선물 이벤트', 각양각색의... 2026 부산펫쇼 (대규모 산업 박람회) 영남권의 대표적인 대형 반려동물 박람회로, 최신 펫 트렌...",
         "tag": "최신리뷰"
       }
@@ -34623,11 +33130,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 7년 전 (2019년경)",
         "text": "맛있다! 온천천 도전식객 2차 식사집이였는데 다뭇고감요!",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "밤 10시 다 돼서 저녁 먹으러 온천천 행 술집 아니고서야 식당은 거의 문을 닫았더라구요 족발을 먹으러 갔습니다. 당연히 저희 밖에 없.... 그래도 주문받아주셔서 감사합니다.. 온족발/불족발/냉채족발 그리...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -34694,7 +33196,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 64,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -34702,7 +33204,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 64건(긍정 86%) · 구글 ★4.3(64개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 64건(긍정 87%) · 구글 ★4.3(64개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -34765,11 +33267,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★4"
       },
       {
-        "date": "2026-10-07",
-        "text": "양도 많고요",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-10-03",
         "text": "이날은 원래 가려고 했던 정가옥이 영업을 끝내서 못 갔는데, 다음에는 정가옥에 가보려구요.",
         "tag": "최신리뷰"
@@ -34799,7 +33296,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -34807,7 +33304,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 66건(긍정 92%) · 구글 ★4.8(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 66건(긍정 93%) · 구글 ★4.8(4개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -34818,11 +33315,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 8년 전 (2018년경)",
         "text": "솥밥 반찬이 맛난집",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "맛집입니다 하림식당은 부산 중구 영주동 산복도로에 자리 잡고 있습니다. 영주동 특유의 오래된... 기사식당이라는 타이틀에 맞게 실제로 택시 기사님들이 많이 찾아 오셨어요 ! 가게 외관부터 오랜 시간...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -34849,7 +33341,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -34857,7 +33349,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 66건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 66건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -34984,7 +33476,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 5,
     "googleRating": 4.6,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -34992,7 +33484,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 71건(긍정 89%) · 구글 ★4.6(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 71건(긍정 90%) · 구글 ★4.6(5개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -35039,7 +33531,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 88,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 98,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -35047,7 +33539,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 71건(긍정 97%) · 구글 ★5.0(88개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 71건(긍정 98%) · 구글 ★5.0(88개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -35089,7 +33581,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 4.5,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -35097,16 +33589,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 73건(긍정 87%) · 구글 ★4.5(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 73건(긍정 88%) · 구글 ★4.5(4개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
         "text": "아이들 볶음밥먹기좋아.저녁에 친구랑술한잔하러갔어요.가성비좋아요.사장님.알바생도 엄청친절하시고.예전에 늦게까지안해서 술마시기 안좋았는데 이제 11시반까지하신다네요.마린시티안에서 술먹기아주좋은장소입니다.음식은물론맛나구...",
-        "tag": "구글 ★5"
-      },
-      {
-        "date": "구글 · 3년 전 (2023년경)",
-        "text": "맛있어요",
         "tag": "구글 ★5"
       },
       {
@@ -35139,7 +33626,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 159,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -35147,7 +33634,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 74건(긍정 88%) · 구글 ★4.4(159개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 74건(긍정 89%) · 구글 ★4.4(159개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -35158,11 +33645,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3주 전",
         "text": "쌈 종류도 많고\n먹고 더 달라고 하면 푸짐하게 주십니다^^\n직원 모두 친절하고 맛도 베리굿!!\n점심에 쌈밥이 땡기면 강추 합니다^^",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-09",
-        "text": "나올지도 모르겠어요 ㅎ 재송동 점심 고민되면 한 번 들러보세요.",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -35208,11 +33690,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "도심근처에서 즐기는 시골감성이에요\n트램폴린도 있고 옛날감성 말타는 놀이기구도 있어요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-02",
-        "text": "때라 영도를 수십 년 살면서 한 번도 안 가본 솔밭 농원 오리고기를 먹으러 가기로 했다 대략 외관은... 식사였다",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -35279,7 +33756,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 13,
     "googleRating": 4.7,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -35287,7 +33764,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 91%) · 구글 ★4.7(13개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 92%) · 구글 ★4.7(13개)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -35374,7 +33851,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 32,
     "googleRating": 4.4,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -35382,7 +33859,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 87%) · 구글 ★4.4(32개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 88%) · 구글 ★4.4(32개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -35424,7 +33901,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 68,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -35432,7 +33909,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 86%) · 구글 ★4.3(68개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 87%) · 구글 ★4.3(68개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -35479,7 +33956,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 88,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -35487,7 +33964,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 88%) · 구글 ★4.4(88개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 76건(긍정 89%) · 구글 ★4.4(88개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -35534,7 +34011,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 7,
     "googleRating": 4.4,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -35542,7 +34019,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 77건(긍정 86%) · 구글 ★4.4(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 77건(긍정 87%) · 구글 ★4.4(7개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -35624,7 +34101,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 46,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -35632,7 +34109,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 79건(긍정 89%) · 구글 ★4.5(46개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 79건(긍정 90%) · 구글 ★4.5(46개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -35643,11 +34120,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3달 전",
         "text": "직화로 구워 더 맛있는 쭈꾸미맛집이에요 진짜 만족스럽게 먹고 갑니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "이 날도 사실 다른 곳이 목적지였는데 낫개테마거리 회전교차로를 지나다 연탄구이의 매력적인 향에... 연말모임 아직이라면 연탄직화구이 다대포 화달구 쭈꾸미에서 불맛가득한 송년회 어떠세요?",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-07-30",
@@ -35679,7 +34151,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -35687,7 +34159,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 79건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 79건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -35792,17 +34264,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 81건(긍정 87%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 81건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
         "text": "점심때 소고기 해장국 먹었습니다.\n선지와 소고기 토핑인데 선지 싫어하면 고기로 대체 가능 합니다.\n새로 생긴지 얼마 안되서 그런지 쾌적하고\n맛은 깔끔하고 담백해서 좋습니다.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-06",
-        "text": "영업시간: 월~금 10:30~21:30 또는 22:00 토요일 11:00~22:00 일요일 11:00~15:00",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -35842,11 +34309,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-25",
         "text": "바로 부산 국민간식 쌀떡 화명점에서 판매하고 있는 화명동 쌀떡 밀키트인데요, 집에서 간편하게 조리가 가능하고, 맛이 정말 좋아서 벌써 세번째 주문했답니다. 화명동 쌀떡 밀키트는 이름에서도...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-02",
-        "text": "세완이랑 데이트하면 항상 집으로 데려와주는데 포항-부산 / 김해... 세완이 자는 동안 간식으로 떡튀순 배달해서 가져와서 또 먹였다. 일어나자마자 움냥움냥 잘 먹는다. 장비 점검...",
         "tag": "최신리뷰"
       },
       {
@@ -35934,7 +34396,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 7,
     "googleRating": 4.9,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 96,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -35942,7 +34404,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 84건(긍정 94%) · 구글 ★4.9(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 84건(긍정 96%) · 구글 ★4.9(7개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -36039,7 +34501,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 61,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -36047,7 +34509,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 85건(긍정 88%) · 구글 ★4.4(61개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 85건(긍정 89%) · 구글 ★4.4(61개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -36174,7 +34636,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 19,
     "googleRating": 4.5,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -36182,7 +34644,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 88건(긍정 88%) · 구글 ★4.5(19개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 88건(긍정 89%) · 구글 ★4.5(19개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -36275,11 +34737,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 90건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [
       {
-        "date": "2026-12-04",
-        "text": "한 상이 차려지고 나니 진짜 테이블에 빈 공간이 없다. 영상... ㅋㅋ 구서동한식",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-11-23",
         "text": "버디 구서캠프 잠시 왔습니다. 버디주인 서울 가심 호사 누리는 중 엄마는 레슨 다녀올게~ 구서한상 레슨하고 구서한상으로 달려갑니다.... 시켜달라함,, 부산왔으니(ㅋㅋ) 버디는 잘있는중,,기엽다,, 근데 왜...",
         "tag": "최신리뷰"
@@ -36309,7 +34766,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 6,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -36317,7 +34774,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 92건(긍정 92%) · 구글 ★4.8(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 92건(긍정 93%) · 구글 ★4.8(6개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -36359,7 +34816,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 15,
     "googleRating": 4.7,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -36367,7 +34824,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 91%) · 구글 ★4.7(15개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 92%) · 구글 ★4.7(15개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -36428,11 +34885,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 11달 전",
         "text": "비빔밥이 맛좋고 반찬도 제법 맛나요. 메밀전병이 없어진 게 아쉽긴 하네요.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-29",
-        "text": "경상 · 엄마손 보리밥 — 보리밥·청국장 · 부산광역시 부산진구 초읍천로 60 매장 정보 전라 · 벽오동 본점 — 보리밥정식 · 전라남도 화순군 화순읍 오성로 388 1층 매장 정보 방문 전 매장 정보에서 ...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -36459,7 +34911,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 161,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -36467,7 +34919,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 88%) · 구글 ★4.4(161개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 93건(긍정 89%) · 구글 ★4.4(161개)",
     "recentReviews": [
       {
         "date": "구글 · 12달 전",
@@ -36478,11 +34930,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "숙성회는 좀더 숙성했으면 하는 개인적이 바람\n숙성 단계별로 하면 더 좋을듯 하다.\n활튀김 추천",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-03",
-        "text": "이런 무책임한 어른들이 너희에게 공정성을 훈육하는 현실이... 파티하고 다음날 아침에 조식먹고 출근 준비하는 돈돈이... 간만에 동부산 갔다가 괜찮았다~ 한번씩 갈 것 같네^^ 연어 또....",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -36505,19 +34952,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfSSsg7azdl6WiFRWieHDW7lgNffaxZvtywJDnaL9pHAS4KtAWUlkYsBtbQepvp7jd0hiz1DWVcPxEKeHUSQdi6VTdSs32nE1wq0la_FNnV57qbkFMWQ8x5totNb5apLHKZSyCx=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 11:00 ~ 오후 9:00",
-    "naverReviewCount": 94,
+    "naverReviewCount": 63,
     "naverRating": 4.6,
     "googleReviewCount": 5,
     "googleRating": 4.6,
-    "recentPositiveRate": 89,
-    "recentReviewCount30d": 1,
+    "recentPositiveRate": 90,
+    "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 94건(긍정 89%) · 구글 ★4.6(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 63건(긍정 90%) · 구글 ★4.6(5개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -36530,14 +34977,15 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★4"
       },
       {
-        "date": "2026-11-12",
-        "text": "주차는 에버그린과 장수삼계탕 사이 안쪽 주차장 또는 방파제갓길 노상공영주차장에 하시면 된다네요 다대동맛집 부산브런치 에프터글로우의 내부모습입니다 2층에 있다보니 넓은 통창때문에 분위기가...",
-        "tag": "최신리뷰"
+        "date": "2026-10-30",
+        "text": "장수삼계탕이 12000원, 봉래밀면 6000~6500원 할매김밥 3000원 대교낙지 9000~10000원 부영식당 갈비탕 9000원 등 다양한 먹거리가 준비되어 있습니다. 가격은 1만원이 넘는 가격들은 거의 없으며, 대체로 착한...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=5657134601257123344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-ce3b8712",
@@ -36556,19 +35004,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLco-wRM4WyprGvqt4Xa5peIZT6_5TOXbWc8O7aBVOdEPwnglLaOKc5g3Wit8HdEF5dfvseskANSHEy-SnKB6Xtow-gmb6xU_SWhdX8oz8ayyhSy0WFj-b8YZ2Ucw6J0vBGjgmPX=s4800-w640",
     "priceRange": "10,000원 ~ 20,000원",
     "openHours": "월요일: 휴무일",
-    "naverReviewCount": 94,
+    "naverReviewCount": 68,
     "naverRating": 4.6,
     "googleReviewCount": 81,
     "googleRating": 4.2,
     "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
-    "recentReviewCount6m": 1,
+    "recentReviewCount6m": 3,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 94건(긍정 85%) · 구글 ★4.2(81개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 68건(긍정 85%) · 구글 ★4.2(81개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -36582,13 +35030,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       },
       {
         "date": "2026-11-12",
-        "text": "주차는 에버그린과 장수삼계탕 사이 안쪽 주차장 또는 방파제갓길 노상공영주차장에 하시면 된다네요 다대동맛집 부산브런치 에프터글로우의 내부모습입니다 2층에 있다보니 넓은 통창때문에 분위기가...",
-        "tag": "최신리뷰"
+        "text": "(에버그린과 장수삼계탕 사이안쪽 주차장) -주차자리 없을시 방파제갓길노상공영주차장 천원지원... 아파트인 다대동현대아파트나 다대롯데캐슬 다대삼환아파트 다대해송아파트 가 몰려있는 곳이다 보니...",
+        "tag": "지점블로그"
+      },
+      {
+        "date": "2026-07-03",
+        "text": "에버그린과 장수 삼계탕 사이 주차장 무료 주차 가능 * 매장 앞 주차장이 협소한 경우 * 건물 뒤편 노상... 지원",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=18073846735286426568&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-01907772",
@@ -36611,7 +35065,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 14,
     "googleRating": 4.4,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -36619,7 +35073,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 95건(긍정 86%) · 구글 ★4.4(14개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 95건(긍정 87%) · 구글 ★4.4(14개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -36716,7 +35170,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 14,
     "googleRating": 4.5,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -36724,7 +35178,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 96건(긍정 88%) · 구글 ★4.5(14개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 96건(긍정 89%) · 구글 ★4.5(14개)",
     "recentReviews": [
       {
         "date": "구글 · 9달 전",
@@ -36780,13 +35234,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 96건(긍정 84%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-12-06",
-        "text": "연구소가 부산 남구에서 조금 특별한 집들이를 열었습니다!!... 돌아온옛날통닭 못골점 사장님은 이곳에서 7년째 장사하고 있다고... 전과 떡볶이, 족발과 통닭 등 시장에서 준비한 음식으로 테이블을 채우고.....",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=9956107161993642293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -36811,7 +35259,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -36819,7 +35267,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 100건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 100건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -36856,7 +35304,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -36864,17 +35312,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 101건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 101건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
         "text": "직화 제육 정식 10,000 2인 이상부터 주문가능하며\n기본 반찬 김치전이 바삭한게 아주 일품입니다 그 외 된장찌개, 나물로 3개, 오뎅, 깻잎지가 나오며\n기본 손맛 좋은 준수한 반찬들입니다 제육은 확실히 불향...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "부산시청 가까이에 있는 이란 곳인데, 제육볶음과 된장찌개가 나오는 정식이 1만원이라 깜짝 놀랐지요. 시청앞이라 다른 가게들도 다 이정도 가격인가 봅니다. 경희샘과 나란히 앉아서 20대인 젊은...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -36956,7 +35399,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 14,
     "googleRating": 4.5,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -36964,7 +35407,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 102건(긍정 88%) · 구글 ★4.5(14개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 102건(긍정 89%) · 구글 ★4.5(14개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -37011,7 +35454,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 52,
     "googleRating": 4.7,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -37019,7 +35462,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 103건(긍정 92%) · 구글 ★4.7(52개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 103건(긍정 93%) · 구글 ★4.7(52개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -37080,11 +35523,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "가볍게 전어회무침 먹기좋아요. 고소하니 맥주랑 먹어도 정말 맛있어요. 회무침 전문점이니 참고해서 가세요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "7번 국도는 부산에서 시작해 경주·포항·영덕·울진을 지나 강원도... 별장횟집 — 메뉴: 해초물회, 전복물회 / 울산광역시 동구 주전해안길 218 · 육일횟집 — 메뉴: 육일물회, 전복죽 / 울산광역시 동구...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -37166,7 +35604,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 9,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -37174,7 +35612,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 95%) · 구글 ★5.0(9개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 97%) · 구글 ★5.0(9개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -37185,11 +35623,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1달 전",
         "text": "맛있어요..!! 장소도 모노스커피와 가까워서 곰탕 맛있게 먹고 후식 먹으러 가기 딱 좋아요!",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "등",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -37216,7 +35649,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -37224,7 +35657,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -37266,7 +35699,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 23,
     "googleRating": 5.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 98,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -37274,7 +35707,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 109건(긍정 96%) · 구글 ★5.0(23개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 109건(긍정 98%) · 구글 ★5.0(23개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -37321,7 +35754,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 40,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -37329,7 +35762,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 109건(긍정 86%) · 구글 ★4.3(40개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 109건(긍정 87%) · 구글 ★4.3(40개)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -37371,7 +35804,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 31,
     "googleRating": 4.5,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -37379,7 +35812,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 109건(긍정 88%) · 구글 ★4.5(31개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 109건(긍정 89%) · 구글 ★4.5(31개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -37465,7 +35898,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 20,
     "googleRating": 4.9,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 96,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -37473,7 +35906,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 111건(긍정 94%) · 구글 ★4.9(20개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 111건(긍정 96%) · 구글 ★4.9(20개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -37515,7 +35948,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 168,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -37523,7 +35956,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 112건(긍정 86%) · 구글 ★4.3(168개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 112건(긍정 87%) · 구글 ★4.3(168개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -37534,11 +35967,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "친절하기도 하지만 통오리구이 찐 맛집입니다\n너무너무 맛있게 잘 먹었어요\n12명의 가족모임으로도 다 좋아하셨어요\n첨 입장하면 약재향으로 가득한데\n오리구이집으로 건강한맛이 일품입니당(^^)",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "장산 일 시 : 2026년 12월 5일 (토) 날씨: 흐림/비 위 치 : 부산 해운대구 반여동 걸은거리 : 약 6.5km... 내준 정상 합장바위 비가 내린다(급선회하여 반여동으로 하산) 반여3차 현대아파트...",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-08",
@@ -37583,11 +36011,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-07-20",
         "text": "일등쭈꾸미 ⭐️⭐️: 온심가득, 정희네 ⭐️: 진이치킨, 한가정, 루암밋타이, 평산족발, 외가집 그럼... 맛집",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-06-29",
-        "text": "그럼 세무는 역시!...",
         "tag": "최신리뷰"
       }
     ],
@@ -37674,13 +36097,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 114건(긍정 87%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-30",
-        "text": "일반적인 감자탕이나 뼈해장국집은 처음에는 칼칼하고 진하게... 실방문객 입장에서 정리한 무청감자탕 부산연제구청점의 특색 및 장단점 매장만의 독보적 특색 1. 진짜 감자뼈 순살과 무청 시래기의...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=13681720005046196315&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -37839,7 +36256,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 3,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -37847,7 +36264,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 116건(긍정 95%) · 구글 ★5.0(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 116건(긍정 97%) · 구글 ★5.0(3개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -37889,7 +36306,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 23,
     "googleRating": 5.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 98,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -37897,7 +36314,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 117건(긍정 96%) · 구글 ★5.0(23개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 117건(긍정 98%) · 구글 ★5.0(23개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -37939,7 +36356,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 33,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -37947,7 +36364,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 118건(긍정 89%) · 구글 ★4.5(33개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 118건(긍정 90%) · 구글 ★4.5(33개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -37962,11 +36379,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-29",
         "text": "어제 삼촌이랑 전화해보니 부산은 18도라던데.. 내려갈 준비해야겠다. 이렇게 노랑노랑 예쁜 나무에서... 개인적으로 광장 > 한려 > 내조국 국밥 순이에요. 광장국밥은 전날에 술 마시고 해장용으로 먹어서 더...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-14",
-        "text": "(내가 조선의 국밥이다.) 은 장전역... 에 술과 함께 고추빼고 모든 음식은 다 내 뱃속으로 넣고는 계산을 하려니... (식당 홀이 2곳으로 나뉘어 있었으며 꽤 큰식당이다) 역시 부산...",
         "tag": "최신리뷰"
       }
     ],
@@ -37994,7 +36406,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 6,
     "googleRating": 4.7,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -38002,7 +36414,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 119건(긍정 91%) · 구글 ★4.7(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 119건(긍정 92%) · 구글 ★4.7(6개)",
     "recentReviews": [
       {
         "date": "구글 · 9달 전",
@@ -38013,11 +36425,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "국물맛이 제 기준에선 약간 연한 것 같아요. 다들 소스를 많이 추가로 넣으시던데 육수가 조금만 더 진했으면 좋겠습니다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "0점) 맵기·간은 살짝 아쉬워도 양념이 밥도둑이라 다시 갈 만한 곳",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -38044,7 +36451,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -38052,7 +36459,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 120건(긍정 92%) · 구글 ★4.8(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 120건(긍정 93%) · 구글 ★4.8(4개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -38067,11 +36474,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-12-04",
         "text": "주소 : 부산 진구 부전동 269-12 서면악기상사 네비 찍고 오시면 악기상사... 서면악기상사에서 쭉 걸어오다보면 밀양상회보이고 바로 옆에 있습니다. 50년 전통 생김치 전문점 보쌈 검색해보니깐 사상본점있...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-20",
-        "text": "석기시대 본점 / 부산 중구 동광길 75-1 1층 / 오향장육 동광동 석기시대 본점... 5222881&placePath=%2Fhome&entry=plt&searchType=place 16 밀양상회 / 부산...",
         "tag": "최신리뷰"
       }
     ],
@@ -38099,7 +36501,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 8,
     "googleRating": 4.4,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -38107,7 +36509,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 121건(긍정 86%) · 구글 ★4.4(8개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 121건(긍정 87%) · 구글 ★4.4(8개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -38157,7 +36559,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 122건(긍정 87%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 122건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -38199,7 +36601,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 21,
     "googleRating": 4.7,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -38207,7 +36609,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 122건(긍정 91%) · 구글 ★4.7(21개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 122건(긍정 92%) · 구글 ★4.7(21개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -38254,7 +36656,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -38262,7 +36664,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 122건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 122건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -38318,11 +36720,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "간단히 한잔먹기 좋은거 같아요. 안주 무난하고 의자가 근데 좀 불편해요.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-23",
-        "text": "괴정동 술집 우호 소개드립니다 • 주소 : 부산 사하구 낙동대로233번길 21-4 • 영업시간 : 월-목,일 17:00-01:00 금-토 17:00-02:00 격주 일요일 정기 휴무 • 연락처 : 0507-...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -38345,19 +36742,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcxkz8Ipeyuc42dPyICt0kEs5VL_geCLlVFSHBgk4TF4aGIZDfA2ib03hDs8WVxgXz_Q-v0s3wKlzAMRo5f581CI-a1l4bnyRsmHqsxGn31w1GNmouL-kAE9xifXL_ONvp-Qi7W=s4800-w640",
     "priceRange": "10,000원 ~ 20,000원",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 127,
+    "naverReviewCount": 38,
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 4.5,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 0,
-    "recentReviewCount6m": 2,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 127건(긍정 87%) · 구글 ★4.5(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 38건(긍정 88%) · 구글 ★4.5(4개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -38370,19 +36767,20 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-07-30",
-        "text": "위치 : 부산시 수영구 과정로 47-1 2. 영업시간 : 월, 화 13:00-23:00 수 14:00-23:00 목 13:00-24:00 금 0:00-6:00 13:00... 위치한 '돈다리 족발'에서 알차...",
-        "tag": "최신리뷰"
+        "date": "2026-05-08",
+        "text": "추천받은 먹어봤는데 역시 초심을 잃지말자 모퉁이 압승이요~ 260314 귀염둥이 봉구... 260327 금요일은 합법적 외식의 날 여기 잇님 블로그 보고 꼭 가봐야지 했는데 맛있다!!!...",
+        "tag": "지점블로그"
       },
       {
-        "date": "2026-06-21",
-        "text": "금요일 저녁엔 족발에 소주 먹는걸로 합시다 먹밥이와 힐링 데이트 시청역 근처에... 목요일엔 반차쓰고 고고륑 반차쓰고 가서 그런지 왠지 더 신남 1. 벡스코까지 걸어가기(25분...",
-        "tag": "최신리뷰"
+        "date": "2026-04-24",
+        "text": "돈다리족발 주소 부산광역시 부산진구 신암로71번길 2 전화번호 0507-1409-2402 영업시간 17:00-22:00 휴무 없음 주차 가능 빡센하루였다. 몸도 힘들도 정신도 힘들어서 운동도 쉬고 그냥 시켜먹기로 함! 배달후기...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=5752299784820348596&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-05de13b0",
@@ -38401,19 +36799,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyNKydeXBBY1hNa4jyw9F0mPVmqT8kVCL6RZGpC91QUk6S2kefeYbeX4dLqsZCtSevRjWCvtzUCf6VCH6qLFlIA_e3TStWurXjew6EQaOp63uzlmQFfWbZV320HW06utY76IEg=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 127,
+    "naverReviewCount": 5,
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 0,
-    "recentReviewCount6m": 2,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 127건(긍정 95%) · 구글 ★5.0(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 5건(긍정 97%) · 구글 ★5.0(4개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -38426,19 +36824,20 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-07-30",
-        "text": "위치 : 부산시 수영구 과정로 47-1 2. 영업시간 : 월, 화 13:00-23:00 수 14:00-23:00 목 13:00-24:00 금 0:00-6:00 13:00... 위치한 '돈다리 족발'에서 알차...",
-        "tag": "최신리뷰"
+        "date": "2023-10-04",
+        "text": "쌈장포장돕기! 역시 내가 하는 일이 제일 쉽고 편하다 다시느낌 손님들한테 잘하자!",
+        "tag": "지점블로그"
       },
       {
-        "date": "2026-06-21",
-        "text": "금요일 저녁엔 족발에 소주 먹는걸로 합시다 먹밥이와 힐링 데이트 시청역 근처에... 목요일엔 반차쓰고 고고륑 반차쓰고 가서 그런지 왠지 더 신남 1. 벡스코까지 걸어가기(25분...",
-        "tag": "최신리뷰"
+        "date": "2022-08-06",
+        "text": "제가 주문한 곳은 수영구 망미동 소재의 돈다리 족발이네요. 1인 메뉴가 있는게 정말 맘에 들었어요. 혼자 먹는데 1인 메뉴가 없으면 가격도 가격이지만 남는 음식 처리도 귀찮잖아요. 1인보쌈 21,000원에 픽!...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=10755877818019198975&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-03925fa1",
@@ -38461,7 +36860,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 3,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -38469,7 +36868,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 128건(긍정 95%) · 구글 ★5.0(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 128건(긍정 97%) · 구글 ★5.0(3개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -38511,7 +36910,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 20,
     "googleRating": 4.4,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -38519,17 +36918,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 129건(긍정 86%) · 구글 ★4.4(20개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 129건(긍정 87%) · 구글 ★4.4(20개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
         "text": "부산 중앙동에서 고기가 먹고 싶어 방문했는데 만족스럽게 식사했습니다. 참숯에 바로 구워 먹으니 고기가 더 고소하고 은은한 숯불 향까지 더해져 맛있었어요. 기본 반찬도 깔끔하게 잘 나오고 매장도 편안해서 식사하기 좋았...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-06",
-        "text": "양념갈비 2인분 (200g·1인분 11,900원) 돼지껍데기 (150g·7,000원) 해물된장찌개 (6,000원) 참숯 위에서 완성되는 생갈비 뼈가 붙은 생갈비에는... 생갈비, 그리고 된장찌개다. 상호 :...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -38606,7 +37000,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -38614,7 +37008,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 129건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 129건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -38701,7 +37095,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -38709,7 +37103,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 130건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 130건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -38759,22 +37153,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 131건(긍정 87%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 131건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
-      {
-        "date": "구글 · 7달 전",
-        "text": "주안식당",
-        "tag": "구글 ★4"
-      },
       {
         "date": "구글 · 2달 전",
         "text": "BIFC 근처에서 정말 좋은 곳이에요.\n이 주변 가게들이 대부분 훌륭해서,\n나중에 저녁에 한잔하러 다시 와야겠어요.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-25",
-        "text": "신혼이시라 바쁜 와중에도 부산까지 친히 와주신 언니 처음 가본 해운대해수욕장 앞 내가 또 제육볶음 좋아하는건 어떠케 아시고 블로그체험으루 ㅎㅋㅎㅋㅎㅋ...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -38809,7 +37193,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 131건(긍정 87%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 131건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -38901,7 +37285,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 297,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -38909,7 +37293,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 132건(긍정 86%) · 구글 ★4.3(297개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 132건(긍정 87%) · 구글 ★4.3(297개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -38951,7 +37335,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 59,
     "googleRating": 4.8,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 96,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -38959,7 +37343,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 132건(긍정 94%) · 구글 ★4.8(59개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 132건(긍정 96%) · 구글 ★4.8(59개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -39027,11 +37411,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-11-12",
-        "text": "음식을 개별룸에 앉아 알콩달콩 더불어 좋았던 저녁식사 시간이었다.",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-07-17",
         "text": "개인적으로 부산 하단에서 일식 코스요리 맛집으로 정평이 난 삼총사가 있다고 생각했어요. 바로 신송초밥, 어심초밥, 일봉초밥인데요. 앞서 신송초밥과 어심초밥의 방문 후기를 소개해 드렸는데, 드디어...",
         "tag": "최신리뷰"
@@ -39061,7 +37440,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 13,
     "googleRating": 4.5,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -39069,7 +37448,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 133건(긍정 88%) · 구글 ★4.5(13개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 133건(긍정 89%) · 구글 ★4.5(13개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -39134,11 +37513,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-03",
         "text": "출처 비짓부산 — 달맞이 문화페스타 해운대구청 — 해수욕장 주변 주차장 정보 비짓부산 — 달맞이길 소개 비짓부산 — 부산 관광숙박업 등록 업체 비짓부산 — 거북선횟집 비짓부산 — 부산의 맛",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-20",
-        "text": "업체명 : 거북선 횟집 주소 : 부산 연제구 세병로 10-1 1층 전화번호 : 051-867-9290 회 좋아하는 동생과 회를 못 먹는 내가 방문한 연산동 거북선 횟집! 사실 저는 회를 잘 못 먹는 편이고 ...",
         "tag": "최신리뷰"
       }
     ],
@@ -39221,7 +37595,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 13,
     "googleRating": 4.5,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -39229,7 +37603,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 136건(긍정 88%) · 구글 ★4.5(13개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 136건(긍정 89%) · 구글 ★4.5(13개)",
     "recentReviews": [
       {
         "date": "구글 · 2주 전",
@@ -39321,7 +37695,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 3,
     "googleRating": 4.7,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -39329,7 +37703,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 136건(긍정 90%) · 구글 ★4.7(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 136건(긍정 91%) · 구글 ★4.7(3개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -39344,11 +37718,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-19",
         "text": "누리마을감자탕(진량점) 경상북도 경산시 진량읍 공단로... 71 통뼈 감자탕 자인점 경상북도 경산시 자인면 자인로55길 7... 평사(부산방향)휴게소한.양식전문점 경상북도 경산시...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-15",
-        "text": "들어간 '통뼈감자탕'입니다. 하지만 매일 먹는 감자탕과 다르게, 문득 얼큰하고 쫄깃한 내장 요리나... 통뼈감자탕 대신점 정보 위치: 부산 서구 대영로 37 (1층, 대신동 농협 맞은편 / 푸르지오 1차 아...",
         "tag": "최신리뷰"
       }
     ],
@@ -39416,7 +37785,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 5,
     "googleRating": 4.6,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -39424,7 +37793,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 89%) · 구글 ★4.6(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 140건(긍정 90%) · 구글 ★4.6(5개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -39479,17 +37848,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 141건(긍정 87%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 141건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
         "text": "⏰️ 영업시간\n매주 일요일 정기휴무\n이외 1p - 10p30 🚗 주차\n근처 갓길 주차 또는 근처 민영 주차장 이용\n지원 X SnS에서 유명했던 분식인데 take out만 가능하고\n자리가 협소해서 3명 정도 서있으...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "분식 또갈집 리스트로 저장완료! 나마숭떼 숭이야 살아돌아오렴.. 요가가 도파민... 이웃추가",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -39530,11 +37894,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-27",
         "text": "커다란 유씨네 본가 누룽지 삼계탕 전용 주차장이 건물 뒤에 떡~~~~~ ㅎ 부산에서 주차하기 힘들었던 경험이 몇번 있어서 주차장 큰 건물... 나셔용^^ 동래구삼계탕맛집,온천동삼계탕,온천동누룽지삼계탕...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-25",
-        "text": "원두커피 음료까지 준비되어 있습니다 영업시간 10:30 ~ 21:00 (라스트오더 20:30)",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -39561,7 +37920,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 50,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -39569,17 +37928,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 142건(긍정 86%) · 구글 ★4.3(50개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 142건(긍정 87%) · 구글 ★4.3(50개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
         "text": "부산에서 먹어본 뼈해장국 중에서 최고로 맛있었음. 젓가락으로 살이 술술 발라지고 양도 든든함. 다음엔 감자탕 도전해보겠습니다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-24",
-        "text": "빵글렛의 내돈내산 솔직후기 끝 ♡",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-11",
@@ -39611,7 +37965,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 33,
     "googleRating": 4.4,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -39619,7 +37973,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 87%) · 구글 ★4.4(33개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 88%) · 구글 ★4.4(33개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -39657,34 +38011,30 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfLi3vgPh1Y-iqjUWIbLx4DMriNQ5XF5OrB7R114g9DFc9L7AvyHfRxSJ0Jdf-az85AkZwhjrW7DHib0yTFoXiT8AlZgG7QFc4NT1mriq1kijTz0AQI868xj-JflhpTJ7s5egF=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 143,
+    "naverReviewCount": 3,
     "naverRating": 4.6,
     "googleReviewCount": 3,
     "googleRating": 4.3,
     "recentPositiveRate": 84,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 1,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 84%) · 구글 ★4.3(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 84%) · 구글 ★4.3(3개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
         "text": "진한국물맛 추어탕이 생각나면가는곳 점심약속으로 몆번가보니 찬도깔끔하고 사장님도 친절하게 안내해주셔 갈때마다 기분좋게 먹고오는곳 입니다. 소식가라 2인 아구찜주문했지만 다먹지못하기에 살짝고민하고 있었는데 사장...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-19",
-        "text": "청도밥집 시골추어탕선지국 구수한 추어탕부터 선지국... 잘 먹겠습니다^^^ 바삭바삭 고소한 별미, 추어만두! 추어탕만 먹기에는... 별미인듯^^^ 부산에선 돌솥비빔밥이라고 하는데 ㅎㅎ 돌솥비빔밥의 비주얼을....",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=12310552090138642357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": true
   },
   {
     "id": "nv-a8deb139",
@@ -39726,11 +38076,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 6달 전",
         "text": "사장님이 바꼈네요.\n친절하십니다.\n기본으로 나오는 된장짜글이도 맛있고 리필도 되네요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-26",
-        "text": "포차천국 부산명지점 포차천국 부산명지점 부산광역시 강서구 명지국제12로 3-22 16:40-02:00, 일요일 -24:00... 부산외식",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -39757,7 +38102,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 13,
     "googleRating": 4.7,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -39765,7 +38110,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 145건(긍정 91%) · 구글 ★4.7(13개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 145건(긍정 92%) · 구글 ★4.7(13개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -39852,7 +38197,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -39860,7 +38205,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 149건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 149건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1주 전",
@@ -39902,7 +38247,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 43,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -39910,7 +38255,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 150건(긍정 86%) · 구글 ★4.3(43개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 150건(긍정 87%) · 구글 ★4.3(43개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -39921,16 +38266,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 6년 전 (2020년경)",
         "text": "이 부근에서 한끼 때우기에 손에 꼽히는 집이네요.\n가격이랑 맛 모두 훌륭합니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-21",
-        "text": "메밀왕만두와 메밀전병도 있어 추가 메뉴를 고르기 전에 양과 가격을 확인해 보세요. 주차와 예약 문의는 방문 전에 봉평메밀마당&대패삼겹 당감시장점 주소는 부산 부산진구 백양순환로 140-1이에요. 부산시...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-14",
-        "text": "당감동 메밀막국수 맛집 위치와 주차 봉평메밀마당&대패삼겹 당감시장점은 부산 부산진구 백양순환로 140-1에 위치해 있어요. 당감시장 근처에서 메밀막국수와 고기를 함께 먹을 수 있는 식당이에요. 매장 전용.....",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -39957,7 +38292,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -39965,7 +38300,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 150건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 150건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -40012,7 +38347,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 55,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -40020,7 +38355,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 153건(긍정 88%) · 구글 ★4.4(55개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 153건(긍정 89%) · 구글 ★4.4(55개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -40031,11 +38366,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "지인의 추천으로 먹게 되었는데 이렇게 맛있는걸 이제 알았다는게 아쉬울 정도로 맛있어요. 음식이 나오는 속도가 조금 느리긴 하지만 직원분들도 정말 친절하시고 식당도 깨끗해요. 시원한 국수 좋아하시는 분들한테 완전 추천...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "매콤한 낙지볶음과 현풍전을 함께 즐길 수 있어서 서면칼국수맛집의... 해시태그",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -40062,7 +38392,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 3,
     "googleRating": 4.7,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -40070,7 +38400,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 154건(긍정 90%) · 구글 ★4.7(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 154건(긍정 91%) · 구글 ★4.7(3개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -40112,7 +38442,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 89,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -40120,7 +38450,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 155건(긍정 88%) · 구글 ★4.4(89개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 155건(긍정 89%) · 구글 ★4.4(89개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -40207,7 +38537,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 14,
     "googleRating": 4.6,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -40215,7 +38545,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 158건(긍정 89%) · 구글 ★4.6(14개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 158건(긍정 90%) · 구글 ★4.6(14개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -40226,11 +38556,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1달 전",
         "text": "포항식 물회 맛있었어요\n관광객이 많이 가지 않는\n현지인 식당인 것 같은데\n사장님도 정말 친절하시고\n가격도 합리적이라 추천합니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-01",
-        "text": "부산에서 울진까지 머나먼 여정 •• 머나먼 여정이기에 포항... 오빠 친구 픽 포항 물회 맛집 。 육수 없는 물회라 약간 막회 느낌 ?? 그래도 맛만 좋으면 됐지 포항에서 경주...",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-22",
@@ -40262,7 +38587,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 108,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -40270,7 +38595,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 159건(긍정 88%) · 구글 ★4.4(108개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 159건(긍정 89%) · 구글 ★4.4(108개)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -40331,11 +38656,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 7년 전 (2019년경)",
         "text": "우선 물회의 정수를 맛 볼수 있는 전문점이다.\n,자갈치회시장 바로 옆이라 찾기 쉽고,길건너 경원유료주차장을 이용할 경우 무료주차를 할 수 있다.\n전문점 메뉴는 포항식 물회다.\n회덮밥도 있지만 차이점은 고명채소와 각얼...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-03",
-        "text": "10번 출구에서 도보 2~3분 포장 : 전 메뉴 포장 가능 카카오맵 · 네이버 지도 바로가기",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -40362,7 +38682,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -40370,7 +38690,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 159건(긍정 95%) · 구글 ★5.0(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 159건(긍정 97%) · 구글 ★5.0(4개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -40572,7 +38892,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 5,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -40580,7 +38900,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 166건(긍정 92%) · 구글 ★4.8(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 166건(긍정 93%) · 구글 ★4.8(5개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -40622,7 +38942,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -40630,7 +38950,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 171건(긍정 95%) · 구글 ★5.0(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 171건(긍정 97%) · 구글 ★5.0(4개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -40722,7 +39042,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -40730,7 +39050,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 173건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 173건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -40781,13 +39101,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 173건(긍정 86%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-08-25",
-        "text": "앞으로 하는 일 축복하고 기도하겠음 저번에 못 가서 졸업식 온 김에 미리 예약했음 아침에 일어나자마자 오랜만에 라면 먹고 부산 가기 전에 배고파서 남편이 주문한 해쉬 디저트...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=8968931958465582761&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -40891,7 +39205,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 32,
     "googleRating": 4.4,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -40899,7 +39213,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 175건(긍정 87%) · 구글 ★4.4(32개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 175건(긍정 88%) · 구글 ★4.4(32개)",
     "recentReviews": [
       {
         "date": "구글 · 1주 전",
@@ -40941,7 +39255,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -40949,7 +39263,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 180건(긍정 92%) · 구글 ★4.8(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 180건(긍정 93%) · 구글 ★4.8(4개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -40960,11 +39274,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "혼밥에 최고에요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-06-15",
-        "text": "수유리혼밥왕 명지점 위치: 부산광역시 강서구 명지새동네길2번길 5 1층 수유리혼밥왕 (의문인게 네이버에 아무리 검색해도 안나와요. 등록을 안해놓으셨는지....) 운영시간: 평일 9시 50분~20시 토 11시...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -40991,7 +39300,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 5,
     "googleRating": 4.6,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -40999,7 +39308,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 182건(긍정 89%) · 구글 ★4.6(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 182건(긍정 90%) · 구글 ★4.6(5개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -41046,7 +39355,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 54,
     "googleRating": 4.8,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 96,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -41054,7 +39363,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 182건(긍정 94%) · 구글 ★4.8(54개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 182건(긍정 96%) · 구글 ★4.8(54개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -41065,11 +39374,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 11달 전",
         "text": "굉장히 담백한 맛입니다~ 일본서 야키토리 먹음 반은 탄맛 반은 타래와 소금맛인데 여긴 태우는거 일도없이 닭꼬치 그대로의 고기맛이 아주 담백함니다.\n찍어먹는 마스터드, 시치미, 소금, 와사비까지 굉장히 좋은 재료쓰는것...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-07-25",
-        "text": "적당히 짭조름하고 닭고기는 아주 부드럽습니다. 친구, 연인과 한잔하기 딱입니다.",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-06-27",
@@ -41101,7 +39405,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -41109,7 +39413,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 182건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 182건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -41146,7 +39450,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 8,
     "googleRating": 4.6,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -41154,7 +39458,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 186건(긍정 89%) · 구글 ★4.6(8개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 186건(긍정 90%) · 구글 ★4.6(8개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -41201,7 +39505,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -41209,7 +39513,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 187건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 187건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -41361,7 +39665,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 5,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -41369,7 +39673,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 190건(긍정 92%) · 구글 ★4.8(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 190건(긍정 93%) · 구글 ★4.8(5개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -41430,11 +39734,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-09-19",
         "text": "돌아이다람이에요 오늘은 부산 만덕동 냉삼맛집 꽃분이네식당 내돈내산 후기를 가져왔어요. 주소 : 부산광역시 북구 만덕2로 39 ⏰️ 영업시간 : 매일 16:00-23:00 ☎️ 전화번호 : 0507-1334-...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-18",
-        "text": "찾으신다면 부산 동래 냉삼 맛집 꽃분이네는 쌈이 배추로 나오더라구요? 벌써 배추가 달달해서 냉삼이랑 너무 잘 어울렸어요 굳 세심한 인테리어부터 사탕, 뽑기까지 완벽한 8090년대인 레트로...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -41461,7 +39760,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 9,
     "googleRating": 4.7,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -41469,7 +39768,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 195건(긍정 91%) · 구글 ★4.7(9개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 195건(긍정 92%) · 구글 ★4.7(9개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -41511,7 +39810,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 8,
     "googleRating": 4.4,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -41519,7 +39818,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 195건(긍정 86%) · 구글 ★4.4(8개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 195건(긍정 87%) · 구글 ★4.4(8개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -41561,7 +39860,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 13,
     "googleRating": 5.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 98,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -41569,7 +39868,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 196건(긍정 96%) · 구글 ★5.0(13개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 196건(긍정 98%) · 구글 ★5.0(13개)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -41611,7 +39910,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 68,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -41619,7 +39918,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 88%) · 구글 ★4.4(68개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 89%) · 구글 ★4.4(68개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -41665,13 +39964,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 83%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-12-07",
-        "text": "명지맛집 생활곱창 @호둔누나 리뷰글입니다 안녕하세요 호두눈나입니다 오늘은 남편이랑 저녁 먹으러 명지 국제신도시 곱창맛집 생활곱창 명지직영점에 다녀왔어요 주소: 부산 강서구...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=16147299130565024995&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -41696,7 +39989,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 68,
     "googleRating": 4.6,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -41704,7 +39997,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 201건(긍정 91%) · 구글 ★4.6(68개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 201건(긍정 92%) · 구글 ★4.6(68개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -41791,7 +40084,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 5,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -41799,7 +40092,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 205건(긍정 95%) · 구글 ★5.0(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 205건(긍정 97%) · 구글 ★5.0(5개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -41907,11 +40200,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "최신리뷰"
       },
       {
-        "date": "2026-08-12",
-        "text": "부산 아기랑 해운대 아기랑 해운대 냉면맛집 부산에서 흔치 않은 냉면맛집 아이랑 다녀온 내돈내산... 좋은 장산 맛집 그렇게 많이 시켜먹었는데 갈비탕 사진이 없다는건…. 아기가 가만히 있지...",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-07-21",
         "text": "부산광역시 해운대구 좌동로10번길 63 1층에 위치한 장산 면옥이에요 영업시간은 화~일 11:00~21:00 (라스트 오더 20:30), 월요일 정기휴무에요 주차는 중동역 공영주차장 1시간 지원된다고 하네요...",
         "tag": "최신리뷰"
@@ -41941,7 +40229,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -41949,7 +40237,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 207건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 207건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -41960,11 +40248,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5달 전",
         "text": "닭발 맛있고 사장님 친절해요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-04",
-        "text": "일찍 가셔서 자리를 잡으셔야만 해요 (플리즈) 얘네도 귀엽쥬?! 그러니까 반드시 가셔야만 해요,,",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-24",
@@ -41996,7 +40279,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -42004,7 +40287,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 208건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 208건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -42060,11 +40343,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 6년 전 (2020년경)",
         "text": "여기는 두번째 방문인데 역시 맛있네요^^\n마침 갔던날이 월요일이라 소주를 천원에 즐길수 있어서 더 좋았어요! 다음날 출근만 아니면...ㅋㅋㅋ\n5번째 손님까지는 맛보기육회랑 육사시미중에 하나를 서비스로 주니까 참고로 ...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "한우 1++ 육사시미 소짜 한우모듬ㄱㄱㄱ 고기굽는사람은 덥다고 손선풍기까지 주는 배려 예약서비스 쿠폰 따뜻한 음료 시원한 음료",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-12-01",
@@ -42241,7 +40519,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 116,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -42249,7 +40527,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 214건(긍정 86%) · 구글 ★4.3(116개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 214건(긍정 87%) · 구글 ★4.3(116개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -42296,7 +40574,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 143,
     "googleRating": 4.9,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -42304,7 +40582,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 215건(긍정 95%) · 구글 ★4.9(143개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 215건(긍정 97%) · 구글 ★4.9(143개)",
     "recentReviews": [
       {
         "date": "구글 · 1주 전",
@@ -42346,7 +40624,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -42354,7 +40632,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 216건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 216건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -42396,7 +40674,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -42404,14 +40682,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 217건(긍정 95%) · 구글 ★5.0(2개)",
-    "recentReviews": [
-      {
-        "date": "2026-08-20",
-        "text": "감사드립니다",
-        "tag": "최신리뷰"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 217건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=17474539448113277989&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -42436,7 +40708,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -42444,7 +40716,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 217건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 217건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-12-09",
@@ -42485,13 +40757,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 218건(긍정 86%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-12-09",
-        "text": "장비만 사면 뭐 하냐고 뭘 만들어야지 남의편 중국 출장 가고 나는 자유부인 맨드라미랑 신나게 놀았음 부산 사상 중식뷔페 너무 신난다 9천원의 행복",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=13263523713718138117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -42516,7 +40782,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 55,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -42524,7 +40790,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 221건(긍정 86%) · 구글 ★4.3(55개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 221건(긍정 87%) · 구글 ★4.3(55개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -42539,11 +40805,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-12-08",
         "text": "있으며 부산 남포동에서 오랫동안 사랑받아 온 돈까스 맛집 중 하나랍니다 :) 광복로 패션거리에서 차백도가 보이는 골목으로 쭉 들어오시면 돼요! 광복경양식 바로 맞은편 건물 2층에 위치해 있어 어렵지 않게.....",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "맛집 광복경양식 영상 * 1. 위치 위치 부산 강서구 명지동 3461-10 [ 오시는 길 안내 ] 명지 버거킹 골목에서 약 50m 직진 건물 옆 주차장... 바삭한 경양식돈까스와 두툼광복돈까스, 함박스테이크...",
         "tag": "최신리뷰"
       }
     ],
@@ -42571,7 +40832,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -42579,7 +40840,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 223건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 223건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -42621,7 +40882,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 18,
     "googleRating": 5.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 98,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -42629,7 +40890,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 229건(긍정 96%) · 구글 ★5.0(18개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 229건(긍정 98%) · 구글 ★5.0(18개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -42671,7 +40932,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -42679,7 +40940,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 230건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 230건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -42726,7 +40987,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 13,
     "googleRating": 4.5,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -42734,7 +40995,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 233건(긍정 88%) · 구글 ★4.5(13개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 233건(긍정 89%) · 구글 ★4.5(13개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -42776,7 +41037,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -42784,7 +41045,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 234건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 234건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -42892,11 +41153,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-11-09",
-        "text": "뜨근한 도가니 생각이 나면 남편찬쓰로 포장요청을 해봐야 겠어요.. 남편찬쓰 너무 좋은 날…. 오늘도 내돈내산 후기 입니다.",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-09-21",
         "text": "목요일 - 둥지 도가니탕 부산 동구 부산진성공원로3번길 23 매일 10:50 - 20:30(~일 14:00) 윗분이 몸보신하고 싶다고 여기로 데려갔음. 양지 도가니탕(20,000원)으로 메뉴 통일함. 사진이...",
         "tag": "최신리뷰"
@@ -42926,7 +41182,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 8,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 9,
     "youtubeChannel": "",
@@ -42934,16 +41190,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 246건(긍정 95%) · 구글 ★5.0(8개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 246건(긍정 97%) · 구글 ★5.0(8개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
         "text": "먹깨비 식돌쓰의 맛집탐방기 오픈한지 2주조금넘은 아주 핫한 쌀국수 맛집 다녀와서 자랑하려고 합니다 서면 학원가 골목에 자리한 여긴 1인 음식점인데 깔끔하고 청결한데 음식까지 빨리나와서 마음에 들었네요 그리고 무엇보다...",
-        "tag": "구글 ★5"
-      },
-      {
-        "date": "구글 · 1년 전 (2025년경)",
-        "text": "너무 좋아요",
         "tag": "구글 ★5"
       },
       {
@@ -42990,13 +41241,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 246건(긍정 84%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-11-30",
-        "text": "선경반점 양장피/김종구 부산켄터키통닭 바싹옛날통닭 비오는 날 우리집으로 야구보러 와서 보다가... 베스트생갈비찜&찜닭 베스트 소갈비찜 작은이모가 엄마카드 쓰라고해서 크흠 와플대학...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=11557401152239308384&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -43080,13 +41325,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 251건(긍정 84%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-09-16",
-        "text": "16 주말에 언니네랑 넷이서 점심먹기로 해서 와인사러... 18 토욜 저녁엔 엄빠가 뚫은 새 횟집이 있어서...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=6404347008444942301&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -43111,7 +41350,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -43119,7 +41358,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 254건(긍정 95%) · 구글 ★5.0(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 254건(긍정 97%) · 구글 ★5.0(4개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -43134,11 +41373,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-08-18",
         "text": "1.조개베이스의 칼국수가 먹고 싶었던 점심. ( 2025.9.4 ) 이곳에서 “ 바지락칼국수 ” 로 주문. 테이블 위의 키오스크로 주문 결제 완료. 셀프존에서 김치, 단무지, 부추 챙겨와 먹으...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-08-13",
-        "text": "메뉴는 주로 사계절 메뉴와 스페셜 메뉴가 있었는데요, 주력 메뉴로는 바지락칼... 혼밥",
         "tag": "최신리뷰"
       }
     ],
@@ -43211,7 +41445,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 4.5,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -43219,7 +41453,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 255건(긍정 87%) · 구글 ★4.5(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 255건(긍정 88%) · 구글 ★4.5(4개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -43266,7 +41500,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -43274,7 +41508,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 259건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 259건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -43284,11 +41518,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-12-07",
         "text": "뼈해장국에 돌솥밥을 같이 드실분 이곳은 예전에 ‘차밭골 돌솥 감자탕’...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "진한 감자탕 국물에 갓 지은 뜨끈한 돌솥밥과 누룽지까지 제대로 즐길 수 있는 온천장 찐 맛집",
         "tag": "최신리뷰"
       }
     ],
@@ -43366,7 +41595,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 4.5,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -43374,7 +41603,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 261건(긍정 87%) · 구글 ★4.5(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 261건(긍정 88%) · 구글 ★4.5(4개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -43519,7 +41748,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 264건(긍정 87%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 264건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -43556,7 +41785,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 12,
     "googleRating": 4.4,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -43564,22 +41793,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 270건(긍정 86%) · 구글 ★4.4(12개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 270건(긍정 87%) · 구글 ★4.4(12개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
         "text": "분위기 좋고 찜닭이 아주 맛있어요. 나베는 살짝 아쉽네요",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "구글 · 7년 전 (2019년경)",
-        "text": "다 맛있어요",
-        "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "♡따뜻한 공감과 서이추, 댓글 환영합니당♡ 앞으로 자주 찾아와주세요",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -43606,7 +41825,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 60,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -43614,7 +41833,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 270건(긍정 89%) · 구글 ★4.5(60개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 270건(긍정 90%) · 구글 ★4.5(60개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -43625,11 +41844,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 10달 전",
         "text": "이윤자 꼬리곰탕 곰탕을 먹었니 잘 구워진 국물이 입술에 쩍쩍 달라붙네요. 고기는 부들부들하고 간장 소스 주시던데 찍어 먹으니 맛있어요. 여기는 대파 김치가 유명하던데 저는 그냥 일반 깍두기가 멋있어요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "나타난 '보노베리' 부산광역시 중구 대청동2가 34-1 ⏰매일: 10:00 ~ 21... 2층 수영곰탕 10% 할인 ☎️0507-1359-0425 전에 남포동 갔을때 빵이 진짜... 다음에는 곰탕집와서 밥먹...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -43701,7 +41915,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -43709,7 +41923,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 272건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 272건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-12-05",
@@ -43741,7 +41955,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -43749,7 +41963,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 273건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 273건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -43786,7 +42000,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -43794,7 +42008,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 273건(긍정 92%) · 구글 ★4.8(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 273건(긍정 93%) · 구글 ★4.8(4개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -43836,7 +42050,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 72,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -43844,7 +42058,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 275건(긍정 86%) · 구글 ★4.3(72개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 275건(긍정 87%) · 구글 ★4.3(72개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -43936,7 +42150,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 42,
     "googleRating": 4.4,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -43944,7 +42158,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 276건(긍정 87%) · 구글 ★4.4(42개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 276건(긍정 88%) · 구글 ★4.4(42개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -43981,7 +42195,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 25,
     "googleRating": 4.9,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 96,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -43989,7 +42203,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 276건(긍정 94%) · 구글 ★4.9(25개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 276건(긍정 96%) · 구글 ★4.9(25개)",
     "recentReviews": [
       {
         "date": "구글 · 3주 전",
@@ -44031,7 +42245,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 92,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -44039,7 +42253,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 277건(긍정 88%) · 구글 ★4.4(92개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 277건(긍정 89%) · 구글 ★4.4(92개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -44161,7 +42375,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 10,
     "googleRating": 4.7,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 92,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -44169,7 +42383,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 279건(긍정 91%) · 구글 ★4.7(10개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 279건(긍정 92%) · 구글 ★4.7(10개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -44216,7 +42430,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -44224,7 +42438,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 280건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 280건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1주 전",
@@ -44266,7 +42480,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -44274,7 +42488,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 286건(긍정 95%) · 구글 ★5.0(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 286건(긍정 97%) · 구글 ★5.0(4개)",
     "recentReviews": [
       {
         "date": "구글 · 1주 전",
@@ -44390,11 +42604,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "완전 맛집이예요 ! 가격도 조아요.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "수제사라다빵",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -44444,11 +42653,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-28",
         "text": "미란이한테 식당 골라달랬는데 쭈꾸미집 골라서 다녀온 곳은 연산 쭈꾸미 맛집 쭈장원! 연산역 10번... Specification 주소 : 부산 연제구 고분로13번길 5-9 1층 영업시간 : 오후 5시~오전 ...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-23",
-        "text": "술집 쭈장원 부산 연제구 고분로13번길 5-9 1층 ⏰️영업시간 : 17:00... 우리가 선택한 메뉴는 연탄쭈꾸미 반반세트(소금/양념, 24,000원)에 고소한 육즙을...",
         "tag": "최신리뷰"
       }
     ],
@@ -44625,13 +42829,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 300건(긍정 83%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-09-30",
-        "text": "즐겨보겠습니다ㅋㅋㅋ",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=2885831808683007548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -44664,7 +42862,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 84건(긍정 87%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 84건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -44717,11 +42915,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 186건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
-        "date": "2026-11-12",
-        "text": "쌀쌀한 날 국물에 한잔하고 싶은 날 추천 :) ️",
-        "tag": "최근긍정"
-      },
-      {
         "date": "2026-10-21",
         "text": "부산 명지국제신도시 맛집 \"우막\" 해산물을 비롯해 바다의 날것을 좋아하지만 종종 육지의 날것이 당길때가 있다 그럴때 가장 먼저 떠오르는곳 부산 명지국제신도시에 위치한 우막에 방문했다 우막 부산...",
         "tag": "최신리뷰"
@@ -44756,7 +42949,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.56,
     "googleReviewCount": 60,
     "googleRating": 4.9,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 11,
     "youtubeChannel": "",
@@ -44764,7 +42957,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 207건(긍정 95%) · 구글 ★4.9(60개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 207건(긍정 97%) · 구글 ★4.9(60개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -44780,11 +42973,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-21",
         "text": "‘오는 11월, 조니워커 블루 한 병과 함께 또 다른 부산의 숨은 맛집을 찾아볼 생각이다.’ 그 약속의... 우격다짐이 아닌 ‘우겹다짐’에서, 아들이 준비한 귀한 술 한 병으로 부자의 정을 다시 한번 단단히...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-17",
-        "text": "釜山広域市東区中央大路251番キル34-1 2階 / 営業時間 11:30〜14:00、16:00〜22:00",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -44856,7 +43044,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -44864,7 +43052,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 10건(긍정 91%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 10건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-07-26",
@@ -44896,7 +43084,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 8,
     "youtubeChannel": "",
@@ -44904,7 +43092,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 16건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 16건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2주 전",
@@ -44951,7 +43139,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 98,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -44959,7 +43147,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 85%) · 구글 ★4.1(98개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 83%) · 구글 ★4.1(98개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -45006,7 +43194,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 27,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -45014,7 +43202,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 87%) · 구글 ★4.3(27개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 86%) · 구글 ★4.3(27개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -45030,11 +43218,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-08-10",
         "text": "느낌~ 첸차이나 입구에요 위치: 부산 북구 효열로219번가길 42 영업시간 11:00-21:00 브레이크타임 14:40-17:00 매주 일요일 정기휴무 점심특선이랑 코스요리도 있어요 ㅎㅎ 첸차이나 메뉴판이에...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-07-19",
-        "text": "만두국밥 첸차이나 짜장면, 짬뽕, 간짜장, 탕수육 아낙촌 불향쭈꾸미삼겹살, 통낙지불고기전골, 낙지볶음 숙향 생오리양념구이, 생오리구이, 한방오리백숙 가마솥추어탕 추어탕 부산 연제구 우체국맛집...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -45061,7 +43244,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 9,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -45069,7 +43252,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 25건(긍정 88%) · 구글 ★4.4(9개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 25건(긍정 87%) · 구글 ★4.4(9개)",
     "recentReviews": [
       {
         "date": "구글 · 8달 전",
@@ -45116,7 +43299,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 93,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -45124,7 +43307,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 93%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-07-15",
@@ -45156,7 +43339,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 17,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -45164,7 +43347,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 29건(긍정 87%) · 구글 ★4.3(17개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 29건(긍정 86%) · 구글 ★4.3(17개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -45261,7 +43444,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 114,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -45269,7 +43452,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 34건(긍정 85%) · 구글 ★4.1(114개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 34건(긍정 83%) · 구글 ★4.1(114개)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -45316,7 +43499,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -45324,7 +43507,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 35건(긍정 91%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 35건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-12-02",
@@ -45356,7 +43539,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 117,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -45364,7 +43547,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 37건(긍정 87%) · 구글 ★4.2(117개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 37건(긍정 86%) · 구글 ★4.2(117개)",
     "recentReviews": [
       {
         "date": "구글 · 10달 전",
@@ -45406,7 +43589,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 97,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -45414,7 +43597,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 39건(긍정 85%) · 구글 ★4.1(97개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 39건(긍정 83%) · 구글 ★4.1(97개)",
     "recentReviews": [
       {
         "date": "구글 · 8년 전 (2018년경)",
@@ -45457,29 +43640,24 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLffX0agsdvr3nng5DMsiZmZ0TljldHrueLu3r0EPi09R88JPrIC9ghhBuAPVULkAVQVOaSNz7D0ag7bTe4FZ_YtiU6srvAb2Kbqr9JCWWFypqUcLtF2-XR8brHyR6VqRGik5LI=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 40,
+    "naverReviewCount": 3,
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 0,
-    "recentReviewCount6m": 1,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 91%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-10-18",
-        "text": "옛진미칼국수 45년 경력 달인의 손칼국수로, 직접 썬 면의... 주소 : 부산 영도구 남항로41번길 21 전화 : 0507-1336-6657 방송메뉴... 한우곱창전골 청송손칼국수 10월 16일 28년 전통...",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 86%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=623178754081548363&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": true
   },
   {
     "id": "nv-dea5e79d",
@@ -45502,7 +43680,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 57,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -45510,7 +43688,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 87%) · 구글 ★4.2(57개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 86%) · 구글 ★4.2(57개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -45526,11 +43704,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-23",
         "text": "아직 퇴근 시간이 아닌 중식당 ‘만복관’은 모처럼 내리는 가을비 소리가 음식맛에 분위기를... 부산에 귀양(?)간 나는 3년만이라 그동안 더 젊어졌다고 서로서로 입풍선을 띄운다. 맛깔 좋고 인심좋은...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-08",
-        "text": "영업시간 10:00 - 20:00 위치 부산 동래구 명장로 93 주차❌ 근처 명장1동 공영주차장 이용 권장 (주차지원... 맛있어서 한번씩 시켜먹어보는 것도 좋을 것 같습니다 이상 내돈내산 명장동 중국집 만...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -45557,7 +43730,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 84,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 12,
     "youtubeChannel": "",
@@ -45565,22 +43738,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 92%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 40건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-12-09",
-        "text": "11 — 대구~경주~부산 · 1969. 1월 — 대전~대구 (가장 어려운 구간) 이 구간들은 다시 수원·천안... 1968~1969년 수원·대전·언양공구에 3개 공병단이 들어가 총 8.67km를 시공했고, ...",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-11-26",
         "text": "많고 의미심의 산처럼 쌓아 놓은 것이 또 기본 메뉴가 충실하고 모든 것이 셀프이면서 쾌적한 상황 가정 메뉴 위주의 메뉴 개선이 부산의 이재목 피자와 매우 흡사한 성공모델이다 음료디스펜서는 몽단도 추가추가",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-20",
-        "text": "엄청난 웨이팅이 있던 칭찬받아서 기분 좋다 조아 >_<",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -45607,7 +43770,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 7,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -45615,7 +43778,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 44건(긍정 86%) · 구글 ★4.3(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 44건(긍정 85%) · 구글 ★4.3(7개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -45626,11 +43789,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "맛있는 분식집 튀김메뉴가 다양하다.\n떡볶이소스가 맛있게 매콤하다.\n어묵도 맛있다. 국물이 예술.\n근처라면 추천할수있다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-06",
-        "text": "추천 고모네분식 서울 대림시장 시장 분식집 남동공단떡볶이 인천 남동구 달콤한 떡볶이, 김밥... 로얄분식 부산 망미동 개당 300원 떡볶이 천일녹즙 부산 온천장 1,000원 떡볶이 바로그집 대전 댓글 추천 ...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -45657,7 +43815,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 133,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -45665,7 +43823,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 45건(긍정 85%) · 구글 ★4.1(133개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 45건(긍정 83%) · 구글 ★4.1(133개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -45702,7 +43860,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.7,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -45710,7 +43868,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 47건(긍정 92%) · 구글 ★4.7(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 47건(긍정 91%) · 구글 ★4.7(3개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -45726,11 +43884,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-10-28",
         "text": "뷰티풀 부산이랑 또 다른 맛 도리 풍경 어색 듬뿍 식사 자리도 가져요 체면 차린다고 많이 못 먹어서... 가보아요 해돈복국! 진짜 광기와 가짜 광기 로또는 언제쯤 되는 걸까 니가 내 로또다 자작나무 수분 선...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-08-18",
-        "text": "ㅎㅎ 해돈복국 부산 사하구 신산로 169 지하1층 11:00~20:30 브레이크타임 15:00~17:00 051-201-5800 신평동 복국 맛집 해돈복국은 어디에 있나요? 해돈복국은 부산 사하구 신산로 1...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -45757,7 +43910,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 7,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -45765,7 +43918,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 88%) · 구글 ★4.4(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 87%) · 구글 ★4.4(7개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -45781,11 +43934,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-04",
         "text": "동래 미미반점 위치 부산 동래구 명안로 92 1층 0507-1364-8920 - 영업시간 영업 11:00 - 20:30 20:15 라스트오더 매주월요일 휴무 재료소진시 일찍마감 - 예약, 포장, 배달 가능 ...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-24",
-        "text": "동부산 애슐리 갔다 애슐이 감자칩 사랑하는데 사진에는 없네 밥 다먹고 롯데마트구경하고 애데렐라는... 중국집 짜장이랑 볶음짬뽕 5월 길다 길어 마지막주 토요일 자유부인 심장박동수 친구들과...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -45812,7 +43960,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 126,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -45820,7 +43968,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 88%) · 구글 ★4.3(126개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 48건(긍정 87%) · 구글 ★4.3(126개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -45891,11 +44039,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-01",
         "text": "꼼생꼼사 위치 : 부산 금정구 금사로 88 (금사동) 1층 영업시간 : 오후 4시 ~ 12 안녕하세요 오늘은 제가 지금까지 먹어본 꼼장어 중에 제일 맛있었던 곳을 소개해 드릴려고 해요! 바로 부산 금정구 금...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-20",
-        "text": "금사동맛집 찾으시는 분들이나 오랜만에 꼼장어구이가 생각나는 날 방문해 보셔도 좋을 것 같아용 오빠랑 맛있는 저녁 먹고 기분 좋게 마무리한 하루~~",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -45922,7 +44065,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -45930,7 +44073,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 58건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 58건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-10-13",
@@ -45972,7 +44115,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 74,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -45980,7 +44123,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 59건(긍정 88%) · 구글 ★4.3(74개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 59건(긍정 87%) · 구글 ★4.3(74개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -46027,7 +44170,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 27,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -46035,7 +44178,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 77건(긍정 92%) · 구글 ★4.6(27개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 77건(긍정 91%) · 구글 ★4.6(27개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -46082,7 +44225,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 10,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -46090,7 +44233,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 80건(긍정 88%) · 구글 ★4.4(10개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 80건(긍정 87%) · 구글 ★4.4(10개)",
     "recentReviews": [
       {
         "date": "구글 · 9달 전",
@@ -46137,7 +44280,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 138,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -46145,7 +44288,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 82건(긍정 87%) · 구글 ★4.2(138개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 82건(긍정 86%) · 구글 ★4.2(138개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -46192,7 +44335,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 104,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -46200,7 +44343,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 87건(긍정 88%) · 구글 ★4.3(104개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 87건(긍정 87%) · 구글 ★4.3(104개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -46247,7 +44390,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 81,
     "googleRating": 4.2,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -46255,7 +44398,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 89건(긍정 87%) · 구글 ★4.2(81개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 89건(긍정 86%) · 구글 ★4.2(81개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -46266,11 +44409,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-29",
         "text": "폴란드 진짜 내 깔 부산에서 산 빵을 먹으며 가는 출근길입니다. 빵 왜 맛있고 난리 약간 프랑스? 온... 다들 겨울 제철음식 붕어빵 많이 드세요 이건 아마 외도 맛깔분식 붕어빵 여긴 팥이 좀 말라서 뻑뻑한...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-23",
-        "text": "❤️**",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -46321,11 +44459,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-30",
         "text": "보리밥을 중심으로 여러 종류의 나물과 오이무침, 상추무침, 열무김치가 놓이고, 된장찌개와... 상호 : 일광현미쌀보리밥 주소 : 부산광역시 기장군 일광읍 삼성2길 3 전화 : 051-727-8513 영업시간...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-10-15",
-        "text": "몸에도 소화도 잘되고 건강한 보리밥집으로 오게 되었어요 보기엔 오래되 보이는 가게 내부인데 맛... 찐맛집 보리밥이라 먹고 나서 속에 부담이 없고 든든한 한끼 먹었다는 배부름이 느껴지는 곳 !!",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -46352,7 +44485,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -46360,17 +44493,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 96건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 96건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
         "text": "새로생겻는지 깔끔하게 좋네요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-14",
-        "text": "특히 짚불 향이 은은하게 배어 있는 모듬꼬치와 바삭한 닭껍질튀김이 기억에 남았습니다. 다만...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-11-03",
@@ -46421,11 +44549,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "김밥 떡볶이 오뎅 등등 모든 메뉴가 다 맛있네요!! 감천문화마을 여행중이시라면 들려보세요~ 추천합니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-09-05",
-        "text": "page 10 오늘의 topic : '쌩's 김밥' 감천문화마을을 찾는 관광객들은 든든한 식사보다는 간단한... 어딘데",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -46452,7 +44575,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 22,
     "googleRating": 4.5,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -46460,7 +44583,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 102건(긍정 90%) · 구글 ★4.5(22개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 102건(긍정 89%) · 구글 ★4.5(22개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -46471,11 +44594,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "고기는 나쁘지않고 밑반찬은 무쌈, 깻잎, 쌍추,파절이 등 기본적인 채소들이 나오는 편. 특이하게 감자가 제공되어 감자를 구워먹을 수 있다. 멸치액젓도 따로 제공되어 찍어먹으면 굉장히 맛이 좋다.된장찌개는 흔히 생각하...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-08",
-        "text": "오늘은 부산 기장군 정관신도시에 있는 대박로또판매점(뉴빅마트) 방문 후기를 남겨보려고 해요.... 저 할배 돈단지를 손으로 쓰다듬으면 좋은기운을 받을 수 있다는 믿거나 말거나~인 이야기가 있어요....",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-09-14",
@@ -46503,19 +44621,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcT6JOWLlHnDWCT8nOkdMbH7Bd1XAGvJL5FbXMtUOXkLnu6a6g4SN2JR9NhTmh0HmVzsvZKPkhEGO79ZEQSU40hxJKjVv5HXDTgVKU3w575KLpEMUIPBbDWjWncRPbyDEArBqg_UaOYN90=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 9:00 ~ 오후 9:00",
-    "naverReviewCount": 108,
+    "naverReviewCount": 12,
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
-    "recentReviewCount6m": 3,
+    "recentReviewCount6m": 1,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 97%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 12건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1달 전",
@@ -46528,19 +44646,15 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-10-29",
-        "text": "여섯 곳은 동화반점, 향촌갈비, 진미추어탕, 부산밀면 본점, 신라해장국, 오복식당이다. 직접 가서... 1) 추어탕 10,000원, 추어탕국수 10,000원 2) 비빔밥 9,000원, 열무냉면 8,000원,...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-28",
-        "text": "식당 부산 부전시장 추어탕 맛집 청도진미추어탕에서 추어탕 2인분 가격 12,000원에 내돈내산 포장했어요 아무리 국뿐이라도 경상도식 추어탕 2인분 만원 초반대 가격 전라도 시골과 비교했을 때 부산 물가가.....",
-        "tag": "최신리뷰"
+        "date": "2026-10-22",
+        "text": "이였어요 추어탕은 얼큰해요 따뜻하고 좋았어요 추어가 많은 느낌은 아니었지만 따뜻하고 든든하게... 따뜻하게 추어탕 먹기 좋아서 재방문 의사 있어요 진미 추어탕 검색하면 두 곳이 나오는데 여기가 더...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=4779169211977855252&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-a5ce13c4",
@@ -46563,7 +44677,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 132,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -46571,7 +44685,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 88%) · 구글 ★4.3(132개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 87%) · 구글 ★4.3(132개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -46587,11 +44701,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-02",
         "text": "깔끔한 간판이 인상적인 식당 외관 식당 입구 3. 따뜻한 매장 내부와 정갈한... 부산수구레국밥",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-24",
-        "text": "하는 부산 맛집을 소개해 드릴게요. 저희 엄마가 입소문으로 알려주신 찐 맛집이에요..! 바로 부산 기장 철마에 위치한 수구레국밥... 부산 기장 철마 맛집, 수구레국밥 밑반찬 아주 심플한데 저 깍두기가 너무...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -46614,44 +44723,30 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdIHLfS860dM07JMmQ4bPt2jk4BEtFiMGMYWnz4TWCdJQ4lHJlBEqiDuE2HXpch5_R3U6ZS1XB8c0nBxVl_lwXflJNpRzmxSgBlJXHBu6ZM9dL5SNI8c2yUr2TVYExyqx77RnF0=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
-    "naverReviewCount": 108,
+    "naverReviewCount": 3,
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.7,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 0,
-    "recentReviewCount6m": 3,
+    "recentReviewCount6m": 0,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 108건(긍정 92%) · 구글 ★4.7(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 91%) · 구글 ★4.7(3개)",
     "recentReviews": [
-      {
-        "date": "구글 · 3년 전 (2023년경)",
-        "text": "추어탕 맛집~",
-        "tag": "구글 ★4"
-      },
       {
         "date": "구글 · 6년 전 (2020년경)",
         "text": "크... 맛있다... 또 가야지 ..",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-10-29",
-        "text": "여섯 곳은 동화반점, 향촌갈비, 진미추어탕, 부산밀면 본점, 신라해장국, 오복식당이다. 직접 가서... 1) 추어탕 10,000원, 추어탕국수 10,000원 2) 비빔밥 9,000원, 열무냉면 8,000원,...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-28",
-        "text": "식당 부산 부전시장 추어탕 맛집 청도진미추어탕에서 추어탕 2인분 가격 12,000원에 내돈내산 포장했어요 아무리 국뿐이라도 경상도식 추어탕 2인분 만원 초반대 가격 전라도 시골과 비교했을 때 부산 물가가.....",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=1063151438957780038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": true
   },
   {
     "id": "nv-1eb0d0fe",
@@ -46674,7 +44769,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 68,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -46682,7 +44777,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 112건(긍정 85%) · 구글 ★4.1(68개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 112건(긍정 83%) · 구글 ★4.1(68개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -46693,11 +44788,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "돼지갈비, 돼지모듬이 최고로 맛있는 집.\n모임이나 가족회식에 최고.\n암소모듬도 굉장히 부드럽고 맛이 좋아 강추합니다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-28",
-        "text": "이맛 못잊고 또찾아온 제발 영업오래하새요,, 고라니를 마주한 박물관까지 구경때리기 저녁은 까지 완벽한 마무리... 부산여행 루틴 끝! 이모랑 동네 샤브향 담에 새로생긴.....",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-23",
@@ -46729,7 +44819,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 94,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 8,
     "youtubeChannel": "",
@@ -46737,7 +44827,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 113건(긍정 95%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 113건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-29",
@@ -46779,7 +44869,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 171,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -46787,7 +44877,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 114건(긍정 85%) · 구글 ★4.1(171개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 114건(긍정 83%) · 구글 ★4.1(171개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -46798,11 +44888,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "동서고가로 밑이라 공공 주차장에 주차를 해놓고 점심때 밥먹으로 많이들 오며 짬뽕은 조개와 담치를 와 새우 오징어 있고 면이 작게 있으나 밥은 무료로 셀프로 먹을수 가 있어서 좋아습니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-28",
-        "text": "글/사진/캘리/콘텐츠 ⓒVivianyoudaily [직접 먹어 본 것만 리뷰합니다.] 기장용소웰빙공원 부산가볼만한... 요즘 물가 생각하면 낙지 한마리 들어간 짬뽕이 9천원이면 괜찮은듯?!ㅎㅎ 물론 차이나8...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -46829,7 +44914,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 75,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -46837,7 +44922,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 116건(긍정 88%) · 구글 ★4.3(75개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 116건(긍정 87%) · 구글 ★4.3(75개)",
     "recentReviews": [
       {
         "date": "구글 · 9달 전",
@@ -46848,11 +44933,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "추석전날 아침 8시 옵쁜 고등어 벙식 감~사히 잘 먹었습니다",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-10-14",
-        "text": "든든한 식사를 즐기기에 잘 어울리는 곳이었어요 ✨",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-09-30",
@@ -46884,7 +44964,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 36,
     "googleRating": 4.1,
-    "recentPositiveRate": 84,
+    "recentPositiveRate": 82,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -46892,7 +44972,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 122건(긍정 84%) · 구글 ★4.1(36개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 122건(긍정 82%) · 구글 ★4.1(36개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -46907,11 +44987,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-09-10",
         "text": "입구에 현수막이 딱 걸려 있어요 ㅋㅋ 간판이랑 메뉴판엔 구용가식당이라 적혀 있는데 지도에는... 끓여내는 부산 기장 추어탕 맛집 구룡가식당에 다녀온 후기입니다. 참고로 올해 추석 당일(9/25)은 휴무라고....",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-09-01",
-        "text": "정겨운 분위기 속에서 맛있는 식사를 즐기고 싶은 분들에게 좋은 선택이 될 수 있을 것 같아요",
         "tag": "최근긍정"
       }
     ],
@@ -46939,7 +45014,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 33,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -46947,7 +45022,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 125건(긍정 91%) · 구글 ★4.5(33개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 125건(긍정 90%) · 구글 ★4.5(33개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -46994,7 +45069,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -47002,13 +45077,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 128건(긍정 94%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 128건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [
-      {
-        "date": "2026-11-20",
-        "text": "앞으로 나에게 오는 축복가득 감사",
-        "tag": "최신리뷰"
-      },
       {
         "date": "2026-11-11",
         "text": "3대원조 할매추어탕 진한 추어탕, 추어튀김 전통적인 남원식 추어탕 4.2(361) 고향마루추어탕... 9(498) 부산집 - 남원 추어탕, 미꾸리튀김 맛집 - 다이닝코드 12. 부산집 대표 메뉴: 추어탕.....",
@@ -47058,11 +45128,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "부산 맛집 덮밥 추천! 남포동 마루덮밥에서 대창 덮밥 먹고 감탄했어요 부산 여행 중 든든한 한 끼를 원한다면 마루덮밥을 추천합니다! 남포동 맛집 대창 덮밥으로 유명한 이곳은 불향 가득한 바삭한 대창과 특제 소스가 ...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-09",
-        "text": "슬기로운 맛집생활 되세요 ~ 그럼 * papa ~",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -47089,7 +45154,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 197,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -47097,7 +45162,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 88%) · 구글 ★4.3(197개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 87%) · 구글 ★4.3(197개)",
     "recentReviews": [
       {
         "date": "구글 · 11달 전",
@@ -47139,7 +45204,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 82,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -47147,7 +45212,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 148건(긍정 85%) · 구글 ★4.1(82개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 148건(긍정 83%) · 구글 ★4.1(82개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -47194,7 +45259,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 33,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 8,
     "youtubeChannel": "",
@@ -47202,7 +45267,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 163건(긍정 91%) · 구글 ★4.5(33개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 163건(긍정 90%) · 구글 ★4.5(33개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -47217,11 +45282,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-03",
         "text": "오늘 소개할 곳은 부산 \"온천장역\"에 있는 \"모모스커피\"입니다! 매장위치 : 부산 부산진구 서전로47번길... 속도 뜨끈따끈~ 바람에 흔들리는 대나무의 시원한 소리 크..이게 힐링이지 않을까요..? 이른 봄...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-01",
-        "text": "여기에 빼놓을 수 없는 오늘의 진짜 주인공, 뜨끈따끈 솥밥입니다! 스테인리스 솥뚜껑을 열자마자... 이조솥밥 매장 정보 주소: 부산 연제구 교대로 8, 2층 (주차 가능) 전화번호: 0507-1330-579...",
         "tag": "최신리뷰"
       }
     ],
@@ -47249,7 +45309,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -47257,7 +45317,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 170건(긍정 97%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 170건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -47299,7 +45359,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 10,
     "googleRating": 4.3,
-    "recentPositiveRate": 87,
+    "recentPositiveRate": 86,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -47307,7 +45367,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 174건(긍정 87%) · 구글 ★4.3(10개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 174건(긍정 86%) · 구글 ★4.3(10개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -47354,7 +45414,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 76,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -47362,7 +45422,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 174건(긍정 85%) · 구글 ★4.1(76개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 174건(긍정 83%) · 구글 ★4.1(76개)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -47399,7 +45459,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 39,
     "googleRating": 4.5,
-    "recentPositiveRate": 91,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -47407,7 +45467,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 183건(긍정 91%) · 구글 ★4.5(39개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 183건(긍정 90%) · 구글 ★4.5(39개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -47423,11 +45483,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-08",
         "text": "섬세한카츠 대표 음식: 숙성돈카츠, 뚝배기돈까스 주소: 부산 서구 보수대로 103-1 연락처: 전화번호 확인 필요 14. 할매집 대표 음식: 시락국, 시래기국, 한식 백반 주소: 부산 서구 서대신동3가 3....",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "부산 중구 보수동 골목으로 다녀왔어요! 무려 아메리카노가 1,000원이라는 착한 가격에 감성까지 챙길... 좋은 섬세한카츠 더 좋은듯??? 맞아요 간짜장은 친구들과 가시고 데이트 코스는 섬세한카츠 좋아...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -47454,7 +45509,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 94,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -47462,14 +45517,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 188건(긍정 94%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-09-20",
-        "text": "추천해요",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 188건(긍정 93%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=5201067308936090539&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -47494,7 +45543,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 97,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -47502,24 +45551,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 188건(긍정 97%) · 구글 ★5.0(2개)",
-    "recentReviews": [
-      {
-        "date": "구글 · 5년 전 (2021년경)",
-        "text": "반송맛집추천",
-        "tag": "구글 ★5"
-      },
-      {
-        "date": "구글 · 5년 전 (2021년경)",
-        "text": "맛잇어요",
-        "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-06-22",
-        "text": "메뉴 : 특미 보리밥 한상(15,000/1인), 셀프바 무료(제육볶음, 아삭고추) - 평가(5점 만점) : 가성비 5점... 주소 : 부산 북구 화명동 산234 - 메뉴 : 블루베리 소(21,000/1kg)...",
-        "tag": "최근긍정"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 188건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=10743707834728519486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -47563,11 +45596,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "매장 정말 깔끔하고 친절하고 좋았습니다\n건물 뒷편 주차장 있구요\n음식이 정갈하고 냄새하나 없습니다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-01",
-        "text": "기본 상차림 & 셀프바 돼지국밥이랑 금촌옥 고기정식 시켰어요. 기본 상차림은 이러합니다. 소면도...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -47594,7 +45622,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 297,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 4,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -47602,7 +45630,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 198건(긍정 88%) · 구글 ★4.3(297개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 198건(긍정 87%) · 구글 ★4.3(297개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -47649,7 +45677,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 33,
     "googleRating": 4.1,
-    "recentPositiveRate": 84,
+    "recentPositiveRate": 82,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -47657,7 +45685,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 84%) · 구글 ★4.1(33개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 82%) · 구글 ★4.1(33개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -47778,11 +45806,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 7년 전 (2019년경)",
         "text": "그리고 내가 좋아하는 것 같은 느낌 그리고 내가 좋아하는 것 같아요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-29",
-        "text": "(이제, 청소년이 아니라 성인 남성 3명이라는 걸 체감함) 시골... 분식 점포에서 어묵 먹고, (너무 맛있고 따끈해서, 빨리 먹는다고... 친구 1: 야 부산은 700원이야, 진짜 비싸게 먹고 다니네. /...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -47809,7 +45832,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 46,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 6,
     "youtubeChannel": "",
@@ -47817,7 +45840,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 208건(긍정 88%) · 구글 ★4.3(46개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 208건(긍정 87%) · 구글 ★4.3(46개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -47833,11 +45856,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-25",
         "text": "요근래 주말외식은 계속 중국집인 우리가족 ㅋㅋㅋㅋ 탕수육이랑 짜장면조합 3살 7살 남매가 너무좋아한다 저번주에 다녀온초연반점- 부산 초읍 맛집 중국집 초연반점 주차장은따로없는데 가게앞에...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-02",
-        "text": "국물 맛도 조음..쿄쿄~ 얘드라 웃어라 ~~ 여기 진짜 해물쟁반짜장 개 쳐쳐쳐쳐쳐 맛있음 나머지 탕슉 짬뽕도 맛있는데 짜장이 쳐도른 놈 꼭 한번 드셔보셔요 부산 왔는데 광알리 함 가주셔야지예 쿄쿄...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -47864,7 +45882,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 20,
     "googleRating": 4.6,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -47872,7 +45890,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 210건(긍정 92%) · 구글 ★4.6(20개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 210건(긍정 91%) · 구글 ★4.6(20개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -47883,11 +45901,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "따뜻해지는 칼국수 한그릇\n담담하지만 진한 멸치 국물에\n쫄깃한 칼국수면 화려하다고 맛있는 음식이 아니듯\n수수하지만 기억되는 것들이 있습니다\n이집이 꼭 그러하네요 칼칼해지는 양념장은 중간에 넣어드세요\n이 한그릇이 뭐...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "ktx를 구포역을 종종 이용했는데 구포역 앞 구포칼국수에서 우연히... 아닌 손칼국수 면과 정성으로 끓인 느낌 서울에서 화려한 메뉴들만... 맛보기로 주시는 호래기회~ 막간을 이용해 짧고 굵게 부산 구포시장...",
-        "tag": "최근긍정"
       },
       {
         "date": "2026-12-03",
@@ -47919,7 +45932,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 3,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 10,
     "youtubeChannel": "",
@@ -47927,7 +45940,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 211건(긍정 86%) · 구글 ★4.3(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 211건(긍정 85%) · 구글 ★4.3(3개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -47974,7 +45987,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 38,
     "googleRating": 4.2,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 14,
     "youtubeChannel": "",
@@ -47982,7 +45995,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 223건(긍정 86%) · 구글 ★4.2(38개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 223건(긍정 85%) · 구글 ★4.2(38개)",
     "recentReviews": [
       {
         "date": "구글 · 10달 전",
@@ -47992,11 +46005,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-12-07",
         "text": "요즘은 어딜 가든 지하철이 참 편하더라구요 특히 주차할 곳이 마땅치 않을 때는 대중교통이 최고라는 걸 새삼 느끼는 중입니다 ㅋㅋ 부산은행 골목에 위치한 거원반점! 노란색 간판이 눈에 확 띄어서 찾기는...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-20",
-        "text": "벽에 붙은 차림표부터 보고 뭘 먹을지 고민했습니다 ㅋㅋ 여기는 부산 동구 범일로 92-6, 범일동 큰길에서 골목으로 살짝 들어가면 나와요. 영업시간은 11시부터 7시 30분까지고, 일요일은 쉬는 날이에요. ...",
         "tag": "최근긍정"
       }
     ],
@@ -48024,7 +46032,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 111,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -48032,7 +46040,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 226건(긍정 85%) · 구글 ★4.1(111개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 226건(긍정 83%) · 구글 ★4.1(111개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -48079,7 +46087,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 24,
     "googleRating": 4.4,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 88,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -48087,7 +46095,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 233건(긍정 89%) · 구글 ★4.4(24개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 233건(긍정 88%) · 구글 ★4.4(24개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -48103,11 +46111,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-17",
         "text": "외손자곰탕 (한우 우족·사태 곰탕) ▷ 주소: 부산 강서구 대저2동 (덕두역 인근) ▷ 대표 메뉴: 한우 곰탕, 수육 ▷ 특징: 한우 우족과 사태를 푹 고아 낸 진한 국물이 강점인 곰탕 전문점입니다. 자극적...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-11-12",
-        "text": "미송원예마켓의 일상 이야기였습니다.",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -48134,7 +46137,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 134,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -48142,7 +46145,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 254건(긍정 90%) · 구글 ★4.4(134개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 254건(긍정 89%) · 구글 ★4.4(134개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -48203,11 +46206,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4달 전",
         "text": "지나가다 우연히 점심특선으로 다녀왔는데..\n저녁 못지않게 맛있게 먹었어요.♡",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "바로 금빛돼지 본점 부산광역시 남구 수영로 12 세종그랑시아 아파트 상가 1층 입니다~ 금빛돼지 본점... 제가 국수러버인데 진짜 넘 맛있어서 흡입했어요 ㅠㅠ 돼지뚝불 단돈 만원의 행복으로 즐길 수 있는 또...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -48253,16 +46251,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "고기도 맛있고 다 먹고나면 된장찌개도 맛있음 된장찌개에 땡초들어가니까 매운거 못먹으시면 미리 빼달라고합시다",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-09-16",
-        "text": "기본정보 ▪ 위치 ▪ 영업시간 16:30 - 22:0 ▪ 주차 O ▪ 예약&단체 O ▪ 전화번호 051 528 4580 소개 맛있다는 소문듣고 방문하게된 양산에서 부지런히 대중교통타고 갔잖아요...",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-08-30",
-        "text": "안녕하세요 웅지에요 :-) 오늘은 평일 저녁에 로컬 고깃집을 찾다가 눈여겨 보고 있던 꽃돼지 뒷고기 다녀온 후기입니다 꽃돼지 뒷고기 ️위치: 부산 수영구 망미번영로52번길 95 ⏰영업시간: 매일 17:00~...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -48289,7 +46277,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 0,
     "googleRating": 0.0,
-    "recentPositiveRate": 96,
+    "recentPositiveRate": 95,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 7,
     "youtubeChannel": "",
@@ -48297,7 +46285,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 269건(긍정 96%) · 구글 미등록 노포",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 269건(긍정 95%) · 구글 미등록 노포",
     "recentReviews": [
       {
         "date": "2026-11-23",
@@ -48339,7 +46327,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 2,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -48347,7 +46335,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 272건(긍정 89%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 272건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
@@ -48358,11 +46346,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "일단 맛있어요\n국물은 너무 맛잇고 고기도 좋앗어요\n도가니 먹우러ㅠ갔다가 꼬리로 바꾸었는데\n사골 우려낸 해운대에서 찿아간 시간이 아깝지 않았습니다\n조용하고 사장님도 친절하시고 분위기 좋았어요",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "같더라구요 한우 갈비 보이시나요? 기장점심맛집... 빠잉 부산현지인맛집",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -48389,7 +46372,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 209,
     "googleRating": 4.4,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 11,
     "youtubeChannel": "",
@@ -48397,7 +46380,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 274건(긍정 90%) · 구글 ★4.4(209개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 274건(긍정 89%) · 구글 ★4.4(209개)",
     "recentReviews": [
       {
         "date": "구글 · 7년 전 (2019년경)",
@@ -48444,7 +46427,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 73,
     "googleRating": 4.3,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 5,
     "youtubeChannel": "",
@@ -48452,7 +46435,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 282건(긍정 88%) · 구글 ★4.3(73개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 282건(긍정 87%) · 구글 ★4.3(73개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -48463,16 +46446,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "부산에 복작복작한 장어집보다 편하게 식사할 수 있는 것이 장점입니다\n과거에는 소 중 대로 메뉴가 되어있었으나 최근 1인분, 2인분으로 업데이트 되었습니다. 2인분 양도 꽤 많은 편입니다. 보기엔 작아보여도 먹다보면 ...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-10-14",
-        "text": "[검색어 & 해시태그]",
-        "tag": "최근긍정"
-      },
-      {
-        "date": "2026-10-03",
-        "text": "추천드립니다",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -48499,7 +46472,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 37,
     "googleRating": 4.2,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -48507,7 +46480,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 288건(긍정 86%) · 구글 ★4.2(37개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 288건(긍정 85%) · 구글 ★4.2(37개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -48518,11 +46491,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "아구찜 다양한데서 먹어봤지만\n여기가 제일 맛있는거 같음 * 매장 내에서 먹긴 좀 불편함\n* 포장해서 먹을 수 있으면 포장하길\n* 맵기 조절 가능했던 거 같은데 상당히 매움",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-02",
-        "text": "특히 아구찜의 매콤하면서도 감칠맛 나는 양념이 인상 깊었는데요. 아구와 양념이 잘 어우러져 한입... 매콤하고 든든한 한 끼를 즐기기에 잘 어울리는 곳이었어요 ✨",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -48549,7 +46517,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 7,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 85,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -48557,7 +46525,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 291건(긍정 86%) · 구글 ★4.3(7개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 291건(긍정 85%) · 구글 ★4.3(7개)",
     "recentReviews": [
       {
         "date": "구글 · 4년 전 (2022년경)",
@@ -48568,11 +46536,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 5년 전 (2021년경)",
         "text": "추어탕, 아구탕/찜, 대구탕, 참복어탕 추천",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-09",
-        "text": "봄엔 도다리쑥국도 내신다고 하니, 쑥 나올 때 한 번 더 가볼 생각입니다.",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -48599,7 +46562,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 21,
     "googleRating": 4.1,
-    "recentPositiveRate": 84,
+    "recentPositiveRate": 82,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -48607,7 +46570,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 291건(긍정 84%) · 구글 ★4.1(21개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 291건(긍정 82%) · 구글 ★4.1(21개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -48618,11 +46581,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 12년 전 (2015년경)",
         "text": "배달해서 먹는데. 배달하시는분도 친절하시고 맛도좋아요",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-22",
-        "text": "▶ 맛찾꾼 유튜브 영상 보기",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
@@ -48649,7 +46607,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.88,
     "googleReviewCount": 62,
     "googleRating": 4.1,
-    "recentPositiveRate": 85,
+    "recentPositiveRate": 83,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -48657,7 +46615,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 296건(긍정 85%) · 구글 ★4.1(62개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 296건(긍정 83%) · 구글 ★4.1(62개)",
     "recentReviews": [
       {
         "date": "구글 · 3달 전",
@@ -48725,11 +46683,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★4"
       },
       {
-        "date": "2026-12-08",
-        "text": "스테이크 구워먹기~~ 부산대학병원 근처에 중국집이 엄청많다 그중에서 남편이 가보고싶다해서 간 고추간짜장이 유명하다해서 짬뽕이랑 같이 시킴 둘다 맛있었능데 짬뽕이 더 맛있었다...",
-        "tag": "최근긍정"
-      },
-      {
         "date": "2026-11-30",
         "text": "나도 불꽃놀이 봤어요 자면서 부산에 도착하고.. 다음날에 고프로 필요해서 고방도 잠시 들렀다가..... 하하하ㅏ 성윤선배님 영의루 후원 감사합니다⭐️ 영제부 편집하고 고방에 있는데 나에게 이런 행운의...",
         "tag": "최신리뷰"
@@ -48780,11 +46733,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★4"
       },
       {
-        "date": "2026-11-11",
-        "text": "하다가 칼국수집이 보여서 들어갔습니다 시장안에 있는 가게라 내부는... 착하지않나요 칼국수는 주문하면 즉시 면을 썰어서 삶아주셨어요 옛날 중국집st 메뉴판 저는 칼국수1, 비빔당면1, 김밥1줄 시켰어요...",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-11-02",
         "text": "3 은언칼국수/, 손칼국수 노포맛집 가성비맛집 4.깡통사거리분식/ 비빔당면, 부산어묵 떡볶이 육전밀면 순대 5. 진맛집/ 비빔당면, 어묵... 물총칼국수 부평깡통시장 향미족발 앞족 전문 은언 손칼국수 원조....",
         "tag": "최근긍정"
@@ -48814,7 +46762,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 33,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -48822,7 +46770,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 5건(긍정 89%) · 구글 ★4.5(33개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 5건(긍정 90%) · 구글 ★4.5(33개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -48864,7 +46812,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 12,
     "googleRating": 4.4,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -48872,7 +46820,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 6건(긍정 86%) · 구글 ★4.4(12개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 6건(긍정 87%) · 구글 ★4.4(12개)",
     "recentReviews": [
       {
         "date": "구글 · 5년 전 (2021년경)",
@@ -48959,7 +46907,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -48967,7 +46915,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 10건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 10건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -48982,11 +46930,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-17",
         "text": "이디야커피 부산법원점 - 13 청자다방 - 14 카페보떼 사직점 - 15 카츠행담 개금점 - 16 카페051 화명코오롱하늘채점 - 17 카페마일로 화명점 - 18 커피베이 가야공원점 - 19 보울스 포케샐러...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-19",
-        "text": "수 있을겁니다 디지털에 대한 무한 자신감을 가지고 지속적으로 교육의 기회를 가지시길 바랍니다",
         "tag": "최신리뷰"
       }
     ],
@@ -49059,7 +47002,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 27,
     "googleRating": 4.6,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -49067,7 +47010,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 90%) · 구글 ★4.6(27개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 91%) · 구글 ★4.6(27개)",
     "recentReviews": [
       {
         "date": "구글 · 6년 전 (2020년경)",
@@ -49128,11 +47071,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 7년 전 (2019년경)",
         "text": "깔끔하고 맛있는 중국집.\n사모님이 엄청 친절하심.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-17",
-        "text": "있는데요 와우 중식당에 파김치와 배추김치라니 사장님 센스가 좋으신 분이네요 입구쪽에 달달한 커피와 매실차 복숭아 아이스티도 준비되어 있었어요 부산 강서구 맛집 경마장 돌짜장 본점의 메뉴는...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -49209,7 +47147,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -49217,17 +47155,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 30건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 30건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 4달 전",
         "text": "맛도 좋고 깨끗한 식당이에요. 반찬과 밥이 무제한으로 제공돼요. 사장님도 친절하세요.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "내가 애정하는 전포 술집 미림양장 / 셰르 기가막힌 조합 ㅎ 집 주위에있는 칠전팔기 감자탕 슴슴한데... 엄마아빠 부산나드리 난 엄빠올때 항상고민한다.. 거제에 없는 가볼만한곳 맛집ㅋㅋㅋ 집앞 10분거리.....",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -49294,7 +47227,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 35,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -49302,7 +47235,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 43건(긍정 89%) · 구글 ★4.5(35개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 43건(긍정 90%) · 구글 ★4.5(35개)",
     "recentReviews": [
       {
         "date": "구글 · 9달 전",
@@ -49443,13 +47376,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 84%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-12-06",
-        "text": "너무 짧아서 내가 부산에 다녀왔는지 일본에 다녀왔는지, 해외를... 잠시간 시간이 남기에, 친구 카페인 수혈도 할 겸 호텔 가는 길목... 곱창을 끓이면 무슨 맛이 날가. 너무 기름지지 않을까. 전부터 정말...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=4499966257236694824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
@@ -49493,11 +47420,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 9달 전",
         "text": "우선 식사 메뉴는 탕수육이랑 유산슬 괜찮았어요, 특히 유산슬이 다들 좋아했습니다.\n다만, 칠리새우는 조금 아쉬웠어요.. 그랴도 역시 호호정은 짬뽕이죠, 해산물(샥스핀)도 많이 들어갔고 굉장히 깔끔해요. 자칫하면 비...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "용당 대게 맛집 수율 좋은 대게를 맛볼 수 있음 대게라면은 셀프 해물찜조 판매 위치 ㅡ 부산 남구 유엔평화로 168 (용당동) 1 층",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -49524,7 +47446,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 8,
     "googleRating": 4.5,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -49532,7 +47454,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 60건(긍정 88%) · 구글 ★4.5(8개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 60건(긍정 89%) · 구글 ★4.5(8개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -49582,7 +47504,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 61건(긍정 87%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 61건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "2026-11-30",
@@ -49614,7 +47536,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 49,
     "googleRating": 4.5,
-    "recentPositiveRate": 89,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -49622,7 +47544,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 61건(긍정 89%) · 구글 ★4.5(49개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 61건(긍정 90%) · 구글 ★4.5(49개)",
     "recentReviews": [
       {
         "date": "구글 · 5달 전",
@@ -49664,7 +47586,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 164,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 4,
     "youtubeChannel": "",
@@ -49672,7 +47594,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 72건(긍정 86%) · 구글 ★4.3(164개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 72건(긍정 87%) · 구글 ★4.3(164개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -49683,11 +47605,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 2년 전 (2024년경)",
         "text": "해장되며 술생각나는 얼큰 복 전골.\n초고추장에 전골 콩나물 넣고 비벼먹는 맛이 별미.\n저렴한 가격에 배 땅땅 거릴 수 있는 곳. 복껍질 무침은 맛보기와 만오천원 짜리랑\n천지차이임.\n미리 시켜서 먹는걸 추천.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "권장",
-        "tag": "최신리뷰"
       },
       {
         "date": "2026-11-16",
@@ -49738,11 +47655,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4년 전 (2022년경)",
         "text": "추천받은 짬뽕 맛집",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "4분, 태양반점 기본 정보 부산 동래구 명안로71번길 11-3 (명장동 105-38) 명장역에서 걸어서 4분 정도라 찾아가기 편해요. 전화 051-524-8707 / 051-525-3646 ⏰영업시간: 매일...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -49769,7 +47681,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -49777,7 +47689,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 77건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 77건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "2026-09-30",
@@ -49827,11 +47739,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-10-13",
         "text": "금사정 위치 주소 / 부산 금정구 금사로 58-7 ( 금사동 84-32 ) 영업시간 / 월 -토 09:00 ~ 22:00 [2,4주 일요일 오후 3시까지 영업] 휴무 / 격주 일요일 ( 정기휴무 ) 주차 /...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-08",
-        "text": "22일 / 부산 강서구 / 부산 대저토마토축제 / 강서체육공원광장 ☀ 3월 21일 ~ 3월 29일 / 경북 의성... 나주 금사정 동백축제 / 나주시 왕곡면 금사정 일대 ☀ 3월 28일 ~ 3월 28일 / ...",
         "tag": "최신리뷰"
       }
     ],
@@ -49909,7 +47816,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -49917,7 +47824,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 78건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 78건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -49959,7 +47866,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 5,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 97,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -49967,7 +47874,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 85건(긍정 95%) · 구글 ★5.0(5개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 85건(긍정 97%) · 구글 ★5.0(5개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -50014,7 +47921,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 6,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -50022,7 +47929,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 90건(긍정 92%) · 구글 ★4.8(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 90건(긍정 93%) · 구글 ★4.8(6개)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -50033,11 +47940,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3달 전",
         "text": "전날에 술을 많이 마셨으므로 다음날 아침에 방문. 맨 위의 「참복(참복)」의 지리(매운 맑은 스프)를 주문했습니다. 뜨겁고 담백한 수프가 아침의 몸에 스며듭니다. 이것은 너무 마신 다음날 아침에도 부활할 수 있다...",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-01",
-        "text": "옆에 부산 아저씨가 말 걸어서 같이 대화했어요 그 런 데 이분 전직 프로 야구선수였대요 한화이글스 이름 검색하면 나오긴 하는데 옛날... 복국집 해장하려고 밀면 먹으러 가다가 냄새에 못 참고 들어갔는데...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -50064,7 +47966,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -50072,17 +47974,12 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 91건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 91건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
         "text": "와, 정말 놀라운 레스토랑이었어요! 직원분은 정말 친절하셨고, 셰프님은 장인이셨어요! 유명한 감자전과 클래식한 부추전 둘 다 먹어보고 싶었는데, 둘 다 제가 먹어본 한국식 전 중에서 최고였어요!!! 정말 강력 추천합...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-04",
-        "text": "해운대 해수욕장 근처, 해운대시장 먹자골목에 다녀왔어요 골목... 전집은 부추전 · 김치전 · 감자전 · 육전이 각 3,000원이에요.... 양념이 걸쭉하고 윤기가 돌아서 떡에 착 감겼어요 부산에 왔으니 물...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
@@ -50109,7 +48006,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 3,
     "googleRating": 4.7,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -50117,7 +48014,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 95건(긍정 90%) · 구글 ★4.7(3개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 95건(긍정 91%) · 구글 ★4.7(3개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -50154,7 +48051,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 6,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 2,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -50162,7 +48059,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 98건(긍정 92%) · 구글 ★4.8(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 98건(긍정 93%) · 구글 ★4.8(6개)",
     "recentReviews": [
       {
         "date": "구글 · 6달 전",
@@ -50309,7 +48206,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 1,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -50317,7 +48214,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 106건(긍정 95%) · 구글 ★5.0(1개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 106건(긍정 90%) · 구글 ★5.0(리뷰 1개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -50354,7 +48251,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -50362,7 +48259,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 111건(긍정 92%) · 구글 ★4.8(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 111건(긍정 93%) · 구글 ★4.8(4개)",
     "recentReviews": [
       {
         "date": "구글 · 2주 전",
@@ -50412,7 +48309,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 116건(긍정 87%) · 구글 ★4.5(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 116건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 3년 전 (2023년경)",
@@ -50471,11 +48368,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "recentReviews": [
       {
         "date": "2026-11-09",
-        "text": "제주상회 즉석판매제조가공업, 솔고바이오메디칼... 즉석판매제조가공업, 영주상회 즉석판매제조가공업, 유진식품 즉석판매제조가공업. 등의 업체가 있습니다. 50m 250m 부산 서구...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-09",
         "text": "영주상회 즉석판매제조가공업, 해피셀 바이오 건강기능식품일반판매업, 제주상회 즉석판매제조가공업, 솔고바이오메디칼 건강기능식품일반판매업, 만복떡집 즉석판매제조가공업, 세븐일레븐 부산에코펠...",
         "tag": "최신리뷰"
       }
@@ -50529,57 +48421,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "googleMapsUri": "https://maps.google.com/?cid=15122484060592154911&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
-    "id": "nv-8ef7ed42",
-    "sourceType": "naver_only",
-    "status": "hidden",
-    "discoveredDate": "2026-12-10",
-    "graduatedDate": "",
-    "name": "시골추어탕 (장림동)",
-    "gu": "사하구",
-    "dong": "장림동",
-    "address": "부산광역시 사하구 장림시장5길 174",
-    "lat": 35.079613,
-    "lng": 128.969578,
-    "category": "노포·한식",
-    "signatureMenu": "추어탕",
-    "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfoFygEFXgHcWkpGqCIrxdGb47LKrSIQ1cEzLdMXqStMebGyZmBsYo-bAThasi9cAO9fqLdQ_Dw37sh-H6N1T8RuYZRUFZINow04692D543SRq-hIm7cXJ-qQnJsV_q6VY5umI0=s4800-w640",
-    "priceRange": "1원 ~ 10,000원",
-    "openHours": "월요일: 오전 10:00 ~ 오후 9:00",
-    "naverReviewCount": 143,
-    "naverRating": 4.6,
-    "googleReviewCount": 60,
-    "googleRating": 4.5,
-    "recentPositiveRate": 89,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 1,
-    "youtubeChannel": "",
-    "youtubeVideoTitle": "",
-    "youtubeVideoUrl": "",
-    "youtubeViews": 0,
-    "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 89%) · 구글 ★4.5(60개)",
-    "recentReviews": [
-      {
-        "date": "구글 · 3년 전 (2023년경)",
-        "text": "근처사는분들은 다 아는 맛집입니다. 고기를 두툼하게 썰어서 씹는맛이 좋고 순대도 진짜 창자로 만든 맛있는 순대입니다. 내장도 잘 손질돼서 맛있습니다. 국물베이스는 뽀얀사골국물인데 진짜옛날돼지국밥의 돼지향 가득한 그 ...",
-        "tag": "구글 ★4"
-      },
-      {
-        "date": "구글 · 3년 전 (2023년경)",
-        "text": "맛있습니다\n특별하진 않아도 기본에 충실한 느낌\n밑반찬도 양껏주시고 밥양도 많아요~",
-        "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-19",
-        "text": "청도밥집 시골추어탕선지국 구수한 추어탕부터 선지국... 잘 먹겠습니다^^^ 바삭바삭 고소한 별미, 추어만두! 추어탕만 먹기에는... 별미인듯^^^ 부산에선 돌솥비빔밥이라고 하는데 ㅎㅎ 돌솥비빔밥의 비주얼을....",
-        "tag": "최신리뷰"
-      }
-    ],
-    "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1251708439369420556&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
-  },
-  {
     "id": "nv-3526a7fb",
     "sourceType": "naver_only",
     "status": "hidden",
@@ -50596,19 +48437,19 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJN4dQkKgHVCUtP9Y2_VezMGRE6-t9mX1rbb3re7vKgT3cAVWgyUtgds1Ych5vVXoR0nB9Ot_IGJfxc8ZgckT322WSRKKtrsoPBN64cv-13K7F_SOHFqn-Q9N89KX0N9x6sxQA=s4800-w640",
     "priceRange": "10,000원 ~ 20,000원",
     "openHours": "월요일: 오전 10:30 ~ 오후 8:00",
-    "naverReviewCount": 143,
+    "naverReviewCount": 106,
     "naverRating": 4.6,
     "googleReviewCount": 67,
     "googleRating": 4.4,
-    "recentPositiveRate": 88,
-    "recentReviewCount30d": 1,
-    "recentReviewCount6m": 1,
+    "recentPositiveRate": 89,
+    "recentReviewCount30d": 0,
+    "recentReviewCount6m": 2,
     "youtubeChannel": "",
     "youtubeVideoTitle": "",
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 143건(긍정 88%) · 구글 ★4.4(67개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 106건(긍정 89%) · 구글 ★4.4(67개)",
     "recentReviews": [
       {
         "date": "구글 · 4주 전",
@@ -50621,14 +48462,15 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★4"
       },
       {
-        "date": "2026-11-19",
-        "text": "청도밥집 시골추어탕선지국 구수한 추어탕부터 선지국... 잘 먹겠습니다^^^ 바삭바삭 고소한 별미, 추어만두! 추어탕만 먹기에는... 별미인듯^^^ 부산에선 돌솥비빔밥이라고 하는데 ㅎㅎ 돌솥비빔밥의 비주얼을....",
-        "tag": "최신리뷰"
+        "date": "2026-10-10",
+        "text": "강서구 대저동에는 타일을 전문적으로 파는 소매상들이 즐비해요!... 정말시골 시럽넹 ㅋㅋ 그래서 강서구 대저맛집 시골추어탕 이죵 ㅎ... 강서구 대저맛집 시골추어탕 밑반찬이 들입니다! 줙이죠! 추어탕집...",
+        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=9758276353954820464&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "isMultiBranch": true
+    "isMultiBranch": true,
+    "branchCountUnavailable": false
   },
   {
     "id": "nv-a010d747",
@@ -50651,7 +48493,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 6,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -50659,7 +48501,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 159건(긍정 92%) · 구글 ★4.8(6개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 159건(긍정 93%) · 구글 ★4.8(6개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -50741,7 +48583,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 41,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -50749,7 +48591,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 173건(긍정 86%) · 구글 ★4.3(41개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 173건(긍정 87%) · 구글 ★4.3(41개)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -50804,11 +48646,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-11-20",
         "text": "브랜드이며 부산권 기준으로 해서 본점인듯 보입니다. 신축 건물 1층에는, 사진 속 좌측부터 해서 하이오커피, 무인 아이스크림 가게, 임창정 파절이 세겹살 본점, 삼식이네 분식 등의 메뉴가 있어서 식사부터.....",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-02",
-        "text": "삼식이네분식 정관 모전리 분식집... 주소: 부산광역시 기장군 정관읍 정관1로 18 125동 102호 (지번주소 : 부산... 7,500원 삼식이김밥 3,500원 참치김밥 4,500원 땡초멸치김밥 4,500...",
         "tag": "최신리뷰"
       },
       {
@@ -50886,7 +48723,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 38,
     "googleRating": 4.3,
-    "recentPositiveRate": 86,
+    "recentPositiveRate": 87,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -50894,7 +48731,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 182건(긍정 86%) · 구글 ★4.3(38개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 182건(긍정 87%) · 구글 ★4.3(38개)",
     "recentReviews": [
       {
         "date": "구글 · 2달 전",
@@ -50941,7 +48778,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 4,
     "googleRating": 4.8,
-    "recentPositiveRate": 92,
+    "recentPositiveRate": 93,
     "recentReviewCount30d": 3,
     "recentReviewCount6m": 3,
     "youtubeChannel": "",
@@ -50949,7 +48786,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 235건(긍정 92%) · 구글 ★4.8(4개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 235건(긍정 93%) · 구글 ★4.8(4개)",
     "recentReviews": [
       {
         "date": "구글 · 7달 전",
@@ -51051,7 +48888,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 28,
     "googleRating": 4.6,
-    "recentPositiveRate": 90,
+    "recentPositiveRate": 91,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -51059,7 +48896,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 266건(긍정 90%) · 구글 ★4.6(28개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 266건(긍정 91%) · 구글 ★4.6(28개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",
@@ -51101,7 +48938,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 2,
     "googleRating": 5.0,
-    "recentPositiveRate": 95,
+    "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 2,
     "youtubeChannel": "",
@@ -51109,7 +48946,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 95%) · 구글 ★5.0(2개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [
       {
         "date": "구글 · 2년 전 (2024년경)",
@@ -51119,11 +48956,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       {
         "date": "2026-10-27",
         "text": "오늘은 밀면이 먹고 싶어 혁신도시 팔봉밀면에 찾아왔다. 부산 살 때는 밀면 참 많이 먹었는데 진주에선 자연스레 밀면을 안 먹게 되다가 갑자기 땡겨서 찾아오게 되었다. 나는 물밀면밖에 먹지 않아...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-09-23",
-        "text": "13,부산밀면 부산연제구연수로87번길21,051-852-1508 14,부잣집밀면 부산진구새싹로8번길32,051... 89,유진옥 부산진구서전로57번길7,11시반~9,0507-1431-9477 90.팔봉밀면 ...",
         "tag": "최신리뷰"
       }
     ],
@@ -51151,7 +48983,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "naverRating": 4.6,
     "googleReviewCount": 12,
     "googleRating": 4.5,
-    "recentPositiveRate": 88,
+    "recentPositiveRate": 89,
     "recentReviewCount30d": 1,
     "recentReviewCount6m": 1,
     "youtubeChannel": "",
@@ -51159,7 +48991,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 278건(긍정 88%) · 구글 ★4.5(12개)",
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 278건(긍정 89%) · 구글 ★4.5(12개)",
     "recentReviews": [
       {
         "date": "구글 · 1년 전 (2025년경)",

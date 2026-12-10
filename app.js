@@ -109,6 +109,9 @@ const els = {
   drawerPositiveRate: document.getElementById("drawerPositiveRate"),
   drawerYtViews: document.getElementById("drawerYtViews"),
   drawerNote: document.getElementById("drawerNote"),
+  drawerInfoGrid: document.getElementById("drawerInfoGrid"),
+  drawerPriceBox: document.getElementById("drawerPriceBox"),
+  drawerHoursBox: document.getElementById("drawerHoursBox"),
   drawerPrice: document.getElementById("drawerPrice"),
   drawerHours: document.getElementById("drawerHours"),
   drawerYtMeta: document.getElementById("drawerYtMeta"),
@@ -202,9 +205,25 @@ function getSpotSourceType(spot) {
 }
 
 function formatShortDate(dateStr) {
-  if (!dateStr) return "26.12.08";
+  if (!dateStr) return "2026-12-08";
   const m = String(dateStr).match(/(\d{2,4})-(\d{2})-(\d{2})/);
-  return m ? `${m[1].slice(-2)}.${m[2]}.${m[3]}` : dateStr;
+  if (!m) return dateStr;
+  const yr = m[1].length === 2 ? `20${m[1]}` : m[1];
+  return `${yr}-${m[2]}-${m[3]}`;
+}
+
+function formatGoogleRating(spot) {
+  if (!spot.googleRating) return "";
+  const cnt = Number(spot.googleReviewCount || 0);
+  if (cnt >= 1 && cnt <= 2) {
+    return `★${spot.googleRating} (리뷰 ${cnt}개 기준)`;
+  }
+  return `★${spot.googleRating} (${cnt})`;
+}
+
+function isPlaceholderInfo(val) {
+  const s = String(val || "").trim();
+  return !s || s.includes("지도 확인") || s.includes("네이버 확인") || s === "현장 확인";
 }
 
 function getSpotLikeCount(spotId) {
@@ -538,9 +557,11 @@ function renderList() {
       const srcType = getSpotSourceType(spot);
       const likeCount = getSpotLikeCount(spot.id);
 
+      const shortMenuLabel = String(spot.signatureMenu || spot.category || "대표 메뉴").split(/[·,]/)[0].trim();
+      const emptyThumbHtml = `<div class="card-thumb-empty"><span class="no-photo-label">사진 없음</span><span class="no-photo-menu">${escapeHtml(shortMenuLabel)}</span></div>`;
       const thumbHtml = photoUrl
-        ? `<img class="card-thumb" src="${escapeHtml(photoUrl)}" alt="${cleanName}" loading="lazy" onerror="this.outerHTML='<div class=\\'card-thumb-fallback\\'>${getCategoryEmoji(spot.category)}</div>'" />`
-        : `<div class="card-thumb-fallback">${getCategoryEmoji(spot.category)}</div>`;
+        ? `<img class="card-thumb" src="${escapeHtml(photoUrl)}" alt="${cleanName}" loading="lazy" onerror="this.outerHTML='<div class=\\'card-thumb-empty\\'><span class=\\'no-photo-label\\'>사진 없음</span><span class=\\'no-photo-menu\\'>${escapeHtml(shortMenuLabel).replace(/'/g, "")}</span></div>'" />`
+        : emptyThumbHtml;
 
       const srcBadge = srcType === "google_only"
         ? `<span class="source-mini-badge gg">구글 단독</span>`
@@ -574,9 +595,9 @@ function renderList() {
               <h3 class="card-title">${cleanName}</h3>
               <p class="card-menu">${escapeHtml(spot.signatureMenu)}</p>
               <div class="card-metrics">
-                <span class="metric-chip">블로그 검색 <strong>${spot.naverReviewCount}건</strong></span>
+                <span class="metric-chip">블로그 검색 <strong>${spot.branchCountUnavailable ? "지점별 수치 없음" : `${spot.naverReviewCount}건`}</strong></span>
                 <span class="metric-chip positive">긍정 <strong>${spot.recentPositiveRate}%</strong></span>
-                ${spot.googleRating ? `<span class="metric-chip">구글 <strong>★${spot.googleRating} (${spot.googleReviewCount || 0})</strong></span>` : (srcType === "combo" && spot.youtubeViews ? `<span class="metric-chip">유튜브 <strong>${formatViews(spot.youtubeViews)}</strong></span>` : "")}
+                ${spot.googleRating ? `<span class="metric-chip">구글 <strong>${formatGoogleRating(spot)}</strong></span>` : (srcType === "combo" && spot.youtubeViews ? `<span class="metric-chip">유튜브 <strong>${formatViews(spot.youtubeViews)}</strong></span>` : "")}
               </div>
             </div>
             ${thumbHtml}
@@ -594,13 +615,14 @@ function renderList() {
   els.restaurantList.innerHTML = cardsHtml + loadMoreHtml;
 }
 
-// Render Map Markers
+// Render Map Markers (목록 표시 단위 visibleLimit와 동일하게 동기화)
 function renderMarkers() {
   if (!markerLayer) return;
   markerLayer.clearLayers();
   markersById.clear();
 
-  state.filteredSpots.forEach((spot) => {
+  const mapSpots = state.filteredSpots.slice(0, state.visibleLimit);
+  mapSpots.forEach((spot) => {
     const isGrad = spot.status === "graduated";
     const tier = isGrad ? "tier-grad" : getTierClass(spot.hiddenScore);
     const isActive = state.selectedSpotId === spot.id;
@@ -706,10 +728,10 @@ function openDetailDrawer(spot) {
   els.drawerScore.textContent = spot.hiddenScore;
   els.drawerCountLabel.textContent = "블로그 검색량";
   els.drawerReviewsTitle.textContent = "최근 네이버·구글 리뷰 요약";
-  els.drawerNaverCount.textContent = `${spot.naverReviewCount}건`;
+  els.drawerNaverCount.textContent = spot.branchCountUnavailable ? "지점별 수치 없음" : `${spot.naverReviewCount}건`;
   els.drawerPositiveRate.textContent = `${spot.recentPositiveRate}%`;
   if (spot.googleRating) {
-    els.drawerYtViews.textContent = `★${spot.googleRating} (${spot.googleReviewCount || 0})`;
+    els.drawerYtViews.textContent = formatGoogleRating(spot);
   } else {
     els.drawerYtViews.textContent = srcType === "naver_only" ? "단독발굴" : formatViews(spot.youtubeViews);
   }
@@ -719,18 +741,46 @@ function openDetailDrawer(spot) {
     els.drawerNote.textContent = spot.curatorNote;
   } else {
     const gPart = spot.googleRating >= 4.1
-      ? `구글 ★${spot.googleRating}(${spot.googleReviewCount || 0}개)`
+      ? `구글 ${formatGoogleRating(spot)}`
       : "구글 미등록 노포";
+    const blogPart = spot.branchCountUnavailable
+      ? `지점별 블로그 수치 없음(긍정 ${spot.recentPositiveRate}%)`
+      : `네이버 블로그 검색량 ${spot.naverReviewCount}건(긍정 ${spot.recentPositiveRate}%)`;
     if (srcType === "combo") {
-      els.drawerNote.textContent = `유튜브(${spot.youtubeChannel || "로컬채널"}) 발굴 · 네이버 블로그 검색량 ${spot.naverReviewCount}건(긍정 ${spot.recentPositiveRate}%) · ${gPart}`;
+      els.drawerNote.textContent = `유튜브(${spot.youtubeChannel || "로컬채널"}) 발굴 · ${blogPart} · ${gPart}`;
     } else if (srcType === "naver_only") {
-      els.drawerNote.textContent = `네이버 단독 역발굴 · 네이버 블로그 검색량 ${spot.naverReviewCount}건(긍정 ${spot.recentPositiveRate}%) · ${gPart}`;
+      els.drawerNote.textContent = `네이버 단독 역발굴 · ${blogPart} · ${gPart}`;
     } else {
-      els.drawerNote.textContent = `구글 단독 역발굴 · ${gPart} · 네이버 블로그 검색량 ${spot.naverReviewCount}건 (네이버 실존 확인됨)`;
+      els.drawerNote.textContent = `구글 단독 역발굴 · ${gPart} · ${blogPart}`;
     }
   }
-  els.drawerPrice.textContent = spot.priceRange || "현장 확인";
-  els.drawerHours.textContent = spot.openHours || "방문 전 네이버 확인";
+
+  // 가격대 / 영업시간: 실제 값이 있는 항목만 표시 (빈 플레이스홀더 숨김)
+  const hasPrice = !isPlaceholderInfo(spot.priceRange);
+  const hasHours = !isPlaceholderInfo(spot.openHours);
+  if (els.drawerPriceBox) els.drawerPriceBox.classList.toggle("hidden", !hasPrice);
+  if (els.drawerHoursBox) els.drawerHoursBox.classList.toggle("hidden", !hasHours);
+  if (els.drawerInfoGrid) els.drawerInfoGrid.classList.toggle("hidden", !hasPrice && !hasHours);
+  if (hasPrice) els.drawerPrice.textContent = spot.priceRange;
+  if (hasHours) {
+    const rawHours = String(spot.openHours).trim();
+    const lines = rawHours.split(/\s*[|/;\n]\s*/).filter(Boolean);
+    if (lines.length > 1) {
+      els.drawerHours.innerHTML = `
+        <details class="hours-details">
+          <summary>${escapeHtml(lines[0])} (전체 요일 ▾)</summary>
+          <div class="hours-details-body">${lines.map((l) => escapeHtml(l)).join("<br/>")}</div>
+        </details>
+      `;
+    } else {
+      els.drawerHours.innerHTML = `
+        <details class="hours-details">
+          <summary>${escapeHtml(rawHours)} ▾</summary>
+          <div class="hours-details-body">※ 등록된 기준 요일 정보입니다. 다른 요일·브레이크타임은 아래 지도 버튼에서 확인하세요.</div>
+        </details>
+      `;
+    }
+  }
 
   if (srcType !== "combo") {
     els.drawerYtCard.classList.add("hidden");
@@ -760,7 +810,7 @@ function openDetailDrawer(spot) {
 
   const reviews = spot.recentReviews && spot.recentReviews.length > 0
     ? spot.recentReviews
-    : [{ date: "최근", text: spot.curatorNote, tag: "직접등록" }];
+    : [{ date: "안내", text: "가게명·지역과 직접 일치하는 블로그 리뷰 요약이 아직 부족합니다. 아래 네이버·구글 지도에서 최신 리뷰를 확인해 주세요.", tag: "지도확인" }];
 
   els.drawerReviewsList.innerHTML = reviews
     .map(
@@ -1226,6 +1276,7 @@ function bindEvents() {
     if (loadMore) {
       state.visibleLimit += 40;
       renderList();
+      renderMarkers();
       return;
     }
     const heart = e.target.closest(".card-heart");
