@@ -1140,9 +1140,19 @@ button, input, select, textarea {
 }
 
 .no-photo-label {
-  font-size: 9.5px;
+  font-size: 10px;
   font-weight: 700;
   color: var(--ink-light);
+}
+
+.no-photo-icon {
+  font-size: 16px;
+  opacity: 0.45;
+  line-height: 1;
+}
+
+.info-grid.single-col {
+  grid-template-columns: 1fr;
 }
 
 .no-photo-menu {

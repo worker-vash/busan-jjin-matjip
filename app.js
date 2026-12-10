@@ -534,8 +534,9 @@ function flyToRegion(gu, dong) {
 function applyFilters() {
   state.visibleLimit = 40;
   const q = state.searchQuery.trim().toLowerCase();
+  const qTokens = q ? q.split(/\s+/).filter(Boolean) : [];
 
-  let list = state.allSpots.filter((spot) => {
+  const matchesSpot = (spot, ignoreRegion = false) => {
     if (state.hiddenIds.has(spot.id)) return false;
     if (
       state.standaloneOnly &&
@@ -546,20 +547,22 @@ function applyFilters() {
     const isGrad = spot.status === "graduated";
     if (isGrad && !state.includeGraduated) return false;
     if (state.selectedSource !== "all" && getSpotSourceType(spot) !== state.selectedSource) return false;
-    if (state.selectedGu !== "전체" && spot.gu !== state.selectedGu) return false;
-    if (state.selectedDong !== "전체" && spot.dong !== state.selectedDong) return false;
+    if (!ignoreRegion) {
+      if (state.selectedGu !== "전체" && spot.gu !== state.selectedGu) return false;
+      if (state.selectedDong !== "전체" && spot.dong !== state.selectedDong) return false;
+    }
     if (state.selectedCategory !== "전체" && spot.category !== state.selectedCategory) return false;
-    // 명예졸업(과거 숨은맛집 -> 현재 유명맛집) 항목은 '함께 보기'가 켜져 있으면 리뷰 상한 슬라이더에 가려지지 않고 보존됨!
     if (!isGrad && state.maxReviews < 300 && spot.naverReviewCount > state.maxReviews) return false;
     if (!isGrad && state.max6mReviews < 999 && Number(spot.recentReviewCount6m || 0) > state.max6mReviews) return false;
-    if (spot.recentPositiveRate < state.minPositiveRate) return false;
+    if (state.minPositiveRate > 0 && (spot.positiveRateUnavailable || spot.recentPositiveRate < state.minPositiveRate)) return false;
     if (state.bookmarksOnly && !state.bookmarks.has(spot.id)) return false;
 
-    if (q) {
+    if (qTokens.length > 0) {
       const hay = [
         spot.name,
         spot.gu,
         spot.dong,
+        spot.address,
         spot.category,
         spot.signatureMenu,
         spot.youtubeChannel,
@@ -567,10 +570,29 @@ function applyFilters() {
       ]
         .join(" ")
         .toLowerCase();
-      if (!hay.includes(q)) return false;
+      if (!qTokens.every((tok) => hay.includes(tok))) return false;
     }
     return true;
-  });
+  };
+
+  let list = state.allSpots.filter((spot) => matchesSpot(spot, false));
+
+  // 검색어가 있는데 현재 구/동 필터 때문에 0건이면 자동으로 '부산 전체'로 확장해 검색 차단 방지
+  if (qTokens.length > 0 && list.length === 0 && state.selectedGu !== "전체") {
+    const allBusanList = state.allSpots.filter((spot) => matchesSpot(spot, true));
+    if (allBusanList.length > 0) {
+      const prevGu = state.selectedGu;
+      state.selectedGu = "전체";
+      state.selectedDong = "전체";
+      els.guSelect.value = "전체";
+      updateDongSelect("전체");
+      document.querySelectorAll("#guQuickChips .chip").forEach((c) => {
+        c.classList.toggle("active", c.dataset.gu === "전체");
+      });
+      list = allBusanList;
+      showToast(`🔍 '${prevGu}'에 결과가 없어 '부산 전체'로 자동 검색했습니다.`);
+    }
+  }
 
   // Sort
   if (state.sortBy === "score") {
@@ -628,10 +650,9 @@ function renderList() {
       const srcType = getSpotSourceType(spot);
       const likeCount = getSpotLikeCount(spot.id);
 
-      const shortMenuLabel = String(spot.signatureMenu || spot.category || "대표 메뉴").split(/[·,]/)[0].trim();
-      const emptyThumbHtml = `<div class="card-thumb-empty"><span class="no-photo-label">사진 없음</span><span class="no-photo-menu">${escapeHtml(shortMenuLabel)}</span></div>`;
+      const emptyThumbHtml = `<div class="card-thumb-empty"><span class="no-photo-icon" aria-hidden="true">📷</span><span class="no-photo-label">사진 없음</span></div>`;
       const thumbHtml = photoUrl
-        ? `<img class="card-thumb" src="${escapeHtml(photoUrl)}" alt="${cleanName}" loading="lazy" onerror="this.outerHTML='<div class=\\'card-thumb-empty\\'><span class=\\'no-photo-label\\'>사진 없음</span><span class=\\'no-photo-menu\\'>${escapeHtml(shortMenuLabel).replace(/'/g, "")}</span></div>'" />`
+        ? `<img class="card-thumb" src="${escapeHtml(photoUrl)}" alt="${cleanName}" loading="lazy" onerror="this.outerHTML='<div class=\\'card-thumb-empty\\'><span class=\\'no-photo-icon\\' aria-hidden=\\'true\\'>📷</span><span class=\\'no-photo-label\\'>사진 없음</span></div>'" />`
         : emptyThumbHtml;
 
       const srcBadge = srcType === "google_only"
@@ -815,7 +836,7 @@ function openDetailDrawer(spot) {
     const gPart = spot.googleRating >= 4.1
       ? `구글 ${formatGoogleRating(spot)}`
       : "구글 미등록 노포";
-    const posText = spot.positiveRateUnavailable ? "긍정률 없음" : `긍정 ${spot.recentPositiveRate}%`;
+    const posText = spot.positiveRateUnavailable ? "긍정률 없음 · 가산점 제외" : `긍정 ${spot.recentPositiveRate}%`;
     const blogPart = spot.branchCountUnavailable
       ? `지점별 블로그 수치 없음(${posText})`
       : `네이버 블로그 검색량 ${spot.naverReviewCount}건(${posText})`;
@@ -828,14 +849,17 @@ function openDetailDrawer(spot) {
     }
   }
 
-  // 가격대 / 영업시간: 실제 완전한 값이 있는 항목만 표시 (빈 값·월요일 한 줄만 있는 불완전 영업시간 숨김)
+  // 가격대 / 영업시간: 가격대는 실제 값이 있을 때만 표시, 영업시간은 항상 항목을 유지하되 불완전/미제공 시 '영업시간 정보 없음' 명시
   const hasPrice = !isPlaceholderInfo(spot.priceRange);
-  const hasHours = !isIncompleteHours(spot.openHours);
+  const hasCompleteHours = !isIncompleteHours(spot.openHours);
   if (els.drawerPriceBox) els.drawerPriceBox.classList.toggle("hidden", !hasPrice);
-  if (els.drawerHoursBox) els.drawerHoursBox.classList.toggle("hidden", !hasHours);
-  if (els.drawerInfoGrid) els.drawerInfoGrid.classList.toggle("hidden", !hasPrice && !hasHours);
+  if (els.drawerHoursBox) els.drawerHoursBox.classList.remove("hidden");
+  if (els.drawerInfoGrid) {
+    els.drawerInfoGrid.classList.remove("hidden");
+    els.drawerInfoGrid.classList.toggle("single-col", !hasPrice);
+  }
   if (hasPrice) els.drawerPrice.textContent = spot.priceRange;
-  if (hasHours) {
+  if (hasCompleteHours) {
     const rawHours = String(spot.openHours).trim();
     const lines = rawHours.split(/\s*[|/;\n]\s*/).filter(Boolean);
     if (lines.length > 1) {
@@ -846,13 +870,10 @@ function openDetailDrawer(spot) {
         </details>
       `;
     } else {
-      els.drawerHours.innerHTML = `
-        <details class="hours-details">
-          <summary>${escapeHtml(rawHours)} ▾</summary>
-          <div class="hours-details-body">※ 등록된 기준 요일 정보입니다. 다른 요일·브레이크타임은 아래 지도 버튼에서 확인하세요.</div>
-        </details>
-      `;
+      els.drawerHours.innerHTML = `<strong>${escapeHtml(rawHours)}</strong>`;
     }
+  } else {
+    els.drawerHours.innerHTML = `<span style="color:var(--ink-muted);font-size:12.5px;font-weight:600;">영업시간 정보 없음 (아래 지도에서 확인)</span>`;
   }
 
   if (srcType !== "combo") {

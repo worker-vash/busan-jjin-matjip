@@ -136,9 +136,9 @@ function calculateHiddenScore(item) {
     rarityScore = Math.max(5, 13 - ((nCnt - 250) / 150) * 8);
   }
 
-  // 2) 품질·긍정률 점수 (최대 40점): 긍정률 + 구글 실제 평점 가중 (지점별 수치 없음/리뷰 1~2개는 보수 반영)
+  // 2) 품질·긍정률 점수 (최대 40점): 긍정률 + 구글 실제 평점 가중 (지점별 수치 없음 시 긍정률 기여 0점 제외)
   const sentimentPart = item.positiveRateUnavailable
-    ? 12
+    ? 0
     : Math.max(0, Math.min(30, ((pos - 72) / 26) * 30));
   const googlePart = gRat >= 4.1 && gCnt >= 3
     ? 4 + ((Math.min(gRat, 5.0) - 4.1) / 0.9) * 6 // 4~10점
