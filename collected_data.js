@@ -43,7 +43,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "googleMapsUri": "https://maps.google.com/?cid=6156245070336738059&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "discoveredDate": "2026-12-08",
     "status": "hidden",
-    "recentReviewCount6m": 6
+    "recentReviewCount6m": 6,
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-f68227cb",
@@ -87,7 +88,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "googleMapsUri": "https://maps.google.com/?cid=16406684996582251514&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "discoveredDate": "2026-12-08",
     "status": "hidden",
-    "recentReviewCount6m": 4
+    "recentReviewCount6m": 4,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1989aafe",
@@ -136,7 +138,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "googleMapsUri": "https://maps.google.com/?cid=2069752645255673625&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "discoveredDate": "2026-12-08",
     "status": "hidden",
-    "recentReviewCount6m": 2
+    "recentReviewCount6m": 2,
+    "positiveRateUnavailable": false
   },
   {
     "id": "gg-3f7ee193",
@@ -186,7 +189,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "recentReviewCount6m": 4
+    "recentReviewCount6m": 4,
+    "positiveRateUnavailable": false
   },
   {
     "id": "gg-8a85dcac",
@@ -241,7 +245,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "recentReviewCount6m": 9
+    "recentReviewCount6m": 9,
+    "positiveRateUnavailable": false
   },
   {
     "id": "gg-91792c42",
@@ -291,7 +296,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "recentReviewCount6m": 1
+    "recentReviewCount6m": 1,
+    "positiveRateUnavailable": false
   },
   {
     "id": "gg-c9cf3a15",
@@ -336,7 +342,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "recentReviewCount6m": 1
+    "recentReviewCount6m": 1,
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-d517e88d",
@@ -381,7 +388,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8453950704555534470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8453950704555534470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-8cca307f",
@@ -420,7 +428,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "최근긍정"
       }
     ],
-    "isAutoCollected": true
+    "isAutoCollected": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-f645deb6",
@@ -470,7 +479,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=783599926350510254&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=783599926350510254&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-4b9f1759",
@@ -525,7 +535,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13268950471523485181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13268950471523485181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-b1c9c9df",
@@ -575,7 +586,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3506314555765863123&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3506314555765863123&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-fc7b1fbb",
@@ -630,7 +642,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9565608307032065362&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9565608307032065362&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-4537008e",
@@ -675,7 +688,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13106479551349033804&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13106479551349033804&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-c7b88578",
@@ -730,7 +744,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3356431791421142236&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3356431791421142236&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-9825065b",
@@ -780,7 +795,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6079277617650913549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6079277617650913549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-4ef43c1d",
@@ -820,7 +836,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16629471570566432044&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16629471570566432044&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-d4d9cb63",
@@ -870,7 +887,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16779293124748961786&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16779293124748961786&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-8f163126",
@@ -920,7 +938,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=709393212299266710&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=709393212299266710&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-81d9b764",
@@ -970,7 +989,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6966725659714284402&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6966725659714284402&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-798fd40c",
@@ -1015,7 +1035,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9024657521922480713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9024657521922480713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4784294f",
@@ -1060,7 +1081,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=797079309750838012&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=797079309750838012&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c928633f",
@@ -1115,7 +1137,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6114388222533376754&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6114388222533376754&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-40b94796",
@@ -1160,7 +1183,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16820392720260721944&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16820392720260721944&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-00fa845a",
@@ -1205,7 +1229,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3269071035732072915&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3269071035732072915&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3b3fe238",
@@ -1255,7 +1280,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18054282461258473057&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18054282461258473057&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3392a611",
@@ -1310,7 +1336,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3672529732495925996&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3672529732495925996&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-41bcf9eb",
@@ -1365,7 +1392,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15273613268076461431&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15273613268076461431&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8d9dd562",
@@ -1420,7 +1448,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1726907620019867909&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1726907620019867909&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c1501f11",
@@ -1454,7 +1483,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6756924584131849467&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6756924584131849467&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a5ee9247",
@@ -1499,7 +1529,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2759829347135150357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2759829347135150357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c2cedeba",
@@ -1554,7 +1585,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2332693727026810531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2332693727026810531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dcb31601",
@@ -1594,7 +1626,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1116072495391179568&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1116072495391179568&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-70cb9253",
@@ -1644,7 +1677,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17448518583909848500&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17448518583909848500&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-48d52916",
@@ -1689,7 +1723,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3465266955236565577&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3465266955236565577&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3ebd0210",
@@ -1734,7 +1769,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11230416066192736005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11230416066192736005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-45701928",
@@ -1784,7 +1820,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7591649253646942883&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7591649253646942883&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-86b279a7",
@@ -1834,7 +1871,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16681957495263602621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16681957495263602621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ac45cc13",
@@ -1871,15 +1909,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "국수 가성비 ㅅㅌㅊ",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-26",
-        "text": "용호동 마카식당 위치와 분위기 부산 남구 용호로 174, 1층 영업시간 : 10:30 ~ 22:00 월요일 정기휴무... 10,000원 마카국밥(돼지국밥) : 9,000원 순대국밥(고기순대) : 9,000원...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17924227764786613901&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17924227764786613901&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ffb418ba",
@@ -1929,7 +1963,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10309572646986260961&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10309572646986260961&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7a7b98e5",
@@ -1963,7 +1998,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 37건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10068237531346290531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10068237531346290531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0e39c906",
@@ -2008,7 +2044,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14217274256109504405&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14217274256109504405&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-11a80bf4",
@@ -2050,7 +2087,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=623178754081548363&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9a89abec",
@@ -2100,7 +2138,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14793898036335471694&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14793898036335471694&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f8a99922",
@@ -2145,7 +2184,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3067008967746147332&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3067008967746147332&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5e06ce89",
@@ -2190,7 +2230,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10909474605753607616&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10909474605753607616&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2d826036",
@@ -2224,7 +2265,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 42건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4265262917050764066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4265262917050764066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ff03bc43",
@@ -2279,7 +2321,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=33156152801630371&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=33156152801630371&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ea1dadd4",
@@ -2324,7 +2367,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11116509759799476762&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11116509759799476762&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0a9f6673",
@@ -2369,7 +2413,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7696347784854033785&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7696347784854033785&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-33c7673c",
@@ -2419,7 +2464,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9515796420686645678&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9515796420686645678&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0efddf48",
@@ -2469,7 +2515,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11190912655743147269&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11190912655743147269&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c2e35d7c",
@@ -2519,7 +2566,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6758476091529050861&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6758476091529050861&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-44d84ecd",
@@ -2574,7 +2622,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3692137753799957816&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3692137753799957816&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1c46c333",
@@ -2624,7 +2673,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10856561758295774941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10856561758295774941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-972c9c4e",
@@ -2664,7 +2714,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2660972871523206424&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2660972871523206424&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c7b4e303",
@@ -2714,7 +2765,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16918534372929197632&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16918534372929197632&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f6aed94f",
@@ -2764,7 +2816,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=575588929569292668&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=575588929569292668&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6c48acfd",
@@ -2814,7 +2867,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1775194666197467242&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1775194666197467242&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-64bd06ce",
@@ -2864,7 +2918,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6675497036714482721&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6675497036714482721&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-810507da",
@@ -2914,7 +2969,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16360558105262877192&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16360558105262877192&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-54dab557",
@@ -2964,7 +3020,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8685300635228020189&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8685300635228020189&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-69724f5c",
@@ -3014,7 +3071,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5467013352998836635&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5467013352998836635&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-afe941d2",
@@ -3054,7 +3112,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14459120311460385298&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14459120311460385298&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f239559a",
@@ -3094,7 +3153,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7603306942944278626&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7603306942944278626&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-749ba7bc",
@@ -3144,7 +3204,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14811115036163822187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14811115036163822187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1601f6e8",
@@ -3178,7 +3239,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 65건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15614149635624923374&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15614149635624923374&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-49c70698",
@@ -3228,7 +3290,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3869202197147850118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3869202197147850118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e1243982",
@@ -3283,7 +3346,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16529496955207927480&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16529496955207927480&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e6ba754e",
@@ -3338,7 +3402,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12230864967756424549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12230864967756424549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cd4b3f0e",
@@ -3388,7 +3453,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5898278373308438232&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5898278373308438232&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-82346fa4",
@@ -3438,7 +3504,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9350890840508632200&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9350890840508632200&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0c09427b",
@@ -3488,7 +3555,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7848715755181826714&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7848715755181826714&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a27ee64e",
@@ -3503,7 +3571,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.088127,
     "lng": 128.911822,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "추어탕",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqqqmpdJc9Fn5ODkw-0U1J9ynXsINWyo9Jh8yGRvVJ4-hl4SaNBMD3aGzSdjAUEYQPAgUUb2-JIz6W-sjzPYciJ955mNPF-8nw4aWVHdn0BcKPVsJHfBpdTL3aGSV0v2cAlXEB=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -3533,7 +3601,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6305722507233742987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6305722507233742987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-69b41040",
@@ -3583,7 +3652,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7748642710663930188&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7748642710663930188&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-53286c22",
@@ -3633,7 +3703,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6576178128048309671&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6576178128048309671&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-08196c95",
@@ -3673,7 +3744,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13177483094094885512&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13177483094094885512&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3c5f74a9",
@@ -3723,7 +3795,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13630241026671581543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13630241026671581543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3de3c850",
@@ -3778,7 +3851,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4828175973457616579&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4828175973457616579&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f04ad123",
@@ -3823,7 +3897,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9174684863338887422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9174684863338887422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-564b87c4",
@@ -3873,7 +3948,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1497494539518097481&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1497494539518097481&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3796fbc8",
@@ -3930,7 +4006,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=14330684292864308791&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-134be655",
@@ -3972,7 +4049,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=12764109532794362536&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-49e46651",
@@ -4022,7 +4100,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8512846676327941814&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8512846676327941814&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8dccde61",
@@ -4037,7 +4116,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.243633,
     "lng": 129.094151,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "밀면",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmPW11PtzD6i5L8lxnzhKvOuPEqEXe4d0DDAqvuQ1pLWp28pEGqmBeEG-HZ2ISvg_L1ZBMB2WcNnVAGtYzB0ZO1eSRBeQrLQqpwNPm7TxgMLgzJS0hrPnzAFiTQz-odaXHvgUi806Y5i0=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 10:30 ~ 오후 8:00",
@@ -4072,7 +4151,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11099384697618139829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11099384697618139829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b5d9c33b",
@@ -4087,7 +4167,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.130251,
     "lng": 129.048247,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "전골",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDsE6S4IeOaTeknjc1C1ZsXeaJxC0spYklFt6Q6cs_ddNIQsj5Ghhs9sIvNZ-9SKvdzHR0dJ_U6mr2KTJKkzSZnm3PddvEbYXWnkR3DnAzR-jDQhwn5lquwWWM_tzb-1n6T9_IgQ=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -4127,7 +4207,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16899317585038465226&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16899317585038465226&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f231c999",
@@ -4177,7 +4258,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3873228899005351418&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3873228899005351418&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-03bf4c72",
@@ -4227,7 +4309,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11642104782182562340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11642104782182562340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d0a0b109",
@@ -4282,7 +4365,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9387406368015299546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9387406368015299546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f13a30d8",
@@ -4332,7 +4416,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2727238414197172118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2727238414197172118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c5d7fb5c",
@@ -4377,7 +4462,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7204464349422386881&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7204464349422386881&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-45d1ad1d",
@@ -4427,7 +4513,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1418606512901810346&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1418606512901810346&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a27a6efd",
@@ -4482,7 +4569,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15265444650220339220&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15265444650220339220&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-43991180",
@@ -4532,7 +4620,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14485005356738522281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14485005356738522281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2a2588d1",
@@ -4582,7 +4671,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1715350071008335845&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1715350071008335845&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9cb43e2b",
@@ -4632,7 +4722,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17174934322140676787&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17174934322140676787&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-eea01d25",
@@ -4677,7 +4768,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11279207625601954576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11279207625601954576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-36e418f5",
@@ -4732,7 +4824,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10850277740670211601&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10850277740670211601&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-11c7b929",
@@ -4787,7 +4880,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3645097338515322304&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3645097338515322304&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f7fe87e9",
@@ -4802,7 +4896,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.098851,
     "lng": 128.958769,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "밀면",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQCtYAL6YkejojjfwZOHPSI8TU2flzt99lKXBm4O4ZhyndotI9niy7sGnu5qCkpczjG2vUKV24uEy6zfsxo3t2EdNT5Q4zHIt36uCSsT23BhjQmbpg6wH9-DKGzgbbYno4AnDPnwtXVpY=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 10:30 ~ 오후 9:00",
@@ -4842,7 +4936,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16557516070212586326&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16557516070212586326&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ad52a7a7",
@@ -4892,7 +4987,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17445699031820819340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17445699031820819340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-04cf731a",
@@ -4907,7 +5003,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.163951,
     "lng": 128.979419,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "칼국수",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfTM2w_0GwAjl3JMeGI_W9jn5m1M48Lg9dv690r8XVf19N5BhTKJTveje2c7hN5WC6-hkmf123fMw6MtN91PriTknAvUSvMqh8Mh1hza5ZwRaL6FupmvEadhR36hRJ_jNJT=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 11:00 ~ 오후 8:00",
@@ -4947,7 +5043,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17404707151824670777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17404707151824670777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-549c990c",
@@ -4997,7 +5094,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5103362338047788163&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5103362338047788163&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9b623fb2",
@@ -5047,7 +5145,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17899645621195027302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17899645621195027302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3ee5cc2b",
@@ -5097,7 +5196,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12308593911110422913&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12308593911110422913&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c62caf16",
@@ -5152,7 +5252,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3579112310799070163&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3579112310799070163&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-346dc99f",
@@ -5202,7 +5303,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15056499205697741736&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15056499205697741736&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d786a68f",
@@ -5252,7 +5354,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5033207678551782109&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5033207678551782109&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-611b036e",
@@ -5302,7 +5405,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13467047753765009010&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13467047753765009010&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5caea37f",
@@ -5357,7 +5461,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7938270521520115594&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7938270521520115594&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b0237f54",
@@ -5412,7 +5517,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8725001817553316029&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8725001817553316029&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c4607a6d",
@@ -5462,7 +5568,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13253086636756195288&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13253086636756195288&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fd698157",
@@ -5517,7 +5624,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1070066760108099788&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1070066760108099788&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a7e4cee7",
@@ -5572,7 +5680,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11236218782285863054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11236218782285863054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dba9dbac",
@@ -5587,7 +5696,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.156523,
     "lng": 129.119899,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "아구찜",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOfBNSaF2nq7YoCy7mZ-vLuSfmK3kuuxFIi2aGrPBjIQR-jIaXPATbfLgvc63Mtdig17_-ewcIV6I5_RhIT6vgY-BoEMOX0Pqf6pqtifWOmw42X--lHDYOcjQlswxNDN09CwTqwA=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -5617,7 +5726,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1338831755031182277&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1338831755031182277&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-19081730",
@@ -5662,7 +5772,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7243468888942720721&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7243468888942720721&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0b498346",
@@ -5717,7 +5828,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7296433156535783792&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7296433156535783792&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-960cb269",
@@ -5764,15 +5876,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-06",
         "text": "옥수관 위치: 부산 금정구 금강로380번길 38 1층 (우)46244 평점: ★ 4.0 (방문자 리뷰 26 · 블로그 29) 대표 메뉴: 곰탕 13,000원 / 한우꼬리곰탕 25,000원 그 외 메뉴: 육회...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-24",
-        "text": "부산 금정구 구서동 일대에는 골목과 주택가, 상가 밀집 구역 곳곳에 면 요리·찌개·구이·중식 등... 옥수관 (한식 / 1만~2만 원대) 구서동 금강로380번길 쪽에 자리한 식당으로, 주중 휴무일을 피해.....",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11280290029555434910&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11280290029555434910&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a4baef81",
@@ -5822,7 +5930,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9901549237303390965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9901549237303390965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-590cc4b2",
@@ -5877,7 +5986,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14766875558551054268&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14766875558551054268&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-df86a8b5",
@@ -5932,7 +6042,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16858930825734182782&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16858930825734182782&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-49d38eef",
@@ -5977,7 +6088,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15233524919551911096&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15233524919551911096&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-06d89837",
@@ -6011,7 +6123,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 128건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14955338168591961513&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14955338168591961513&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fa2848ef",
@@ -6066,7 +6179,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5635468105747096330&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5635468105747096330&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-52c67fc9",
@@ -6111,7 +6225,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4440389593574878551&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4440389593574878551&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c08f4770",
@@ -6166,7 +6281,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2138735379876658813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2138735379876658813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b5741a21",
@@ -6218,7 +6334,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=8946418019952658244&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d013106f",
@@ -6265,7 +6382,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=16681957495263602621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": true
+    "branchCountUnavailable": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9f230fe5",
@@ -6299,11 +6417,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 136건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [
       {
-        "date": "2026-12-09",
-        "text": "친구와 뭘 먹을까 이야기하다가 부산 사하구 신평동에 있는 신평만조로 향했어요. 조개구이도 있고... 신평역 9번 출구로 나와 맞은편 횡단보도를 건넌 뒤, 약 100m쯤 걷다가 골목으로 들어가면 1층에 만조가...",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-10-20",
         "text": "먹었읍니다 부캉이 보러 부산역 온 김에 이재모 피자 먹기 vs 이재모 피자 먹는 김에 부캉이 보기 이재모... 생각나요 신평 만조 추천드립니다 사실 이것도 블로그 쓰고 싶어서 사진은 가득 찍어놨네요........",
         "tag": "최근긍정"
@@ -6315,7 +6428,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12518742153462970496&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12518742153462970496&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-42f5a6f8",
@@ -6370,7 +6484,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3116694092222097528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3116694092222097528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-762adb61",
@@ -6420,7 +6535,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6918507907556495408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6918507907556495408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-822dbae1",
@@ -6470,7 +6586,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2183272255711053099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2183272255711053099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e9b01b99",
@@ -6515,7 +6632,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5577473118957658777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5577473118957658777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d23a72f9",
@@ -6531,13 +6649,13 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lng": 129.064576,
     "category": "노포·한식",
     "signatureMenu": "추어탕",
-    "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnYgiKsJdxpy_AaQDHemrmi9yeMhOmc_KjbFWBpRRYZm_QW8UQdOz6hWY3EIvlLH6o9Gc46m5Lug07S7DdNAsoHn2JA9fOJJKRCzf-YaqcgTjF_KNOm5s9JdGbeBQ8iHgf4ZF6V1a5hPQ=s4800-w640",
+    "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 11:00 ~ 오후 10:00",
     "naverReviewCount": 26,
     "naverRating": 4.88,
-    "googleReviewCount": 48,
-    "googleRating": 4.5,
+    "googleReviewCount": 0,
+    "googleRating": 0,
     "recentPositiveRate": 90,
     "recentReviewCount30d": 0,
     "recentReviewCount6m": 1,
@@ -6546,28 +6664,13 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeVideoUrl": "",
     "youtubeViews": 0,
     "youtubeDate": "",
-    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 90%) · 구글 ★4.5(48개)",
-    "recentReviews": [
-      {
-        "date": "구글 · 1년 전 (2025년경)",
-        "text": "회맛나고 나오는 밑반찬도 하나하나 손이 가는 맛있는 메뉴들이에요 사람들 많이 찾는 곳이라 예약하면 좀더 편하게 이용할수 있을거에요",
-        "tag": "구글 ★5"
-      },
-      {
-        "date": "구글 · 1년 전 (2025년경)",
-        "text": "두명이서 모듬(소)\n처음에는 양이 작나 싶었지만 회가 두툼해서 식감이 좋았어요.\n매운탕은 서비스인데 마무리하기 좋습니다.\n그리고 생선구이 주시는데 진짜 맛있음 ㅎㅎㅎ",
-        "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-10-24",
-        "text": "공략해봐야지 전포 다이어트 음식 가게는 해피해피크닉과 알찬보올입니다 이 두 곳을 꼭 기억하세요.... 키키 팔딱 추어탕 (부산/전포동) 지나갈 때마다 사람도 많고 냄새도 좋아서 꼭 한번 가봐야지...",
-        "tag": "지점블로그"
-      }
-    ],
+    "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 26건(긍정 90%) · 구글 미등록 노포",
+    "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18386390702239184217&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "googleMapsUri": "",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c24816ce",
@@ -6601,11 +6704,6 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 3건(긍정 86%) · 구글 미등록 노포",
     "recentReviews": [
       {
-        "date": "2026-05-07",
-        "text": "도보 안내 1️⃣ 수안역 4번 출구로 올라오세요 2️⃣ 도보로 1분 직진하시면 바로 미담한의원이... 3️⃣ 팔딱추어탕에서 좌회전 4️⃣ 팔딱추어탕에서 좌회전 하시면 옆에 마더즈 주차장이 있습니다....",
-        "tag": "지점블로그"
-      },
-      {
         "date": "2024-04-20",
         "text": "동래 수안동 바우석쇠숯불구이 한우 양념 생갈비 점심특선 부산 동래역 메가마트 정문 근처이면서 수안역 부근에 위치하고 있는 오래된... 생각나는 팔딱 추어탕 집에 방문하여 점심 식사를 든든하게 하려고...",
         "tag": "지점블로그"
@@ -6614,7 +6712,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=12369459945155834819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-53852a03",
@@ -6656,17 +6755,13 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-06-11",
         "text": "술 먹은 다음날 먹으면 해장이 제대로 될 것 같은 맛입니다. 너무 얼큰하고 맛있어서 또 한 번 찾아오고 싶어지는 곳입니다. 사하구 당리동에 추어탕 맛집 팔딱 추어탕 이였습니다.",
         "tag": "지점블로그"
-      },
-      {
-        "date": "2026-01-06",
-        "text": "팔딱추어탕 (하단): 합리적인 가격. 일식/회 오사카 (괴정): 일본인 사장님이 운영하는 일본 가정식 및 분식류. 을숙도횟집 (에덴공원 입구): 100% 자연산 활어 전문점. 가덕횟집 (당리): 회덮밥 맛집. 중식...",
-        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=14098592730806533082&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d018b4bb",
@@ -6721,7 +6816,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15719428049815813850&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15719428049815813850&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4d29a51c",
@@ -6736,7 +6832,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.201559,
     "lng": 129.004612,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "밀면",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCCGS-X7MSlBDuwc_EE93zjCrQlgDKTKVrh3XZO0VDuXglbvBhKH8atxixWyZMH3QJ3k8SIqXDXvKieWHcnbFHfGFh36I3g_JF4sJh6LZnie424QyHnhjAF-kpl0pOh5wLV5C7sA=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 11:00 ~ 오후 8:00",
@@ -6766,7 +6862,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10118799566852550647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10118799566852550647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-575ddced",
@@ -6816,7 +6913,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14739333052156848544&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14739333052156848544&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1d978af1",
@@ -6871,7 +6969,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16680961506696564005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16680961506696564005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5d12a646",
@@ -6904,7 +7003,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [],
-    "isAutoCollected": true
+    "isAutoCollected": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fd3ae6a4",
@@ -6954,7 +7054,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9859746480078836015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9859746480078836015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-10e2b99b",
@@ -6999,7 +7100,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3651740658776811759&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3651740658776811759&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cc5b7a95",
@@ -7054,7 +7156,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5853114365557901087&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5853114365557901087&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5ced0403",
@@ -7094,7 +7197,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17736239481905167368&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17736239481905167368&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9d23590d",
@@ -7144,7 +7248,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10602005116485195987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10602005116485195987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-41768083",
@@ -7199,7 +7304,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17816336080399108459&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17816336080399108459&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8e1bb248",
@@ -7239,7 +7345,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17754244388580140408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17754244388580140408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-76f94e6a",
@@ -7289,7 +7396,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16059206682474758208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16059206682474758208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-46087ed2",
@@ -7334,7 +7442,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12062035724091819391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12062035724091819391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9814e42e",
@@ -7379,7 +7488,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2090126032286836276&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2090126032286836276&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bf20318f",
@@ -7423,18 +7533,14 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-11-17",
-        "text": "노드 위치 & 가는법 지하철 1호선 중앙역 7번 출구에서 직진 후 , 땡꼬김빱에서 우회전 후 , 조금만 가면 도착. 노드 위치 부산광역시 중구 대청로 137번길 8 1층 ( * 중앙역 7번출구에서 139m)...",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-10-12",
         "text": "조기마감^^ 부산도시철도(1호선) 중앙역 7번 출구에서 100m 중앙역 7번출구 땡꼬김빱 골목안으로~~~ 리...",
         "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18035557654987215093&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18035557654987215093&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dbbc1e16",
@@ -7484,7 +7590,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4503931487333990425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4503931487333990425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-20e308d3",
@@ -7534,7 +7641,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1401487747946465084&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1401487747946465084&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b3a249e9",
@@ -7579,7 +7687,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17272051941134118922&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17272051941134118922&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-63121d5f",
@@ -7624,7 +7733,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12680464560493797620&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12680464560493797620&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b21aed4d",
@@ -7674,7 +7784,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18009240153309598965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18009240153309598965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-67ce8a4c",
@@ -7714,7 +7825,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4541320822743714525&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4541320822743714525&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8f202629",
@@ -7769,7 +7881,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13397614024535591434&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13397614024535591434&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ca1dc232",
@@ -7784,7 +7897,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.16098,
     "lng": 129.066144,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "돼지국밥",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeHgbNeU6DcVe9cY1PCBJtynJY2S6k0CcA7PSRxIOSG3IApZtMHtxgbyxcbLBvAhEAogxWCxh0r98Kj1t9coaNHfX-qMGjbNfpImf_gzRzeHLT7jf5l0bss6AJ4rFgZCd_guoSYYAGyUT4=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 10:00 ~ 오후 11:00",
@@ -7819,7 +7932,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16970312530442951046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16970312530442951046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-59e18fc4",
@@ -7853,7 +7967,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 22건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18313376375745471231&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18313376375745471231&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-384c3020",
@@ -7893,7 +8008,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15144950211640000251&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15144950211640000251&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2bcc8769",
@@ -7943,7 +8059,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5165084827469978667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5165084827469978667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-87cafca7",
@@ -7988,7 +8105,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4844718770167382853&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4844718770167382853&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a5550d06",
@@ -8033,7 +8151,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1366062878824746911&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1366062878824746911&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5cb83024",
@@ -8048,7 +8167,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.157446,
     "lng": 129.124018,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "족발",
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -8073,7 +8192,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8882734918420229135&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8882734918420229135&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7dbb0298",
@@ -8118,7 +8238,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14351125553629744725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14351125553629744725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4cb69b64",
@@ -8158,7 +8279,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1932386127493666590&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1932386127493666590&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9044b93e",
@@ -8213,7 +8335,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14718265940470928139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14718265940470928139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9b65b92c",
@@ -8258,7 +8381,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1365810523839178407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1365810523839178407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f6e75e74",
@@ -8308,7 +8432,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5121797277967331839&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5121797277967331839&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fe8148b4",
@@ -8363,7 +8488,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7580600841031056736&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7580600841031056736&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-87bb46aa",
@@ -8413,7 +8539,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15532251572000624935&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15532251572000624935&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3b637469",
@@ -8458,7 +8585,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6094926361601872048&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6094926361601872048&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-252f2be2",
@@ -8498,7 +8626,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8916726089228861871&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8916726089228861871&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4c77f951",
@@ -8548,7 +8677,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12520430845195402813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12520430845195402813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bf4d241b",
@@ -8598,7 +8728,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13091368366121812778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13091368366121812778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-66c74155",
@@ -8648,7 +8779,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6060675306570586114&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6060675306570586114&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2f1ded95",
@@ -8663,7 +8795,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.237924,
     "lng": 129.084193,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "보리밥",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfl9e5RAhvSwDUrGYFsFBLbdSZo93qSIs5LLQYSrlmLxlJhYQp1lN28Rn5pLTsOQ2FTXeS0FrV3fjMnaNzXEYE1NOIqcNNdi0689OkpY3tGG2lZ0ikKcog9vowBch_T-4kcvQeoiVxJZA=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -8688,7 +8820,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16948521890764847122&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16948521890764847122&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-32cc0b05",
@@ -8733,7 +8866,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5169357633913503351&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5169357633913503351&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a5e0db16",
@@ -8773,7 +8907,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1211170366580609461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1211170366580609461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-045af1d6",
@@ -8788,7 +8923,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.114602,
     "lng": 129.008862,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "해장국",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3WrrVhbZiE_gQrIc1nnHguQNeSSGnGdSqlfEr3sfQvI40uf_N-aEo-K92vCdcCczwxuZDVAFCmMFc8-sxkyWbrL0GQz9tQYqHdTh2pUMSZCQ9VQoJpwqPbngTe3LPALowqXRg=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -8828,7 +8963,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9791855064859412204&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9791855064859412204&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-47e0c817",
@@ -8868,7 +9004,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8634819398907223451&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8634819398907223451&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-10ac3431",
@@ -8902,7 +9039,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 42건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16020059372883275457&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16020059372883275457&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3d91eb5a",
@@ -8952,7 +9090,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13844881918164414179&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13844881918164414179&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-90140ad8",
@@ -8996,18 +9135,14 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-11-25",
-        "text": "록양식당은 부산 어르신들 사이 알음알음 유명한 사상구 모라동 추어탕집이다 추어탕 한 그릇 9... 갈 식당 찾는 분 1️⃣ 록양식당 기본 정보 2️⃣ 차림표 + 가격 3️⃣ 밥 · 반찬 셀프 무제한 4️⃣ ...",
-        "tag": "최신리뷰"
-      },
-      {
         "date": "2026-09-18",
         "text": "부산 사상구 맛집 추천 록양식당은요! 부모님 이식당에 모시고 싶다 사상구 추어탕 맛집 록양식당 후기 여러분 튼튼하세요! 지금까지 내그모였습니다 감사합니다! :)",
         "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2963195623688336532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2963195623688336532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7c1487b6",
@@ -9057,7 +9192,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5222363813511159347&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5222363813511159347&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2857ad62",
@@ -9107,7 +9243,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6384682310855904549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6384682310855904549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-30afbde1",
@@ -9162,7 +9299,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13561706252118504902&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13561706252118504902&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f0560f2a",
@@ -9212,7 +9350,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16059206682474758208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16059206682474758208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c28ffb7c",
@@ -9257,7 +9396,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6473259580600796167&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6473259580600796167&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6515ac16",
@@ -9312,7 +9452,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2874402907854656395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2874402907854656395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bc9a6070",
@@ -9362,7 +9503,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15770070502654483492&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15770070502654483492&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e7a1fe86",
@@ -9407,7 +9549,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13446866374768587512&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13446866374768587512&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-438f7ca5",
@@ -9457,7 +9600,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15180456667909570168&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15180456667909570168&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-87ad5922",
@@ -9507,7 +9651,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8391486337902011385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8391486337902011385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ad35735d",
@@ -9557,7 +9702,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12188445477896783916&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12188445477896783916&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-eb814748",
@@ -9607,7 +9753,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1958151697525987833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1958151697525987833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-069b6804",
@@ -9662,7 +9809,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4037307677447124322&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4037307677447124322&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bc180f19",
@@ -9712,7 +9860,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10638371497550402517&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10638371497550402517&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-284962f6",
@@ -9757,7 +9906,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17069159987557871306&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17069159987557871306&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6b4a45f1",
@@ -9797,7 +9947,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4179289976377296720&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4179289976377296720&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-78e32b1a",
@@ -9847,7 +9998,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15885133411930022546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15885133411930022546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cc05ce9e",
@@ -9897,7 +10049,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9221172989567759853&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9221172989567759853&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4bd4dd49",
@@ -9937,7 +10090,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11263425458471127214&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11263425458471127214&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ef265137",
@@ -9992,7 +10146,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8525565036894497729&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8525565036894497729&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4a1bf9a1",
@@ -10042,7 +10197,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16087234726963557871&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16087234726963557871&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c8f59edc",
@@ -10082,7 +10238,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14605714235365407059&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14605714235365407059&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d9369320",
@@ -10122,7 +10279,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5105003854437611692&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5105003854437611692&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e5e3edc9",
@@ -10177,7 +10335,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18426617197074620691&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18426617197074620691&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7b01fa91",
@@ -10192,7 +10351,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.112851,
     "lng": 129.039896,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "우동",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeLD48osa4H16CDM_qlCbjjyXa96kJgXxCuIds6bY8WcKvCHEeEXZhLM68FW1uyjTFctEtTn07CEzB6qV45MYRyFWCdc965WtuVvPs3B0mZqwgssgzhT-KYzTnCc0CvFJzygjhR=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 10:00 ~ 오후 10:00",
@@ -10232,7 +10391,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16908189999903150896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16908189999903150896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4254aaa4",
@@ -10277,7 +10437,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16819007704431720623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16819007704431720623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-be4ab821",
@@ -10327,7 +10488,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11535828147268517927&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11535828147268517927&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5a9ee207",
@@ -10382,7 +10544,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5409061684654378409&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5409061684654378409&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c0576b26",
@@ -10427,7 +10590,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10090443768972209942&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10090443768972209942&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5b55895a",
@@ -10477,7 +10641,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10170909751494465164&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10170909751494465164&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e236d382",
@@ -10527,7 +10692,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9747746403353497598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9747746403353497598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4b5f2bd3",
@@ -10577,7 +10743,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15623906546168845794&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15623906546168845794&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6594612b",
@@ -10612,7 +10779,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "recentReviews": [],
     "isAutoCollected": true,
     "isMultiBranch": true,
-    "branchCountUnavailable": true
+    "branchCountUnavailable": true,
+    "positiveRateUnavailable": true
   },
   {
     "id": "nv-1fd328c8",
@@ -10659,7 +10827,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=9083808245013398919&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-da0fc155",
@@ -10695,7 +10864,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=8098624637027691443&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": true
+    "branchCountUnavailable": true,
+    "positiveRateUnavailable": true
   },
   {
     "id": "nv-28441b99",
@@ -10740,7 +10910,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5903252888607881440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5903252888607881440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2e6b4a6a",
@@ -10790,7 +10961,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2437333340403245726&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2437333340403245726&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ba010ee1",
@@ -10840,7 +11012,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11850078410671085334&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11850078410671085334&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-78450435",
@@ -10895,7 +11068,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7188051092699114066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7188051092699114066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9c758748",
@@ -10950,7 +11124,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9881166323913445778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9881166323913445778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-357581ee",
@@ -10990,7 +11165,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10568939326666844460&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10568939326666844460&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-53513871",
@@ -11035,7 +11211,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6584414020913363118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6584414020913363118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-10e6445b",
@@ -11085,7 +11262,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16413582114148149542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16413582114148149542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-39bbb220",
@@ -11135,7 +11313,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13048842138619302767&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13048842138619302767&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9b041a2e",
@@ -11190,7 +11369,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16119772700387861811&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16119772700387861811&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-97cb1940",
@@ -11240,7 +11420,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=298991700402559807&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=298991700402559807&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f516bf79",
@@ -11290,7 +11471,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15185837347878702621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15185837347878702621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4e072cb2",
@@ -11335,7 +11517,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=467123005546726739&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=467123005546726739&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dcb5546b",
@@ -11380,7 +11563,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4977610615923787812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4977610615923787812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6e67f548",
@@ -11424,7 +11608,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "최근긍정"
       }
     ],
-    "isAutoCollected": true
+    "isAutoCollected": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-18ac5281",
@@ -11479,7 +11664,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2802960400009442219&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2802960400009442219&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-10e34df7",
@@ -11529,7 +11715,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11312893770969409406&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11312893770969409406&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f3fee21a",
@@ -11579,7 +11766,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13629582966952783478&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13629582966952783478&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b067aad9",
@@ -11634,7 +11822,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3514365867408965058&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3514365867408965058&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-83b4f0c5",
@@ -11689,7 +11878,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10154030971129338587&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10154030971129338587&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b7bd1ac1",
@@ -11739,7 +11929,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10604806605577499936&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10604806605577499936&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-01b857ef",
@@ -11754,7 +11945,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.22116,
     "lng": 129.08385,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "보리밥",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcb5KdTNOczx5D181DvYIMGTdmDVYZeZn94fBvUfEaXmWoqawmpy4YYPJ2Mar8mxYn9iSG1FnI6oo2Oh3q795OpQuw75oATNI7o3bAOqStirzKlp73bzpqBqZB_BfSL7Pis_oQsPg=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -11789,7 +11980,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15664165885618852801&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15664165885618852801&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9071d451",
@@ -11839,7 +12031,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7081183492295446383&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7081183492295446383&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-45b29120",
@@ -11884,7 +12077,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8464444346089703479&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8464444346089703479&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8bed341f",
@@ -11934,7 +12128,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2240761920476942378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2240761920476942378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c04f9994",
@@ -11979,7 +12174,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3764160096412661473&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3764160096412661473&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-627c315d",
@@ -12034,7 +12230,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2944781476505280160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2944781476505280160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-937e4625",
@@ -12089,7 +12286,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8317439278374336049&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8317439278374336049&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d571218d",
@@ -12139,7 +12337,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12873805695891257237&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12873805695891257237&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c75d7775",
@@ -12154,7 +12353,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.157578,
     "lng": 129.048531,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "곱창",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfU4I6yYtdxg2z9APd5QDmFWWTbySOiu8PSGVN7IWB9_9OnU89eURrK4vHL3f_BIuYYieP-hnbVVboN1hj08DqDI4BfCuPSpg8URN8eAzQ7Y5f5I_2rQwDAQqK4SRQQeIqHjGwG=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오후 5:00 ~ 오전 12:00",
@@ -12194,7 +12393,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14711849220595800248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14711849220595800248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-40d6b22f",
@@ -12209,7 +12409,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.089234,
     "lng": 129.042571,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "해장국",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLerfn8WaXCG3eCXc-eXsJW8D-qS1hkaSyjgqIDmddWGy6xRlwmuvR5PdDw7LhXPrCsbUMy6umKCL-w3e42AaXo2jU6QZUEPoMiAFF1nTT9_fNCASUT6QzJ8771o9MhiUdQA0R81vQ=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -12244,7 +12444,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14359426034969593248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14359426034969593248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f619e5e0",
@@ -12289,7 +12490,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14403013598877294914&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14403013598877294914&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-05369b93",
@@ -12339,7 +12541,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11899865186551390776&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11899865186551390776&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1f6dcb21",
@@ -12389,7 +12592,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2726757366751267696&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2726757366751267696&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-618341f7",
@@ -12444,7 +12648,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12837670266958158995&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12837670266958158995&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5c97a1f3",
@@ -12489,7 +12694,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11786458987163918534&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11786458987163918534&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d549c27d",
@@ -12539,7 +12745,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9446207513568029326&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9446207513568029326&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d24e3287",
@@ -12594,7 +12801,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11073468157474889642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11073468157474889642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c87d4345",
@@ -12644,7 +12852,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6546631122652478324&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6546631122652478324&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fbadb1e8",
@@ -12689,7 +12898,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8098674878035469505&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8098674878035469505&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c7b499a0",
@@ -12734,7 +12944,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6386259064209896217&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6386259064209896217&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1f0ff1f3",
@@ -12784,7 +12995,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=698199043890798209&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=698199043890798209&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8881d0f2",
@@ -12839,7 +13051,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1445003997000973878&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1445003997000973878&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-04cffc03",
@@ -12889,7 +13102,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12619631210380457102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12619631210380457102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b07f24bc",
@@ -12929,7 +13143,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6584414020913363118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6584414020913363118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c3d40133",
@@ -12984,7 +13199,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9555087212173723200&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9555087212173723200&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3a52acc9",
@@ -13029,7 +13245,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17490916230814833206&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17490916230814833206&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ae4bd7c0",
@@ -13079,7 +13296,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16147834494039399831&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16147834494039399831&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3048dfd7",
@@ -13129,7 +13347,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16467680855560586802&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16467680855560586802&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-52ed9a8e",
@@ -13178,7 +13397,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "최신리뷰"
       }
     ],
-    "isAutoCollected": true
+    "isAutoCollected": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ecdbde93",
@@ -13228,7 +13448,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13653661049742649295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13653661049742649295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d82823f5",
@@ -13278,7 +13499,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=67079030379739142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=67079030379739142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d4e68727",
@@ -13333,7 +13555,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9399365552206219183&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9399365552206219183&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-64ee19a1",
@@ -13348,7 +13571,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.21407,
     "lng": 129.103716,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "돼지국밥",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeR9mUXOpCZKNcf-CilRuUv84eZI043f_n1X_CyqY4tG7TqGICrITN_nJG3ySwbIm5l_UtvvsGKSKSKoLrCndaILmkLpYff43qMmdbd7VrnBONNsqp6m8vTReUpi_38s1nGwdg8=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 10:00 ~ 오후 9:30",
@@ -13378,7 +13601,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12340163360043818285&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12340163360043818285&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c1467445",
@@ -13423,7 +13647,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8378507669285959102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8378507669285959102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0e27f47c",
@@ -13473,7 +13698,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13973627525323562712&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13973627525323562712&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a45ba530",
@@ -13528,7 +13754,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7093902015001446769&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7093902015001446769&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8021bc56",
@@ -13583,7 +13810,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7798663865615330683&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7798663865615330683&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-81658536",
@@ -13633,7 +13861,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4788187873118249962&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4788187873118249962&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-02585bba",
@@ -13678,7 +13907,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18222722229445375631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18222722229445375631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-44fdacb9",
@@ -13720,7 +13950,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=15870691604159301533&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0a254747",
@@ -13756,7 +13987,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=8219236756567214703&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": true
+    "branchCountUnavailable": true,
+    "positiveRateUnavailable": true
   },
   {
     "id": "nv-7bcd970a",
@@ -13803,7 +14035,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=16229606699291234387&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ee95a0e2",
@@ -13850,7 +14083,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=15485852275626122495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a166c919",
@@ -13892,7 +14126,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=1797246763439347106&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": true
+    "branchCountUnavailable": true,
+    "positiveRateUnavailable": true
   },
   {
     "id": "nv-0afd57d4",
@@ -13932,7 +14167,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17369501166738588356&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17369501166738588356&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-84065fd0",
@@ -13982,7 +14218,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4509205611516317552&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4509205611516317552&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-65d0e84d",
@@ -14027,7 +14264,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=991245304982041953&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=991245304982041953&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-77e9535a",
@@ -14077,7 +14315,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16185606998615206805&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16185606998615206805&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-131b7dbc",
@@ -14127,7 +14366,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7980182568749019214&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7980182568749019214&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-89e4763f",
@@ -14177,7 +14417,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7809100648906247641&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7809100648906247641&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-29c04a1d",
@@ -14232,7 +14473,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2383716004766157640&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2383716004766157640&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-53e4efa4",
@@ -14287,7 +14529,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11043949799768429135&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11043949799768429135&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0e906af0",
@@ -14337,7 +14580,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18113587427898317797&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18113587427898317797&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7cbf66c3",
@@ -14382,7 +14626,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13888119116692975425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13888119116692975425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-354e91b7",
@@ -14432,7 +14677,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17252607887646361298&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17252607887646361298&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-70493028",
@@ -14482,7 +14728,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10808138700334346846&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10808138700334346846&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2dab22eb",
@@ -14521,7 +14768,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "최근긍정"
       }
     ],
-    "isAutoCollected": true
+    "isAutoCollected": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b27bec32",
@@ -14571,7 +14819,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8769187674747926892&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8769187674747926892&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6cbbb3aa",
@@ -14616,7 +14865,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2882409113830750631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2882409113830750631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-366b7cdd",
@@ -14671,7 +14921,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5999762785299467893&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5999762785299467893&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-60031b76",
@@ -14726,7 +14977,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13164774058083687711&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13164774058083687711&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-046f09a6",
@@ -14771,7 +15023,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8185316961391077994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8185316961391077994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2c0f9bc2",
@@ -14826,7 +15079,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=214505743427441976&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=214505743427441976&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8d01c9ad",
@@ -14881,7 +15135,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10277320821317411740&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10277320821317411740&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-600a228a",
@@ -14896,7 +15151,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.162645,
     "lng": 128.985654,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "설렁탕",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLebj_Vp4Lg9Ghha8nft8sRdCKJVMY4jmKsXwU7sWKA3p8AJQoLM_G4crZ_E_YSlXqXvg1GgaAbWZQOziDDYmbUMzZ8eSukZ0Uggc1Ccvbw1Mb92QKCg9DHtlRTKF8flXWfCTY4WnHfdlNZ-=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 24시간 영업",
@@ -14931,7 +15186,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17754075512637191757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17754075512637191757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a75de5c0",
@@ -14986,7 +15242,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6768332324640722623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6768332324640722623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2e59bb81",
@@ -15041,7 +15298,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8613982120638965325&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8613982120638965325&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3beedf30",
@@ -15096,7 +15354,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9730839173540013127&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9730839173540013127&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5d9c3e43",
@@ -15151,7 +15410,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7938730147376901773&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7938730147376901773&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-29cd039c",
@@ -15196,7 +15456,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17370811021893957659&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17370811021893957659&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f0cae8bb",
@@ -15246,7 +15507,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5560888955735791724&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5560888955735791724&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-07c1b089",
@@ -15301,7 +15563,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16516124146113864308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16516124146113864308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8fd7c95d",
@@ -15351,7 +15614,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=183844783498416517&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=183844783498416517&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e26bd216",
@@ -15401,7 +15665,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12906113643052733798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12906113643052733798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-47c82993",
@@ -15441,7 +15706,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16413463942700698819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16413463942700698819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0cf84408",
@@ -15491,7 +15757,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4742282858769530292&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4742282858769530292&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ab228b3b",
@@ -15546,7 +15813,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5630174398704263562&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5630174398704263562&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ffc2561a",
@@ -15601,7 +15869,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10970736734823930822&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10970736734823930822&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-eed7a32f",
@@ -15656,7 +15925,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10888053952078366481&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10888053952078366481&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-91b182e5",
@@ -15706,7 +15976,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2425454697136060073&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2425454697136060073&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-69f3b56f",
@@ -15751,7 +16022,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11291354393967045335&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11291354393967045335&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-db9e8990",
@@ -15801,7 +16073,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15174454660187825386&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15174454660187825386&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0a4b2640",
@@ -15851,7 +16124,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10192360204343910629&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10192360204343910629&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fdf2091b",
@@ -15906,7 +16180,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6844209630066714066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6844209630066714066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-91b80135",
@@ -15956,7 +16231,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15183334082484707947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15183334082484707947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e0ced760",
@@ -16011,7 +16287,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14400964742314584470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14400964742314584470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bb02d039",
@@ -16061,7 +16338,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6583571891608529104&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6583571891608529104&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-96442222",
@@ -16116,7 +16394,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3894172879171646281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3894172879171646281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4e783c54",
@@ -16161,7 +16440,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2374884952099541786&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2374884952099541786&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-315bb1db",
@@ -16211,7 +16491,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16374411890172419401&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16374411890172419401&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-be9e4295",
@@ -16261,7 +16542,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16868747634150238894&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16868747634150238894&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a710eeb1",
@@ -16306,7 +16588,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6159051642845936507&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6159051642845936507&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cee59b8f",
@@ -16356,7 +16639,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13561497175135578043&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13561497175135578043&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b4c7b0e8",
@@ -16398,17 +16682,13 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "가성비 좋은 식당입니다.\n이정도 가격에 정식을 든든하게 먹을데가 요즘 없습니다.\n가끔 정식이 생각나면 들러볼면 좋은 매장이네요.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-11-26",
-        "text": "[위치]",
-        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=3168804150144829190&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-224f7cce",
@@ -16450,15 +16730,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4달 전",
         "text": "【부산에서 대인기의 도시락 가게는 확실히 맛있다! 】\n배달에서도 인기라고 들었던 동백 한산\n점내 이용을 하고 도시락을 먹어 왔습니다!\n플루코기 충분히 도시락, 삼겹살 도시락, 구식 소시지 도시락을 주문. 제공되면 김...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-24",
-        "text": "서면눈썹문신&속눈썹 부산점은 전포공구길에 위치해있어요. 동백한상/휘난새 건물 2층에 위치해있고, 2층으로 올라오면 깔끔한 입구를 보실 수 있답니다!! 매장 안으로 들어가면 화이트톤의 인테리어와 아늑한...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11654534029172638313&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11654534029172638313&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0cfb8bf4",
@@ -16503,7 +16779,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15756743585941350775&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15756743585941350775&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e1079422",
@@ -16553,7 +16830,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15718506917247729239&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15718506917247729239&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-45e4fdc2",
@@ -16608,7 +16886,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5936497554674814479&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5936497554674814479&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a00cdb13",
@@ -16658,7 +16937,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16667731725744886361&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16667731725744886361&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e33edda0",
@@ -16713,7 +16993,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13358649362964969612&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13358649362964969612&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c0150af9",
@@ -16763,7 +17044,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3860388517555134956&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3860388517555134956&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-79912988",
@@ -16808,7 +17090,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4682539927633536867&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4682539927633536867&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0291f5e7",
@@ -16858,7 +17141,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14564611375325205485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14564611375325205485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-01a15752",
@@ -16908,7 +17192,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3594454691638003271&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3594454691638003271&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-93a81690",
@@ -16958,7 +17243,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1461596289384340411&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1461596289384340411&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bc39776e",
@@ -17008,7 +17294,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=230335896473022426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=230335896473022426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-afca9ec4",
@@ -17058,7 +17345,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11223921227938511290&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11223921227938511290&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2f84f6ee",
@@ -17113,7 +17401,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10699934036718887201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10699934036718887201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-64c4eb69",
@@ -17168,7 +17457,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17425821503390168066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17425821503390168066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f62a7fdb",
@@ -17213,7 +17503,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=779520288624664574&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=779520288624664574&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-270d9fc6",
@@ -17263,7 +17554,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3250036369856675814&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3250036369856675814&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-af8c20b7",
@@ -17308,7 +17600,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10977673781484986110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10977673781484986110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-20be8b75",
@@ -17358,7 +17651,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14720300162843058015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14720300162843058015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a94668c9",
@@ -17403,7 +17697,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9559888146521656344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9559888146521656344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4921fd84",
@@ -17453,7 +17748,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4561062792144141040&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4561062792144141040&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-52da67ff",
@@ -17498,7 +17794,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7246462112860484002&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7246462112860484002&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-81731cd7",
@@ -17543,7 +17840,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11273325243105196825&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11273325243105196825&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6451666d",
@@ -17583,7 +17881,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2673897805034827899&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2673897805034827899&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b334f452",
@@ -17638,7 +17937,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13071502418071699598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13071502418071699598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-923cb0ee",
@@ -17693,7 +17993,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3504378357713269270&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3504378357713269270&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dcd90be4",
@@ -17748,7 +18049,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17053588505220149285&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17053588505220149285&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-93fb452d",
@@ -17793,7 +18095,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7396551609246527133&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7396551609246527133&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9f9a2cf8",
@@ -17835,15 +18138,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "분위기 좋습니다 음식맛도 나쁘진 않습니다..근데 제가 간날만 그런진 모르겠지만 사장님 혼자하시는지 좀 느립니다..그리고 오픈형 주방이라 옷이랑 머리에 오일 냄새가 배입니다.",
         "tag": "구글 ★4"
-      },
-      {
-        "date": "2026-12-04",
-        "text": "부산 동래구 금강로 4 2층 필링굿 예전부터 먹으러 가봐야지 하던곳 오늘 가보았다. 크리스마스 분위기 연말은 크리스마스 분위기가 어디가도 나서 행복해진다. 인테리어가 깔끔 소품도 겨울느낌 혼자와서...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12385737618326243774&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12385737618326243774&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c36623cb",
@@ -17888,7 +18187,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10537817524584580820&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10537817524584580820&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dc7a3e0c",
@@ -17933,7 +18233,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3928347657169306620&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3928347657169306620&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bf6ed492",
@@ -17973,7 +18274,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6222580032246407928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6222580032246407928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0a6178d4",
@@ -18028,7 +18330,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5555602660926378341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5555602660926378341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-18e602b3",
@@ -18043,7 +18346,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.080873,
     "lng": 128.877235,
     "category": "노포·한식",
-    "signatureMenu": "양식",
+    "signatureMenu": "파스타",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcrbGYzAQyHjf3MptDWWg1oqP6ltkx_JREQ-Vb-JxWZc-702RarPOGT-OCdLRZeFveVh-Dwk-wSrbKWqLLV5sj5jSjCKVsUn7fq8n-PQ39OKtoPqXtbA8zVCFEfMIAGE8tnxs8FRegvJC0=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 휴무일",
@@ -18083,7 +18386,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15497209780899082144&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15497209780899082144&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4deddc67",
@@ -18133,7 +18437,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9079368933102489385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9079368933102489385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a9b21ffd",
@@ -18188,7 +18493,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16935050073006596588&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16935050073006596588&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-41dcb03e",
@@ -18238,7 +18544,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9921177888543044377&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9921177888543044377&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9e88252e",
@@ -18293,7 +18600,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12081795945776674239&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12081795945776674239&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-df886223",
@@ -18333,7 +18641,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=325188386068205668&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=325188386068205668&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b7e59632",
@@ -18378,7 +18687,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17061471888714693114&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17061471888714693114&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-33ffdbdf",
@@ -18423,7 +18733,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6454700140043938079&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6454700140043938079&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-89156f20",
@@ -18438,7 +18749,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.139549,
     "lng": 129.058796,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "보리밥",
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -18457,7 +18768,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 235건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9206794217815612618&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9206794217815612618&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-990be73f",
@@ -18507,7 +18819,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7647681583873170240&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7647681583873170240&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1c6b5a24",
@@ -18562,7 +18875,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4196473257606130097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4196473257606130097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-596419a3",
@@ -18612,7 +18926,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1185975618978969925&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1185975618978969925&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-eb4dc0af",
@@ -18667,7 +18982,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1886124132955787752&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1886124132955787752&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b8768106",
@@ -18707,7 +19023,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9944372178636676806&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9944372178636676806&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-963a676b",
@@ -18752,7 +19069,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13740334688325461538&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13740334688325461538&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3803c937",
@@ -18797,7 +19115,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4673609221944266698&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4673609221944266698&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5751c3ef",
@@ -18847,7 +19166,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6422066232856687275&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6422066232856687275&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9f8651e2",
@@ -18892,7 +19212,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10081622445863570068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10081622445863570068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1c4b20f0",
@@ -18947,7 +19268,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1225267711839084758&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1225267711839084758&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a5ce0a41",
@@ -19002,7 +19324,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11130945784086715348&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11130945784086715348&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2d44795d",
@@ -19057,7 +19380,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=643086193264647385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=643086193264647385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9879b741",
@@ -19091,7 +19415,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 255건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2815761042418998175&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2815761042418998175&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-27115013",
@@ -19146,7 +19471,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8349649290437915278&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8349649290437915278&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-706f44c6",
@@ -19191,7 +19517,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12455907888477289338&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12455907888477289338&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b21fc752",
@@ -19246,7 +19573,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17722139212588300463&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17722139212588300463&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fda3fc3f",
@@ -19291,7 +19619,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3513085435159214663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3513085435159214663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-60fa9a24",
@@ -19346,7 +19675,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=797539577720364887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=797539577720364887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-bc6aa3f6",
@@ -19361,7 +19691,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.195347,
     "lng": 129.102699,
     "category": "국밥·면",
-    "signatureMenu": "한식",
+    "signatureMenu": "밀면",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd0QmaYvICCYePs9KR_qMbb8qX0WmfV_xQto-38TlKClAVFFFnfza-GY2C30ynisbuAsXuUgGQ8WDgkNibwFyvujJUJcp5wtt7hypxsAr7E4AEf2uMMqKm9MTpgEPcJpPSGylukvw=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 11:00 ~ 오후 9:00",
@@ -19396,7 +19726,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8663859678327936258&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8663859678327936258&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "yt-c0043b5f",
@@ -19411,7 +19742,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.29713,
     "lng": 129.108502,
     "category": "해산물·회",
-    "signatureMenu": "한식",
+    "signatureMenu": "물회",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhvpaUXbNUqWtY3s7Yy9jHXF1QkcTMDtAuhCxkubvrRqu-PQC9pCk7FI9_IleokigFqORbEjKnKkF84yhlKteF46cQbxnV__rBqhgXZVYebag1Ph4xpuOXU-KBXsTO7AyH3Ohmlld-oyg=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 9:00 ~ 오후 6:00",
@@ -19446,7 +19777,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10169633660082469729&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10169633660082469729&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f2da5321",
@@ -19501,7 +19833,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6740900076384468249&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6740900076384468249&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5372c7ea",
@@ -19551,7 +19884,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12721458046961736540&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12721458046961736540&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e710b116",
@@ -19566,7 +19900,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.163139,
     "lng": 129.145952,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "아구찜",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfMpI8xosJVMllcVVx954f0whx_c3oBOZ_E6KsrN5hSWPuTYbKyyhdH_NzI1Q2HWf8FzT81uGbBcCaSPjRlJw71664sTbsSRA-CHpCy2nUo7nd67e34YIzr7iAmyFwA1oceATxmp13sRNvI=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 11:00 ~ 오후 3:00, 오후 5:00~8:00",
@@ -19591,7 +19925,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1495605105156207203&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1495605105156207203&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5d27005c",
@@ -19631,7 +19966,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12169386732178313884&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12169386732178313884&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c3b54b20",
@@ -19681,7 +20017,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5241785667698859161&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5241785667698859161&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-abd6e353",
@@ -19720,7 +20057,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "최근긍정"
       }
     ],
-    "isAutoCollected": true
+    "isAutoCollected": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-47919c7c",
@@ -19770,7 +20108,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1163663321508751817&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1163663321508751817&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f97c4143",
@@ -19820,7 +20159,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=599510084721599949&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=599510084721599949&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0e26d41c",
@@ -19870,7 +20210,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3938650584387192270&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3938650584387192270&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-45755b83",
@@ -19920,7 +20261,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10798729573443018925&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10798729573443018925&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-20968e2c",
@@ -19970,7 +20312,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17133053388085556415&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17133053388085556415&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9299f731",
@@ -20025,7 +20368,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4632625914731603005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4632625914731603005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-11f1f5a3",
@@ -20075,7 +20419,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1903861189051414847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1903861189051414847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c90c9ddf",
@@ -20125,7 +20470,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16341299866186744053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16341299866186744053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a98d8711",
@@ -20159,7 +20505,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 4건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17734788014901602643&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17734788014901602643&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bc67e444",
@@ -20209,7 +20556,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13451526525971060542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13451526525971060542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3cd29b7d",
@@ -20259,7 +20607,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15712208456597844804&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15712208456597844804&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-33a8fc39",
@@ -20304,7 +20653,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12577710910222914785&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12577710910222914785&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-032831ed",
@@ -20354,7 +20704,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7673507287544208934&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7673507287544208934&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ae5d0497",
@@ -20404,7 +20755,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=745291529852418777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=745291529852418777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f3f410d1",
@@ -20454,7 +20806,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2744095168604627204&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2744095168604627204&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d72a7af8",
@@ -20504,7 +20857,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14767349253499364667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14767349253499364667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-90cd8cc1",
@@ -20544,7 +20898,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17734788014901602643&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17734788014901602643&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c4be17e6",
@@ -20589,7 +20944,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14497271210570776670&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14497271210570776670&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3417ca7f",
@@ -20639,7 +20995,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6562247538959138672&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6562247538959138672&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-26c62f6b",
@@ -20684,7 +21041,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11765079643195909678&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11765079643195909678&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-97947e37",
@@ -20734,7 +21092,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=843580919482706753&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=843580919482706753&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4546c6c6",
@@ -20749,7 +21108,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.221467,
     "lng": 129.083566,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "보쌈",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLff4lJl75gOqH6bWKE7RfxHf79tnZHLn1V5rbjf3vSWtlRcrtS0T1Lv0kcLm4CN3aVxQbUQ2li8n37QjTtq_JhxVVWOmGziW6tpgNhTb68dT8UGG_L0IRj1irPjpxKTnvNFPhqg0m-3bdzA=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 11:30 ~ 오후 3:00, 오후 4:30~9:30",
@@ -20784,7 +21143,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13514803965501784010&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13514803965501784010&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-08bd2e42",
@@ -20834,7 +21194,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6166714895667204879&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6166714895667204879&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-64b9c050",
@@ -20889,7 +21250,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3215426045555880713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3215426045555880713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5df84777",
@@ -20944,7 +21306,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2805991292230229969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2805991292230229969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bb638f60",
@@ -20994,7 +21357,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3167682017081340887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3167682017081340887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c8abd6e0",
@@ -21039,7 +21403,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11254752367062776097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11254752367062776097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8099268b",
@@ -21094,7 +21459,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5267118152608835151&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5267118152608835151&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dc07d730",
@@ -21139,7 +21505,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5143752409347899046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5143752409347899046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d4b79ba3",
@@ -21178,7 +21545,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "최근긍정"
       }
     ],
-    "isAutoCollected": true
+    "isAutoCollected": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9e469780",
@@ -21222,7 +21590,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "최신리뷰"
       }
     ],
-    "isAutoCollected": true
+    "isAutoCollected": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e9eeba52",
@@ -21272,7 +21641,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=302835508459075845&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=302835508459075845&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-13ad7157",
@@ -21327,7 +21697,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4879817500383251738&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4879817500383251738&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-16b41a82",
@@ -21364,15 +21735,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 1년 전 (2025년경)",
         "text": "기본적으로 마라탕집은 식재료를 집어서 넣고 그 과정으로 엄청 지저분한데 최근 다녀간 마라탕집 중 가장 청결했습니다. 마라샹궈 시켜먹었는데 맛있었고, 밥은 서비스로도 제공하셨습니다. 또한, 지금 이벤트 기간인지 10퍼...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-24",
-        "text": "미가원 마라탕 부산대점 인테리어 마라탕, 마라샹궈 전문점으로... 사장님이 혼자 하시는 가게더라고요! 제가 갔을 때에는 점심시간인데도 아무도 없었다가, 시간 지날수록 만석이 됐.. 근데 신기한 게...",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12265500208178448249&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12265500208178448249&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8bac390d",
@@ -21417,7 +21784,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4765391532596721333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4765391532596721333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-af5765e6",
@@ -21462,7 +21830,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13846956562414920094&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13846956562414920094&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ff115e0a",
@@ -21512,7 +21881,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8687989703334271009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8687989703334271009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-eccfdc5d",
@@ -21562,7 +21932,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17320110336433108336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17320110336433108336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3022118d",
@@ -21607,7 +21978,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16032734341435746508&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16032734341435746508&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7c751891",
@@ -21657,7 +22029,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2146158740499000181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2146158740499000181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7a993d23",
@@ -21712,7 +22085,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18057605744596063055&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18057605744596063055&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fc97fc7a",
@@ -21767,7 +22141,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6697196652010542827&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6697196652010542827&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c21d7451",
@@ -21812,7 +22187,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3994487683152147817&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3994487683152147817&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c5708540",
@@ -21862,7 +22238,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1217587875018010093&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1217587875018010093&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a142b32f",
@@ -21902,7 +22279,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11072080696720854460&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11072080696720854460&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8c778e84",
@@ -21952,7 +22330,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4428414215486803396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4428414215486803396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-19243bf1",
@@ -22007,7 +22386,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=219275313315309016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=219275313315309016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-832728b1",
@@ -22057,7 +22437,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14292269682132958350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14292269682132958350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ffb7824c",
@@ -22107,7 +22488,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13928633950729393546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13928633950729393546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-58121c4e",
@@ -22147,7 +22529,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13399418405368502619&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13399418405368502619&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-850ccd00",
@@ -22197,7 +22580,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1714198834942673095&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1714198834942673095&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f88fea04",
@@ -22247,7 +22631,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17181682220767009263&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17181682220767009263&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1413f0d6",
@@ -22302,7 +22687,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12867811260095230584&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12867811260095230584&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b229965b",
@@ -22352,7 +22738,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9550811655188332080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9550811655188332080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1e26792d",
@@ -22392,7 +22779,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16856271915441757955&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16856271915441757955&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f0a3bc1f",
@@ -22442,7 +22830,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6037277034176970396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6037277034176970396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b887d89a",
@@ -22497,7 +22886,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14230750337816852882&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14230750337816852882&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-596e21eb",
@@ -22547,7 +22937,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15624819815562438799&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15624819815562438799&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2122edaf",
@@ -22597,7 +22988,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7068157980828185449&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7068157980828185449&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7542a5d1",
@@ -22647,7 +23039,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2571849852002842678&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2571849852002842678&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0853e5c0",
@@ -22697,7 +23090,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9789974196479506477&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9789974196479506477&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2089fa47",
@@ -22747,7 +23141,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3503801656606528518&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3503801656606528518&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7f7f1d85",
@@ -22802,7 +23197,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17314396349255700790&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17314396349255700790&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dd2af16f",
@@ -22842,7 +23238,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6208349924401978013&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6208349924401978013&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d65b00be",
@@ -22892,7 +23289,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3405206699308488454&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3405206699308488454&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9e525676",
@@ -22937,7 +23335,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14478212931256461878&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14478212931256461878&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1e0a3b31",
@@ -22992,7 +23391,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10287338219580638627&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10287338219580638627&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-75f48cfb",
@@ -23037,7 +23437,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9729479881805103293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9729479881805103293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-488774b0",
@@ -23092,7 +23493,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18319835803078264728&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18319835803078264728&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0ce78c1b",
@@ -23147,7 +23549,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9857107462257486871&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9857107462257486871&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fb039042",
@@ -23187,7 +23590,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2822906021114732652&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2822906021114732652&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-94fd1fc7",
@@ -23232,7 +23636,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1150109156615612475&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1150109156615612475&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3859df68",
@@ -23277,7 +23682,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18094928415886440199&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18094928415886440199&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-18a7ef74",
@@ -23327,7 +23733,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17543079823337491204&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17543079823337491204&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-424544c2",
@@ -23367,7 +23774,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6324661096051932211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6324661096051932211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c7cd5fa0",
@@ -23417,7 +23825,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1648957304142830979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1648957304142830979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9e583639",
@@ -23472,7 +23881,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6125127472025328576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6125127472025328576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f11c1423",
@@ -23517,7 +23927,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1965438878276438532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1965438878276438532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1696a0e6",
@@ -23572,7 +23983,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8016923638617077887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8016923638617077887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b97a6111",
@@ -23622,7 +24034,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14856950205871209969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14856950205871209969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bcdae3c0",
@@ -23667,7 +24080,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8139390947339449997&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8139390947339449997&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9f142295",
@@ -23722,7 +24136,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2559489708787489751&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2559489708787489751&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1c55a02e",
@@ -23772,7 +24187,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3380082646648808745&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3380082646648808745&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-374b7620",
@@ -23817,7 +24233,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1797071758607381271&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1797071758607381271&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-07a70592",
@@ -23872,7 +24289,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16804495661638181839&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16804495661638181839&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b90245be",
@@ -23887,7 +24305,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.139667,
     "lng": 129.107302,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "찌개",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLegeTM0pHJ46azGfwfZVnlN7xImrnGkWe1hyOCAIUCVSRtrz5OCBwN3KCc9RCdQK-jIgaoCzwWgJoZ7JMM3e4wtIOTuFnxlDxlse1pYWf1Sw79xWLjbsmHr5P2hd_GNW4o91UPV=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 11:00 ~ 오후 10:00",
@@ -23917,7 +24335,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11854359824848496244&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11854359824848496244&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ec150597",
@@ -23972,7 +24391,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6994185943115549985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6994185943115549985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-aed1ae3d",
@@ -23987,7 +24407,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.234349,
     "lng": 129.218336,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "정식",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-CUbwECptnak3RO250UuwkLvl8GYSXOggK6RFPYMoXbMihUqnAYlXPI_A7jqm6f8YT7-2RzsO7tdv608RHm2Rvnba9VmTN_6P0VdvxyvTGrUU5KQTvP8_bnvsD4gUP509r6Xa=s4800-w640",
     "priceRange": "1원 ~ 10,000원",
     "openHours": "월요일: 오전 11:00 ~ 오후 8:30",
@@ -24029,7 +24449,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=521366365010071486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-82f6efbb",
@@ -24074,7 +24495,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4215465051051461075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4215465051051461075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6a5be433",
@@ -24116,15 +24538,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 4주 전",
         "text": "서비스는 기대했던 대로였어요. 직원분들 모두 너무 친절하셨어요🌻. 특히 세 가지 맛으로 구성된 돼지갈비가 정말 맛있어서 후기를 남겨야겠다고 생각했어요. 메뉴가 영어로 되어 있어서 편하게 식사할 수 있었어요. 전체적으...",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "부산 1,3호선 연산역 10번 출구로 나와, '참숯왕코쪽갈비'에서 왼쪽 방향으로 가세요. '한창오돌뼈'에서 오른쪽 방향으로 가면 바로 위치해있어요. 전화번호 0507-1434-0446 매일 18:30 - 0...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3417359456104667813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3417359456104667813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e0c6ef4a",
@@ -24174,7 +24592,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11760862683699883142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11760862683699883142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e5c240f0",
@@ -24224,7 +24643,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16369592895438165952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16369592895438165952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c687b46f",
@@ -24269,7 +24689,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12060581905725286957&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12060581905725286957&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b2810230",
@@ -24314,7 +24735,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14813048167197726769&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14813048167197726769&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8b3a9bfe",
@@ -24369,7 +24791,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=934415722472830928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=934415722472830928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6ddc0240",
@@ -24419,7 +24842,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4400078944762200729&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4400078944762200729&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5cf63b57",
@@ -24459,7 +24883,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16921834490973666076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16921834490973666076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9bf6854b",
@@ -24509,7 +24934,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8136223271797986297&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8136223271797986297&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-eecd0332",
@@ -24559,7 +24985,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1846243139746949910&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1846243139746949910&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d3df21f1",
@@ -24609,7 +25036,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6320967760274184484&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6320967760274184484&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c4025a23",
@@ -24664,7 +25092,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6335120703540386175&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6335120703540386175&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a11d6017",
@@ -24709,7 +25138,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15762816391012539559&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15762816391012539559&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a3d5b7d7",
@@ -24724,7 +25154,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.318569,
     "lng": 129.183979,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "밀면",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfb-EX-mf4BPB4n3YxGbIerlpzm2gqzojRnMUjCiRYXaw968Up52afPP6TVWGcVJuJo6V1spuuqwGuz83Tqzr2Evtd_LqAn0G0j5dPdujVeWE-t6FUP8wd0T50lWx9v3G8hOsQs9xXXzUw=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 10:30 ~ 오후 3:30",
@@ -24754,7 +25184,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17842788050455153199&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17842788050455153199&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f18aa8c9",
@@ -24804,7 +25235,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9542212650282537407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9542212650282537407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d873bfc3",
@@ -24854,7 +25286,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13699827879914827223&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13699827879914827223&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c96d5cd6",
@@ -24904,7 +25337,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17645123537752738745&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17645123537752738745&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7def7a45",
@@ -24954,7 +25388,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8349240852220717616&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8349240852220717616&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c16d9115",
@@ -25009,7 +25444,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11566729167365145085&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11566729167365145085&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-53f5c7ef",
@@ -25054,7 +25490,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6611268150145581542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6611268150145581542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1957a0e9",
@@ -25099,7 +25536,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4234899872189161218&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4234899872189161218&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-65c690d0",
@@ -25149,7 +25587,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11287544973752899694&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11287544973752899694&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ad34d35c",
@@ -25204,7 +25643,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10134438868071691771&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10134438868071691771&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-52d5c505",
@@ -25219,7 +25659,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.164544,
     "lng": 129.039646,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "아구찜",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuIgrl6BCwBacQ_W6h6aAct2GrV8P4esu6m1FR4V02WCAhdhNx9GbijTjVdo24VKRCez2q36DjXh0z_Jon0I8fDaHLIwLZdb0yVYEUaAemf5TTYb_ZIfCF9cHqihCCSAli5-_q-WMM0Gm1=s4800-w640",
     "priceRange": "10,000원 ~ 20,000원",
     "openHours": "방문 전 네이버 지도 확인",
@@ -25259,7 +25699,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14690631268889117210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14690631268889117210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e05d37db",
@@ -25295,7 +25736,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=7936039413263249315&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": true
+    "branchCountUnavailable": true,
+    "positiveRateUnavailable": true
   },
   {
     "id": "nv-fd4c35d5",
@@ -25340,7 +25782,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=864877735456492490&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=864877735456492490&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-61b75866",
@@ -25374,7 +25817,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 189건(긍정 94%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17299939923436493030&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17299939923436493030&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e1cab471",
@@ -25424,7 +25868,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12066046729539277474&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12066046729539277474&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cd2e499e",
@@ -25469,7 +25914,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2071754770096940480&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2071754770096940480&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-768498ae",
@@ -25524,7 +25970,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4682424559529137288&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4682424559529137288&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4927147c",
@@ -25574,7 +26021,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13583611298988823240&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13583611298988823240&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-684e99ec",
@@ -25624,7 +26072,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2915101799035352117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2915101799035352117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cfdc6b30",
@@ -25679,7 +26128,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17682002449855693392&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17682002449855693392&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cbf560e7",
@@ -25734,7 +26184,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13373444314710249169&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13373444314710249169&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e55e67b8",
@@ -25768,7 +26219,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 198건(긍정 87%) · 구글 ★4.5(리뷰 2개 기준)",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17897723331653610889&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17897723331653610889&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8a98b26f",
@@ -25815,15 +26267,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-10-20",
         "text": "동운횟집 부산 영도구 동삼동 769-7 부산 영도구 하리해안길 10-5 영업시간은 오전 10시 50분부터 저녁 9시 30분까지다. 동운횟집 하면 역시 생선회 횟집에 왔다면 가장 먼저 생각나는 건 역시 회다....",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-07-31",
-        "text": "(호텔 회전문으로 나가서 좌회전 하면 바로 보여요) *그리고 맛집은 동운횟집 추천합니다ꜝꜝ (여러 번 가봄) 위치나 룸컨디션 등 전체적으로 맘에 들었던 시타딘커넥트하리. 다음 부산 일정도 즐겁게 흘러가리.....",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2456101742733020688&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2456101742733020688&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d4854d19",
@@ -25868,7 +26316,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17184797362559783093&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17184797362559783093&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-815426ab",
@@ -25923,7 +26372,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4477743951488527822&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4477743951488527822&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c577ac10",
@@ -25973,7 +26423,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8690598456949828509&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8690598456949828509&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-986a4a93",
@@ -26018,7 +26469,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9248547433695814525&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9248547433695814525&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ca2ca1ba",
@@ -26073,7 +26525,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15886097949969774194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15886097949969774194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-140fc809",
@@ -26123,7 +26576,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9382732184557260193&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9382732184557260193&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-286b47ca",
@@ -26178,7 +26632,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7462592020504592179&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7462592020504592179&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ab2f0054",
@@ -26228,7 +26683,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=600479516883541169&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=600479516883541169&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5d9846fa",
@@ -26278,7 +26734,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15138370498702320000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15138370498702320000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1bcc1e80",
@@ -26328,7 +26785,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6595384642186634361&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6595384642186634361&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-66310b59",
@@ -26373,7 +26831,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10415595892433235994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10415595892433235994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0264e714",
@@ -26428,7 +26887,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18444349486559571906&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18444349486559571906&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-43155984",
@@ -26478,7 +26938,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13111763096281699147&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13111763096281699147&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6cf9e368",
@@ -26523,7 +26984,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4240048718674000341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4240048718674000341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3deec90e",
@@ -26573,7 +27035,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1294724267162277519&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1294724267162277519&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-05b6693a",
@@ -26628,7 +27091,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8661793254009459113&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8661793254009459113&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9f13a859",
@@ -26668,7 +27132,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10687103836704563753&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10687103836704563753&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fb9b9794",
@@ -26713,7 +27178,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16140666401369081748&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16140666401369081748&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-792009eb",
@@ -26758,7 +27224,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13696868665675838965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13696868665675838965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4562f775",
@@ -26803,7 +27270,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=291491414401609743&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=291491414401609743&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fe3ea4e1",
@@ -26853,7 +27321,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11471250723470385548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11471250723470385548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2eea928b",
@@ -26908,7 +27377,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16166712082353237640&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16166712082353237640&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c5019dab",
@@ -26963,7 +27433,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14583479233857082827&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14583479233857082827&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a2069a99",
@@ -27008,7 +27479,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3194472225691951561&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3194472225691951561&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8b389cf7",
@@ -27053,7 +27525,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16914711505058394877&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16914711505058394877&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8cb2de32",
@@ -27103,7 +27576,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5392233586455785955&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5392233586455785955&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-819e0b04",
@@ -27137,7 +27611,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 267건(긍정 91%) · 구글 ★4.7(3개)",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10716286057380241503&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10716286057380241503&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6d85d309",
@@ -27171,7 +27646,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18090460123295106076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18090460123295106076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ff3056eb",
@@ -27216,7 +27692,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3812437762125775115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3812437762125775115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-78e0c1e8",
@@ -27250,7 +27727,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 268건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12786843276266589520&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12786843276266589520&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d5ed1adb",
@@ -27295,7 +27773,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16133001748798478283&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16133001748798478283&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-35c1c14e",
@@ -27345,7 +27824,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2399631684586293567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2399631684586293567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dd0ec227",
@@ -27395,7 +27875,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5805257164928547429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5805257164928547429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bf984785",
@@ -27450,7 +27931,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9762262860595507116&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9762262860595507116&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c922847f",
@@ -27500,7 +27982,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11199267576253906819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11199267576253906819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dc397ae8",
@@ -27550,7 +28033,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10015494142779281041&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10015494142779281041&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b241b29f",
@@ -27605,7 +28089,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16178120020783899559&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16178120020783899559&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9c5763c8",
@@ -27655,7 +28140,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2518272149121236484&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2518272149121236484&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a1803401",
@@ -27710,7 +28196,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1132117095388005128&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1132117095388005128&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-24fe17fe",
@@ -27765,7 +28252,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3177189601027567330&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3177189601027567330&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-67c1bc0e",
@@ -27820,7 +28308,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1100143932369581602&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1100143932369581602&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-11c8fa1d",
@@ -27875,7 +28364,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=800040563787352293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=800040563787352293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1045dab1",
@@ -27930,7 +28420,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8973995724917575996&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8973995724917575996&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-02cd9964",
@@ -27977,15 +28468,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-12-04",
         "text": "이시가리 하면 생각나는 곳이 바로 이 멤버들과 2년 전 떠났던 부산 여행에서 방문한 녹산횟집입니다. 이시가리도 맛있었지만 당시 처음 접했던 볼락회의 맛에 놀랐던 기억이 새록새록 떠오르네요. 같은...",
         "tag": "최근긍정"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "생일기념 정말 맛있는 회를 먹고 싶어서 찾은 녹산횟집 내돈내산 후기 낋여왔어용 연산역 2번 출구로... 사장님 장사 오래오래 해주세요 잘 먹었습니다 내돈내산(푸돈푸산ㅋ) 완강추 후기 끄읏",
-        "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8223245155968334307&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8223245155968334307&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-66e1c37a",
@@ -28025,7 +28512,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12268041565165409874&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12268041565165409874&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-03914ef9",
@@ -28075,7 +28563,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13674935872409549011&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13674935872409549011&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c29e88fa",
@@ -28125,7 +28614,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12350920639790341408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12350920639790341408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b4638796",
@@ -28180,7 +28670,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8361385849114481247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8361385849114481247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ffe66d1f",
@@ -28235,7 +28726,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=712982425767521212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=712982425767521212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8c7d9b44",
@@ -28285,7 +28777,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15079081244368903838&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15079081244368903838&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0b9b1245",
@@ -28335,7 +28828,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14433883554581418838&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14433883554581418838&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2947ea14",
@@ -28385,7 +28879,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11201386284113457579&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11201386284113457579&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fec1a0ae",
@@ -28435,7 +28930,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15275178138568220295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15275178138568220295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-aa905f88",
@@ -28480,7 +28976,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14214079410555158127&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14214079410555158127&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c2e20c6f",
@@ -28535,7 +29032,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9754345752132551178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9754345752132551178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dd029ae2",
@@ -28590,7 +29088,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7177813088366716942&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7177813088366716942&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a0541e4a",
@@ -28640,7 +29139,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7674948806465511208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7674948806465511208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d08cbadb",
@@ -28690,7 +29190,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3116694092222097528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3116694092222097528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e2f795a7",
@@ -28745,7 +29246,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7808212148513595706&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7808212148513595706&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6fbd429d",
@@ -28795,7 +29297,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15686897193327614837&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15686897193327614837&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b804627e",
@@ -28850,7 +29353,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2290297563056330460&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2290297563056330460&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f7783cb0",
@@ -28905,7 +29409,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1192089075642120100&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1192089075642120100&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-276380e1",
@@ -28920,7 +29425,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.084704,
     "lng": 128.878758,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "갈비",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcq6PGrvuGhPjcc3m-3M7thEJzGRWuU0x5tmcgc7CA1FpjUri0dqjRjKNvSLhgPIppqapviouJWSPKkovpnjzTm2Ikkhh7beAXnvTYoo13H4-FojLEEdrqUlV4dvtE4Cg1GKE3jIDF1FF8=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -28955,7 +29460,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15116154792357147564&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15116154792357147564&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-45aaba36",
@@ -29010,7 +29516,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1494534764808714342&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1494534764808714342&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e35674b9",
@@ -29065,7 +29572,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15103847021143863191&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15103847021143863191&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-516d1f9c",
@@ -29110,7 +29618,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4441958924572630648&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4441958924572630648&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ae52acc9",
@@ -29155,7 +29664,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16067344717667719737&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16067344717667719737&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7a942e4a",
@@ -29210,7 +29720,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6144292583074370424&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6144292583074370424&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6f86b60b",
@@ -29260,7 +29771,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11445594987589941814&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11445594987589941814&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9bfd9a07",
@@ -29310,7 +29822,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8738802022944053868&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8738802022944053868&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-afc08c3e",
@@ -29365,7 +29878,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15160159652386373250&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15160159652386373250&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8983e65d",
@@ -29409,18 +29923,14 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "구글 ★5"
       },
       {
-        "date": "2026-11-21",
-        "text": "이용 간바레쿠는 부산 중앙동 해관로에 있어요. 남포동이나 중앙동에서 저녁 약속이 있을 때 들르기 좋은 위치예요. 남포역 7번출구로 나오시면 5분컷!ㅋㅋㅋ 그리고 금욜, 주말같은 경우는 가성비 맛집이라...",
-        "tag": "최근긍정"
-      },
-      {
         "date": "2026-11-15",
         "text": "간바레쿠 주소 : 부산 중구 해관로 4 연락처 : 051-244-9114 영업시간 : 월-토 17:00 - 24:00 (라스트오더 22:50 / 매주 일요일 정기휴무) 예약 가능 외관 및 내부 친구들과의 청...",
         "tag": "최근긍정"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17659568623293606773&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17659568623293606773&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-84b47616",
@@ -29435,7 +29945,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.105485,
     "lng": 128.921662,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "설렁탕",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeWezeNQLuEnfe3jrfBDMXLmxoEpWbOEBFB1sMYmxBU5r2lKhgaBMUXBr5U9s_BDY8hKCPFZfrM2FDKanPqxvlwzmwR8Kz7R_GX-4Lulqg-QM6L6qE7XylaTBwqBjakMVgwhW1L=s4800-w640",
     "priceRange": "10,000원 ~ 20,000원",
     "openHours": "월요일: 오전 10:00 ~ 오후 9:00",
@@ -29470,7 +29980,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=667657659683547046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=667657659683547046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-10db4cc3",
@@ -29520,7 +30031,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4234120624510776762&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4234120624510776762&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b1e5f9d4",
@@ -29560,7 +30072,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4960728341783919986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4960728341783919986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1bbb5ba1",
@@ -29610,7 +30123,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5163725183933552735&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5163725183933552735&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cc48a362",
@@ -29644,7 +30158,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 8건(긍정 86%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3029897737763055079&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3029897737763055079&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-52a1606c",
@@ -29694,7 +30209,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3064478358179486260&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3064478358179486260&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-24bf81e2",
@@ -29749,7 +30265,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1990700979391645340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1990700979391645340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6d1cfc7c",
@@ -29789,7 +30306,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17418297777508986159&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17418297777508986159&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d3f2746e",
@@ -29829,7 +30347,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8732238734846701349&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8732238734846701349&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-95bb6e4c",
@@ -29863,7 +30382,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 16건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8980109435508593951&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8980109435508593951&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9a84e4e5",
@@ -29913,7 +30433,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17424210267814428673&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17424210267814428673&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a3697f80",
@@ -29953,7 +30474,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1618539280210429429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1618539280210429429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-886daa3b",
@@ -30003,7 +30525,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6089987067578496667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6089987067578496667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c323dd82",
@@ -30053,7 +30576,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7007953228984228653&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7007953228984228653&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-07130c62",
@@ -30068,7 +30592,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.196264,
     "lng": 129.07873,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "삼계탕",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc-AVNUterJndKzt2Yt4MR_FnXfZWZuews8xIFX0i4HoLhjHn8YV7ClN8gtV7ySO49kQA-DBLsQor1Pl0uoxBkg3ss2B4FhDwR1tsBhNsu5wbvR2iUGvu0kYsg6ERXW2kFStjm5hA=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -30087,7 +30611,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 21건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12809974009351711857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12809974009351711857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b0576082",
@@ -30102,7 +30627,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.078388,
     "lng": 129.070952,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "갈비",
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 11:00 ~ 오후 11:30",
@@ -30127,7 +30652,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=103002869376281838&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=103002869376281838&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9873433f",
@@ -30166,7 +30692,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "최신리뷰"
       }
     ],
-    "isAutoCollected": true
+    "isAutoCollected": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-897c2969",
@@ -30181,7 +30708,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.095325,
     "lng": 129.024043,
     "category": "분식·기타",
-    "signatureMenu": "분식",
+    "signatureMenu": "우동",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLelsHNlgukcrI5zAmIXmA2FaERwtZNxQrsj9c0tmV5TAgt4Q_TWXAMmpGzGY_uwwCy35Rzwv_96y1rbjqRnMWu9ueV1gNvhXVF_9djaxBT9G2Fk9S2Fy7QGYqLIUegnFVbPDSLQtGQlvpI2=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -30211,7 +30738,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16346320648031849178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16346320648031849178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6d0f1a13",
@@ -30261,7 +30789,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14256291484120478901&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14256291484120478901&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-967b112a",
@@ -30295,7 +30824,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 87%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3600771869325383574&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3600771869325383574&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7ef6b748",
@@ -30310,7 +30840,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.105407,
     "lng": 128.971103,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "보쌈",
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -30329,7 +30859,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 24건(긍정 87%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10424218342520218824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10424218342520218824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a6ed4b02",
@@ -30369,7 +30900,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11192129783149924461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11192129783149924461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7bb5d410",
@@ -30419,7 +30951,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13525265041121958380&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13525265041121958380&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b9ecbf5e",
@@ -30469,7 +31002,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5184599672285674380&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5184599672285674380&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a6976872",
@@ -30519,7 +31053,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12043542468066946985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12043542468066946985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-87e6d374",
@@ -30564,7 +31099,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13007279303492685035&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13007279303492685035&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ac40a635",
@@ -30614,7 +31150,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16058647647445240800&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16058647647445240800&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-88f6be45",
@@ -30664,7 +31201,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12397249520391369550&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12397249520391369550&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f393e0f3",
@@ -30704,7 +31242,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6332459956863088673&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6332459956863088673&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b6910504",
@@ -30744,7 +31283,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7595482363045829062&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7595482363045829062&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d355e59f",
@@ -30794,7 +31334,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6021498124843034547&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6021498124843034547&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-747f59eb",
@@ -30828,7 +31369,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 85%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3064191638739985330&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3064191638739985330&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1af23b26",
@@ -30873,7 +31415,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2569650606941954895&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2569650606941954895&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f580fda0",
@@ -30918,7 +31461,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1126388722735252871&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1126388722735252871&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-40a78c64",
@@ -30958,7 +31502,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10214913713166774701&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10214913713166774701&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e98d3b9c",
@@ -31003,7 +31548,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10404647646730800242&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10404647646730800242&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-aa7647aa",
@@ -31048,7 +31594,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9029111064858343996&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9029111064858343996&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-aa6df58b",
@@ -31098,7 +31645,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6229990316381330332&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6229990316381330332&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c3fb8679",
@@ -31148,7 +31696,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2360327668680628758&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2360327668680628758&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f9816c7a",
@@ -31193,7 +31742,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2995304141973011954&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2995304141973011954&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bf940959",
@@ -31208,7 +31758,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.098606,
     "lng": 129.030902,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "삼계탕",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0BJffLX0rhRIMhR_TthiLsQY6Q-lBwHfrITYCq3CD9kE3upPEiut20YaF6hbMYZ1Vt7mIJ3FEZnfOYJulcPge8QTe2ZNqIqov-yWs589yr6Tfm08oCYGMrMO2aKG_0f_XV2r2jLKdMCc8=s4800-w640",
     "priceRange": "20,000원 ~ 30,000원",
     "openHours": "월요일: 오전 10:30 ~ 오후 8:00",
@@ -31235,17 +31785,13 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3주 전",
         "text": "식당 분위기가 아주 깨끗해요.\n직원분들도 아주 친절하시고요. 무엇보다 음식이 정말 깔끔하고 맛있어요. 저는 인삼닭탕을 먹으러 자주 오려고 해요. 건강에도 좋고 가격도 저렴해서 좋아요.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "중구 남포동 업종: 삼계탕 전문 식당 (백년토종삼계탕 남포점) 작업 내용: 천장형 시스템에어컨 이전설치 + 클리닝 작업 수량: 총 6대 실내기: LG 휘센 천장형 4방향 카세트 실외기: 건물 사이 외벽 앵글 거치대...",
-        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=11478613549237949382&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1761ea6a",
@@ -31279,7 +31825,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 34건(긍정 87%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5503814891745882662&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5503814891745882662&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f1e0b8cb",
@@ -31329,7 +31876,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12863914641173168378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12863914641173168378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4f9ff8a8",
@@ -31371,17 +31919,13 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3달 전",
         "text": "정말 훌륭한 레스토랑이었어요. 인삼주가 특히 맛있었습니다.",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-05-29",
-        "text": "위에 옷은 긴가민가 해서 바지만 사기로 했더용 홍대와 합정 사이에 있는 삼계탕 집 백년토종삼계탕... 와이드핏 좋아하는 사람만 추천 그리거 바지 기장은.. 무조건 깁니다 ㅜ 나도 한 5-6센치 자른 듯 0923 그리구...",
-        "tag": "지점블로그"
       }
     ],
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=11246551939667227114&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2fc2dccb",
@@ -31421,7 +31965,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10182887465498697427&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10182887465498697427&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-df9ba1d5",
@@ -31471,7 +32016,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2087441798119119166&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2087441798119119166&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-43d23ba7",
@@ -31511,7 +32057,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6433758390650915691&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6433758390650915691&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dab2934a",
@@ -31545,7 +32092,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 36건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17009409419900730422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17009409419900730422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f1b3d97f",
@@ -31579,7 +32127,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 36건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17345539349300058265&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17345539349300058265&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-29a1c7fd",
@@ -31634,7 +32183,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7679749578377665941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7679749578377665941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e50fea93",
@@ -31684,7 +32234,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14903597190650901621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14903597190650901621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-14582ece",
@@ -31729,7 +32280,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13370970044650480792&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13370970044650480792&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8de55828",
@@ -31769,7 +32321,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16042375642799685216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16042375642799685216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-84c506bb",
@@ -31809,7 +32362,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9982193640305779344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9982193640305779344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-057012b7",
@@ -31859,7 +32413,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6217700143807317480&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6217700143807317480&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a240b68f",
@@ -31914,7 +32469,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3053745193554470391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3053745193554470391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a159da33",
@@ -31953,7 +32509,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "최신리뷰"
       }
     ],
-    "isAutoCollected": true
+    "isAutoCollected": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5aab94a6",
@@ -32003,7 +32560,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8616523435491528201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8616523435491528201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ea0cdcbc",
@@ -32053,7 +32611,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9312552860167931564&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9312552860167931564&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bac87bde",
@@ -32103,7 +32662,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10553069905011672155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10553069905011672155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bdf1cb36",
@@ -32148,7 +32708,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2569650606941954895&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2569650606941954895&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-37edd8f1",
@@ -32188,7 +32749,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15219331369895473134&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15219331369895473134&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-eb82eb52",
@@ -32228,7 +32790,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18262988476472403803&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18262988476472403803&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-39702f83",
@@ -32273,7 +32836,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4904525547474416920&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4904525547474416920&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2cfad097",
@@ -32323,7 +32887,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4852977897985742448&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4852977897985742448&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d294ad9d",
@@ -32378,7 +32943,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8255085205010581490&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8255085205010581490&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-db5b54e4",
@@ -32423,7 +32989,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18137233716076306536&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18137233716076306536&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d5bc98fc",
@@ -32463,7 +33030,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14671655155053139776&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14671655155053139776&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1a51662c",
@@ -32478,7 +33046,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.184961,
     "lng": 129.12255,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "해장국",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfl4VKTPhUblL6nM6IRe6AYnlNu4cV95fmb-OqbiUUcQko5Lbg--6gaXHDHNE2SwecgZWnkaSmsMg5pe4M2ILs5vL7dfq2SX96rONtDIjYR_FXv1Kc_1lDK1-QsyqubEGXISV6ZhdKvTj1q=s4800-w640",
     "priceRange": "10,000원 ~ 20,000원",
     "openHours": "월요일: 오전 7:30 ~ 오후 9:30",
@@ -32513,7 +33081,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6095629501605520325&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6095629501605520325&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2490b8b5",
@@ -32563,7 +33132,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=93518156626176770&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=93518156626176770&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ec5ee9ad",
@@ -32613,7 +33183,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11592759223327004605&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11592759223327004605&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4f51e771",
@@ -32663,7 +33234,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13193914390055032368&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13193914390055032368&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c1161743",
@@ -32713,7 +33285,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11216153484548077197&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11216153484548077197&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0030b85f",
@@ -32758,7 +33331,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8487579267680867352&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8487579267680867352&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-447dbf17",
@@ -32808,7 +33382,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7734107168835914780&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7734107168835914780&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dcf1927a",
@@ -32858,7 +33433,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2262688401774685053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2262688401774685053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-61f48166",
@@ -32908,7 +33484,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15213030152718443039&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15213030152718443039&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5e802c0d",
@@ -32958,7 +33535,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15273613268076461431&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15273613268076461431&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cac84aee",
@@ -32973,7 +33551,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.176762,
     "lng": 129.085466,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "갈비",
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오후 4:00 ~ 오전 12:00",
@@ -32998,7 +33576,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11387258550008477368&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11387258550008477368&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-727fe106",
@@ -33043,7 +33622,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12694640492294021642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12694640492294021642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-669ab63a",
@@ -33088,7 +33668,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2781480057536371633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2781480057536371633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9490d653",
@@ -33133,7 +33714,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12473803568864997695&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12473803568864997695&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0faf8714",
@@ -33173,7 +33755,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=408131409033361476&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=408131409033361476&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-40bc7230",
@@ -33223,7 +33806,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=771988750610101738&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=771988750610101738&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-84a12636",
@@ -33273,7 +33857,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14662427669793271248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14662427669793271248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fdbfdb2a",
@@ -33318,7 +33903,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8549670835036080612&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8549670835036080612&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-06b44d33",
@@ -33363,7 +33949,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4529872918490683092&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4529872918490683092&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f8ae0a3d",
@@ -33408,7 +33995,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3748075300712734258&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3748075300712734258&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-443b65ab",
@@ -33453,7 +34041,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10814876948724672665&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10814876948724672665&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d0fe7c55",
@@ -33508,7 +34097,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=673589798242779512&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=673589798242779512&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-687371da",
@@ -33558,7 +34148,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9275789654280918654&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9275789654280918654&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6ed1341e",
@@ -33603,7 +34194,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14440394872026554725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14440394872026554725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-367a9f93",
@@ -33648,7 +34240,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2965175424565857498&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2965175424565857498&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c66cb286",
@@ -33693,7 +34286,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14701539619550107064&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14701539619550107064&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bc15243c",
@@ -33733,7 +34327,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17421532204821826365&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17421532204821826365&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-01434cdb",
@@ -33748,7 +34343,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.231958,
     "lng": 129.084593,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "해장국",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd26VC80e3qEGBV0Dq0f6OzkvBJ2hO1P5jzdJK7rgK4yXits5KnIqultcqOiq643MLo28pCCtola4naL5QDWODbC8--xy9vWOXy5IaL1UucewpkPcy_uPUIZKJGphoprIUbOkdVgnjHolU=s4800-w640",
     "priceRange": "10,000원 ~ 20,000원",
     "openHours": "방문 전 네이버 지도 확인",
@@ -33783,7 +34378,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=264579158207455764&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=264579158207455764&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-04462efa",
@@ -33828,7 +34424,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11493509686504365419&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11493509686504365419&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-28174fcc",
@@ -33878,7 +34475,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2509200892128058970&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2509200892128058970&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-372b7d21",
@@ -33933,7 +34531,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17168036376966342322&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17168036376966342322&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-60100fbb",
@@ -33948,7 +34547,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.244611,
     "lng": 129.089698,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "찌개",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdiqePrwOfOqipt_xiGg3YNTuCd0W1qn38aaxlqclEwHEF9FlockkbWawrxIxJ_VPoJ28K0-wVrLFN4QCUNZUEfWPk_ca0UIaOQ9hiquxA0zx4zkR_EubNTttsb_6Y2EXlY_MKX=s4800-w640",
     "priceRange": "1원 ~ 10,000원",
     "openHours": "월요일: 오전 11:00 ~ 오후 9:00",
@@ -33988,7 +34587,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18223855523743010178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18223855523743010178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-88a51406",
@@ -34038,7 +34638,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6193089491845021328&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6193089491845021328&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-907fb983",
@@ -34078,7 +34679,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12161723261752536548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12161723261752536548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ee38d30c",
@@ -34128,7 +34730,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12588752498078925597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12588752498078925597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f271c1ab",
@@ -34178,7 +34781,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3772558640976627898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3772558640976627898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-62a431c5",
@@ -34233,7 +34837,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10518598611712245824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10518598611712245824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0f70e90c",
@@ -34273,7 +34878,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15552902126127150559&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15552902126127150559&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-71916940",
@@ -34318,7 +34924,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2315616745573345247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2315616745573345247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9ccc4227",
@@ -34373,7 +34980,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10708164080808244469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10708164080808244469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-98d87182",
@@ -34428,7 +35036,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11598273427519991954&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11598273427519991954&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0aa3dde6",
@@ -34478,7 +35087,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3779813953964982121&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3779813953964982121&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8b078f07",
@@ -34533,7 +35143,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11048088525584747485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11048088525584747485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b8136bbe",
@@ -34573,7 +35184,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4436564586273513261&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4436564586273513261&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fff9cb05",
@@ -34613,7 +35225,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16752768962944037035&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16752768962944037035&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-91f48130",
@@ -34663,7 +35276,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4244761712006973979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4244761712006973979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fb62389e",
@@ -34703,7 +35317,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7656177965055664285&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7656177965055664285&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ff2b9fc9",
@@ -34743,7 +35358,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1846463337114702762&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1846463337114702762&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f841875d",
@@ -34793,7 +35409,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7315555788970249967&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7315555788970249967&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8f98d8ca",
@@ -34843,7 +35460,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11481678588159006912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11481678588159006912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-db03935d",
@@ -34888,7 +35506,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12879652740877142963&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12879652740877142963&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d1292295",
@@ -34933,7 +35552,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13874989554192826864&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13874989554192826864&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b87423e3",
@@ -34985,7 +35605,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=5657134601257123344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ce3b8712",
@@ -35042,7 +35663,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=18073846735286426568&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-01907772",
@@ -35057,7 +35679,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.18607,
     "lng": 129.12304,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "밀면",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdWJobdvupXr_YFQLPmJ2mMMf4m5NwoYNifV6DueqyKHFCWQkJbWsZUZjKqaOPtQz6yq7G-ks3mQHU2tN5tUl2wD8HZBaKDOUvujC0MrH1CVdhJg6dw-Y4lHHexUkhxk5D2hGIe=s4800-w640",
     "priceRange": "1원 ~ 10,000원",
     "openHours": "방문 전 네이버 지도 확인",
@@ -35097,7 +35719,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8774855691681645946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8774855691681645946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b0a0a8ac",
@@ -35147,7 +35770,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15188095377626205812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15188095377626205812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7f3425b9",
@@ -35202,7 +35826,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8126861519964520265&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8126861519964520265&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2f78bf93",
@@ -35236,7 +35861,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 96건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9956107161993642293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9956107161993642293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ec1fa1b8",
@@ -35281,7 +35907,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15946523138410808751&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15946523138410808751&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-26e3bb29",
@@ -35321,7 +35948,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17151953423958199413&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17151953423958199413&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b5d84356",
@@ -35376,7 +36004,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17451179909122558351&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17451179909122558351&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3d69c228",
@@ -35431,7 +36060,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2322482158483837927&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2322482158483837927&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cdc45ed3",
@@ -35481,7 +36111,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10819574225981339545&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10819574225981339545&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0cf4a1e4",
@@ -35526,7 +36157,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2755784498807190608&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2755784498807190608&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2d888589",
@@ -35581,7 +36213,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14370805979985620190&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14370805979985620190&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-171ba208",
@@ -35626,7 +36259,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5511325310827589377&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5511325310827589377&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-38550a4c",
@@ -35676,7 +36310,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3891120771751533974&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3891120771751533974&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0ccc3816",
@@ -35731,7 +36366,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7978001204929049778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7978001204929049778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-aac53aa4",
@@ -35781,7 +36417,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9918775017153001955&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9918775017153001955&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-214e697b",
@@ -35836,7 +36473,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2726553316481856143&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2726553316481856143&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ec53e616",
@@ -35851,7 +36489,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.214483,
     "lng": 129.106601,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "갈비",
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -35875,7 +36513,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "최신리뷰"
       }
     ],
-    "isAutoCollected": true
+    "isAutoCollected": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-60da002a",
@@ -35925,7 +36564,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=857674840675862648&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=857674840675862648&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-95812852",
@@ -35975,7 +36615,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9921196733977764259&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9921196733977764259&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5e659abd",
@@ -36015,7 +36656,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5537794355037759182&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5537794355037759182&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f6d6e605",
@@ -36065,7 +36707,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11198738786175949408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11198738786175949408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9ef88318",
@@ -36099,7 +36742,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 114건(긍정 87%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13681720005046196315&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13681720005046196315&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0b9d118b",
@@ -36154,7 +36798,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1879900879295646325&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1879900879295646325&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ff292c16",
@@ -36199,7 +36844,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6320967760274184484&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6320967760274184484&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f193f33b",
@@ -36233,7 +36879,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 115건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2030587308995853741&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2030587308995853741&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-25a988e4",
@@ -36248,7 +36895,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.141769,
     "lng": 129.062032,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "보리밥",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcrwU52ZM6_ML0TG624l0HcOwBlRsRYfJNxXeuXoKEYN0z8ICD7Xf0QdJNZ4OONoa_A9DWboEjBAYaxcC1Q1hzNooi2WtzeUaAAjXPaGlxtqgEUFx63UVmSIPV9NDKIeYKEkgPlcQ=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -36283,7 +36930,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2802960400009442219&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2802960400009442219&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-554e1c00",
@@ -36333,7 +36981,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11424169136823394173&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11424169136823394173&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-82fab83b",
@@ -36383,7 +37032,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7423574227355492511&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7423574227355492511&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5b624c0e",
@@ -36428,7 +37078,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7873943003040691296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7873943003040691296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-784dba2c",
@@ -36478,7 +37129,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9379614793182784083&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9379614793182784083&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fe711dae",
@@ -36528,7 +37180,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17905384038489141889&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17905384038489141889&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-167182c3",
@@ -36578,7 +37231,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7346193162593979364&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7346193162593979364&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3bf510fe",
@@ -36633,7 +37287,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7808801732667252458&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7808801732667252458&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-950fc772",
@@ -36678,7 +37333,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5618917227407218066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5618917227407218066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6beccf9b",
@@ -36723,7 +37379,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16571210978377321041&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16571210978377321041&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-67b76f98",
@@ -36780,7 +37437,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=5752299784820348596&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-05de13b0",
@@ -36837,7 +37495,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=10755877818019198975&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-03925fa1",
@@ -36852,7 +37511,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.108423,
     "lng": 129.037843,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "보리밥",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDhoVMhBQp2-ZvBoua6cvZpR8KcKdJCIyRV4lOLPnr66Mj8N-T1GGPVlKdPiVcfcE43HjV4x_akD7lNbrmrY_narPJ8bNRkZjSQ9-FxjKg-6WRotJXL8_yEiK4JkivNWegRIsOVFW7gQCs=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 10:00 ~ 오후 9:30",
@@ -36887,7 +37546,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9745215196798114725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9745215196798114725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-35a33944",
@@ -36927,7 +37587,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=725057172631104386&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=725057172631104386&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-27e81bc9",
@@ -36977,7 +37638,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5916466981702224960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5916466981702224960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ef3242dd",
@@ -37022,7 +37684,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13065973687359239995&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13065973687359239995&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e4da53ac",
@@ -37072,7 +37735,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6956844987020558997&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6956844987020558997&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2adac73f",
@@ -37122,7 +37786,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13510260750193678157&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13510260750193678157&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dc456bbd",
@@ -37162,7 +37827,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16697970578148508128&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16697970578148508128&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1c3676fa",
@@ -37212,7 +37878,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10256858734767758297&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10256858734767758297&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8e769a62",
@@ -37262,7 +37929,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=805902401078898952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=805902401078898952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d62e7596",
@@ -37312,7 +37980,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4049799305607180622&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4049799305607180622&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b93acf35",
@@ -37359,15 +38028,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "2026-11-18",
         "text": "케이쏨차이 해운대 태국 현지의 맛을 그대로 느낄 수 있는 태국음식 맛집 글, 사진 모아 케이쏨차이 해운대점 ·위치: 부산 해운대구 구남로29번길 26 2층 케이쏨차이 ·영업시간 : 10:30 - 21:30 ...",
         "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-11-16",
-        "text": "부산 해운대 태국음식점 케이쏨차이의 시공 사진을 보면서, 손님이 어디에서 어떤 안내를 필요로 하는지 살펴봅니다. 같은 외부 간판을 낮과 밤에 보면 건물 외벽에 표시한 상호와 ‘태국음식점’ 문구. 한...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16437809709313897200&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16437809709313897200&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d93ed312",
@@ -37417,7 +38082,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11508064976974130300&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11508064976974130300&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-be7d1f0f",
@@ -37467,7 +38133,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15335419284344402981&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15335419284344402981&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-851af97f",
@@ -37517,7 +38184,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10085740855281085957&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10085740855281085957&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4015404f",
@@ -37572,7 +38240,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4720140747161994682&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4720140747161994682&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-63fd6ff8",
@@ -37627,7 +38296,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15210860820289219151&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15210860820289219151&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cc17c80a",
@@ -37672,7 +38342,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13078585982564604965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13078585982564604965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8e2b762b",
@@ -37722,7 +38393,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4285142361940491296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4285142361940491296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d36fc598",
@@ -37762,7 +38434,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1899032301706790885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1899032301706790885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7fa982d9",
@@ -37817,7 +38490,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9655634423049483155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9655634423049483155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ebae9b20",
@@ -37857,7 +38531,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12719746714153257291&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12719746714153257291&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1a4834de",
@@ -37897,7 +38572,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2709159111538510327&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2709159111538510327&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bf6b64db",
@@ -37942,7 +38618,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7559036845049678722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7559036845049678722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-28170d2e",
@@ -37992,7 +38669,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6586322250515833001&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6586322250515833001&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c6e32883",
@@ -38034,7 +38712,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=12310552090138642357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": true
+    "branchCountUnavailable": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a8deb139",
@@ -38079,7 +38758,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9514779252100390336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9514779252100390336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4c29e30c",
@@ -38134,7 +38814,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3651731952670760419&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3651731952670760419&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-da96c849",
@@ -38174,7 +38855,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17099395828453485020&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17099395828453485020&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1b0c1ec0",
@@ -38224,7 +38906,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12921724668238914426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12921724668238914426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-390bb8e3",
@@ -38269,7 +38952,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10413921928633175940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10413921928633175940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3d07b82f",
@@ -38324,7 +39008,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1765207914001503539&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1765207914001503539&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f7e6847e",
@@ -38369,7 +39054,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16589717438682642302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16589717438682642302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-147bbbe9",
@@ -38419,7 +39105,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6658801298290165476&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6658801298290165476&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6d7005ef",
@@ -38434,7 +39121,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.046632,
     "lng": 128.969064,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "조개구이",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSSR3TXtJmSAOOMtyEb14XHaKr2tOQLD7Zrdw2shnspIBCndeLxtUeaFe-je-Dg9frz4bGD75zIbP-NLU7pQkH_uCTAGwXScdLlC1Et9EL0LvRhORJ_AT58ZJPraoEfENKLDch_g=s4800-w640",
     "priceRange": "10,000원 ~ 20,000원",
     "openHours": "월요일: 휴무일",
@@ -38474,7 +39161,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7994694785115069209&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7994694785115069209&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-60d4f1cf",
@@ -38514,7 +39202,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=815682913914382006&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=815682913914382006&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4787d963",
@@ -38564,7 +39253,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7918762914484780115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7918762914484780115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d5be6891",
@@ -38614,7 +39304,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9833300965286131201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9833300965286131201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ee20913c",
@@ -38659,7 +39350,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14918624715601522547&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14918624715601522547&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b5edcbf5",
@@ -38714,7 +39406,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10628454719576915296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10628454719576915296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dcf38b6f",
@@ -38764,7 +39457,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15610107463826469940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15610107463826469940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a1089861",
@@ -38814,7 +39508,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6530046725523865212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6530046725523865212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f6396aae",
@@ -38869,7 +39564,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2805991292230229969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2805991292230229969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-322d808a",
@@ -38919,7 +39615,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14803613779501158097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14803613779501158097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5a652c75",
@@ -38969,7 +39666,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15091597066344182745&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15091597066344182745&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-776a1165",
@@ -39019,7 +39717,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=852190832862296074&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=852190832862296074&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-814e2259",
@@ -39069,7 +39768,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11026782446536854320&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11026782446536854320&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c8ba6714",
@@ -39103,7 +39803,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 173건(긍정 86%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8968931958465582761&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8968931958465582761&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a03d3ee0",
@@ -39142,7 +39843,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "tag": "최신리뷰"
       }
     ],
-    "isAutoCollected": true
+    "isAutoCollected": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f22bb93b",
@@ -39157,7 +39859,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.093849,
     "lng": 129.064126,
     "category": "분식·기타",
-    "signatureMenu": "분식",
+    "signatureMenu": "떡볶이",
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오후 2:00~11:00",
@@ -39182,7 +39884,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17573467272854113400&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17573467272854113400&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-98518e5e",
@@ -39232,7 +39935,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=539818579913022040&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=539818579913022040&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-40631ce7",
@@ -39277,7 +39981,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10669698434619330889&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10669698434619330889&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4b197341",
@@ -39332,7 +40037,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7339733180012477000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7339733180012477000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-76658cae",
@@ -39382,7 +40088,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16961807872723139009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16961807872723139009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ce343b16",
@@ -39427,7 +40134,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11913565324326537497&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11913565324326537497&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cc2db760",
@@ -39482,7 +40190,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5931069566813264&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5931069566813264&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-12fc934b",
@@ -39532,7 +40241,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5112602719640227830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5112602719640227830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-20b9c687",
@@ -39587,7 +40297,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4685078431745229257&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4685078431745229257&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-be67eca5",
@@ -39642,7 +40353,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16542505872472422753&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16542505872472422753&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-77037e43",
@@ -39692,7 +40404,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9579142347456546797&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9579142347456546797&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c4cf8e78",
@@ -39737,7 +40450,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18371617509864362097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18371617509864362097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-afbd2655",
@@ -39787,7 +40501,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=83727794916092821&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=83727794916092821&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2ee39050",
@@ -39837,7 +40552,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8390463497822965464&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8390463497822965464&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f26f91ac",
@@ -39887,7 +40603,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1297328672208433997&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1297328672208433997&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8de2bd17",
@@ -39902,7 +40619,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.221375,
     "lng": 129.087546,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "칼국수",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcI5Td2wJ6hVRi7bxVROk9RII3QoKM9Mr-bBunRR3_qG__a-Yi3YOWnTkXQgVgvCgpTvbxIGhkM6AzJiL5LeDr_KPDbBNSiA-y0UZ7YPFH5w-XzL7u9536B7T_S1A-bza6kdSzpyw=s4800-w640",
     "priceRange": "1원 ~ 10,000원",
     "openHours": "방문 전 네이버 지도 확인",
@@ -39932,7 +40649,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18194845459318249155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18194845459318249155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-acc33b89",
@@ -39966,7 +40684,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 200건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16147299130565024995&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16147299130565024995&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-305efcb9",
@@ -40016,7 +40735,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15530599535821294587&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15530599535821294587&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bca8f24e",
@@ -40031,7 +40751,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.192993,
     "lng": 129.107648,
     "category": "분식·기타",
-    "signatureMenu": "분식",
+    "signatureMenu": "떡볶이",
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -40061,7 +40781,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2164866410700631025&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2164866410700631025&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8e4da48a",
@@ -40111,7 +40832,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1888239258940040160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1888239258940040160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3ae41c1a",
@@ -40161,7 +40883,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13103841316748376391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13103841316748376391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-75607a27",
@@ -40206,7 +40929,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17873441623904790052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17873441623904790052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-db541ddc",
@@ -40256,7 +40980,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13058316643250610659&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13058316643250610659&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-684b9495",
@@ -40301,7 +41026,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2351897682943860629&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2351897682943860629&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2d59ea1f",
@@ -40351,7 +41077,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11079500890511065606&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11079500890511065606&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-29c64654",
@@ -40396,7 +41123,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7712923937047695000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7712923937047695000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-22aadd12",
@@ -40446,7 +41174,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14492943806515255032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14492943806515255032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ffb3f1eb",
@@ -40496,7 +41225,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1003494092821016162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1003494092821016162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-467f057d",
@@ -40551,7 +41281,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10682683349177679014&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10682683349177679014&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-35c7e82a",
@@ -40601,7 +41332,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5453792239264365947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5453792239264365947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cdb71daa",
@@ -40651,7 +41383,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15316900292563265707&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15316900292563265707&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-60eecf8d",
@@ -40685,7 +41418,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 217건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17474539448113277989&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17474539448113277989&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-620905c4",
@@ -40725,7 +41459,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10152576712376118009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10152576712376118009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-315958c1",
@@ -40759,7 +41494,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 218건(긍정 86%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13263523713718138117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13263523713718138117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b6c425a7",
@@ -40809,7 +41545,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17893924462890731601&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17893924462890731601&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ac14dd41",
@@ -40859,7 +41596,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9623024635470125128&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9623024635470125128&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4b9ccf3d",
@@ -40909,7 +41647,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5301784372369878798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5301784372369878798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0cb378b5",
@@ -40964,7 +41703,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5847272612211447933&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5847272612211447933&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8b759d04",
@@ -41014,7 +41754,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6776758649381536082&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6776758649381536082&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-84b60391",
@@ -41059,7 +41800,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16879433866391511073&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16879433866391511073&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f3d0d94e",
@@ -41109,7 +41851,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12758440397500040200&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12758440397500040200&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-72d933a8",
@@ -41159,7 +41902,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14001816371307580838&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14001816371307580838&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b12f1e1e",
@@ -41209,7 +41953,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1725316240647062900&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1725316240647062900&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-993f198d",
@@ -41224,7 +41969,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.095773,
     "lng": 129.022544,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "갈비",
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -41243,7 +41988,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 246건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11557401152239308384&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11557401152239308384&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-93952d8c",
@@ -41293,7 +42039,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6735520546119902768&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6735520546119902768&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cc517d61",
@@ -41327,7 +42074,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 251건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6404347008444942301&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6404347008444942301&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c2c3465e",
@@ -41377,7 +42125,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9815206384576259430&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9815206384576259430&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-79cca111",
@@ -41409,20 +42158,10 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 254건(긍정 87%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-12-09",
-        "text": "공차, 홍대쌀국수, 부산오뎅에 꼬마김밥까지… 지하 1층만 해도 선택지가 정말 많아요. '도장깨기'라는 말이 괜히 나온 게 아니죠. 그중에서도 이날 제 목적지는 하나였습니다. 뉴욕버거. 뉴욕버거...",
-        "tag": "최신리뷰"
-      },
-      {
-        "date": "2026-12-06",
-        "text": "안녕하세요 오랜만에 쌀국수가 생각나서 다녀온 홍대쌀국수 트레이더스 연산점입니다. 평소에도... 오랜만에 먹는 쌀국수라 그런지 더욱 반가웠던 한 끼였답니다! 주소: 부산 연제구 좌수영로 241 영업시간...",
-        "tag": "최신리뷰"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10854082481940844676&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10854082481940844676&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-28692a96",
@@ -41477,7 +42216,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13514407205807225682&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13514407205807225682&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-83219837",
@@ -41522,7 +42262,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13998257843186159623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13998257843186159623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0be5a314",
@@ -41572,7 +42313,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11675536897771300739&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11675536897771300739&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7b5a8d28",
@@ -41627,7 +42369,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7374592731728181894&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7374592731728181894&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-85626fd5",
@@ -41677,7 +42420,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10830236866844617016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10830236866844617016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7cd7d3c3",
@@ -41717,7 +42461,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1170835948690823337&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1170835948690823337&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-abee33cd",
@@ -41732,7 +42477,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.196199,
     "lng": 129.06208,
     "category": "분식·기타",
-    "signatureMenu": "분식",
+    "signatureMenu": "떡볶이",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLccg1hkxzin8ekXDypKYSh-MsFjzGNsFA3k8z__xrz1lxv_ctp1PTQfkSxwGZjzLvl9-sOsp13EewuNd6kYV3fMDNMi7fWdLlR_PCHbxgjrNkyKsAuH7xKsUsmMANVJpAfVJWuJzA=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -41762,7 +42507,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12955065614267731015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12955065614267731015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-84008821",
@@ -41802,7 +42548,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=156020908153227647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=156020908153227647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6e867fa6",
@@ -41847,7 +42594,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12316802184604272587&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12316802184604272587&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4ec5a0ab",
@@ -41892,7 +42640,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11356943409251211426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11356943409251211426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-eaf4adea",
@@ -41932,7 +42681,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9717281057178925717&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9717281057178925717&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d4214197",
@@ -41977,7 +42727,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4116055977390007317&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4116055977390007317&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4bf450d1",
@@ -42027,7 +42778,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2890387062878369777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2890387062878369777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cd6f5e35",
@@ -42077,7 +42829,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13189953558581281990&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13189953558581281990&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-fcbd70c4",
@@ -42127,7 +42880,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18049799292062900605&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18049799292062900605&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7f08378f",
@@ -42172,7 +42926,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14950002399942186348&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14950002399942186348&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f50d1611",
@@ -42187,7 +42942,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.154239,
     "lng": 129.113086,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "칼국수",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQnH31AA_IQ-b1GZ9eTMc5TsfQVd0fQJBRXtwFj5D0ifBfOhtOxWON2dcISnIKhT6jBncxDyLr4upbja6shBTs_LTK1RSuvNolor6IRL3iiBh68RowVYXQDw1_Qjt-Cz9cWWfYZkBjMoo=s4800-w640",
     "priceRange": "10,000원 ~ 20,000원",
     "openHours": "월요일: 오전 11:00 ~ 오후 3:00, 오후 4:30~8:30",
@@ -42222,7 +42977,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9659488694314381202&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9659488694314381202&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bcfe264f",
@@ -42272,7 +43028,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6899045429671166323&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6899045429671166323&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-16e703e0",
@@ -42312,7 +43069,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11632697682111580142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11632697682111580142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f9015bfa",
@@ -42327,7 +43085,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.080491,
     "lng": 128.96717,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "보리밥",
     "imageUrl": "",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -42352,7 +43110,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13783480492146194093&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13783480492146194093&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3626e816",
@@ -42367,7 +43126,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.128703,
     "lng": 129.04712,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "보쌈",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdWJ_2-kxpLvld6TGawNLFnt2aSwnl6HdyOzzGi_0PbnDc0ElurFJE1Yhcr8F20OHeAyHC9dC57gsFHCdDXfUUmtmuJfFfivycf4Ji0spRweRNPNu7VqC4FJ2tBCWwd2ckeUwLUBg=s4800-w640",
     "priceRange": "10,000원 ~ 20,000원",
     "openHours": "월요일: 오전 11:00 ~ 오후 10:00",
@@ -42407,7 +43166,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7267945136971452699&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7267945136971452699&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-500e8c19",
@@ -42457,7 +43217,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4874959410925445641&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4874959410925445641&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b1f6bbde",
@@ -42512,7 +43273,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10417229960755259608&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10417229960755259608&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-845fcf88",
@@ -42562,7 +43324,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10583295321713246864&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10583295321713246864&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ba8cdcf1",
@@ -42607,7 +43370,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9537131869674045717&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9537131869674045717&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9b5575fb",
@@ -42657,7 +43421,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10416189664138410151&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10416189664138410151&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-05f1d247",
@@ -42707,7 +43472,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16931241393069938757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16931241393069938757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-618c771a",
@@ -42747,7 +43513,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10440820300928732268&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10440820300928732268&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ac0098b2",
@@ -42797,7 +43564,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11543904973601208387&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11543904973601208387&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2adb0f5f",
@@ -42831,7 +43599,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 300건(긍정 83%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2885831808683007548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2885831808683007548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-884ea0bf",
@@ -42881,7 +43650,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18257997209076249277&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18257997209076249277&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c69257c7",
@@ -42926,7 +43696,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5183452402194035047&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5183452402194035047&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-25b279f7",
@@ -42976,7 +43747,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1901126787509929220&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1901126787509929220&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4818728f",
@@ -43021,7 +43793,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12500489917151211620&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12500489917151211620&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-50dd59a7",
@@ -43061,7 +43834,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=517227672615234832&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=517227672615234832&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a423ef79",
@@ -43076,7 +43850,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.265747,
     "lng": 129.233063,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "곰탕",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLebFgAWEjDIKbBvYJ7b1s7Xrp4z9HDPYf3vlM9CI_gUQxfZnSEICds-jBNmPF_G9pdx7gM9-cb1FIuOrqH7EQVjmJWvzmTJ7kFYHH46g1f5uDKT-uw3PtPGttHTxs5dl3by5DKivYbarRWo=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 10:00 ~ 오후 8:00",
@@ -43116,7 +43890,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14331885080405444970&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14331885080405444970&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1f0438df",
@@ -43171,7 +43946,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3535728628836096715&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3535728628836096715&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bc3f4718",
@@ -43221,7 +43997,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3738135910172033240&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3738135910172033240&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-08f9c65d",
@@ -43276,7 +44053,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9137353835700289822&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9137353835700289822&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4f0c5ed3",
@@ -43308,15 +44086,10 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "youtubeViews": 0,
     "youtubeDate": "",
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 27건(긍정 85%) · 구글 미등록 노포",
-    "recentReviews": [
-      {
-        "date": "2026-07-15",
-        "text": "삼팔 광분식인데요!! 따뜻한 누드톤 문을 열고 들어가자마자 아늑하면서도 깔끔한 인테리어가 눈길을... 경양식 수제돈가스 (11,900원) 국물떡볶이 (5,900원) 부산꼬치어묵우동 (7,900원) 묵은지 참...",
-        "tag": "최근긍정"
-      }
-    ],
+    "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14383034582004800007&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14383034582004800007&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a323bbfe",
@@ -43366,7 +44139,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11559771059849322291&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11559771059849322291&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-14b138a8",
@@ -43421,7 +44195,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14246162389179799077&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14246162389179799077&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4c1ef6ea",
@@ -43476,7 +44251,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8484183993138687729&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8484183993138687729&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-272db898",
@@ -43491,7 +44267,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.089796,
     "lng": 128.999906,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "수제비",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAp1yQ5D2IW1RKnt5SplEcS4nTZh21LJA3XO7MhdVKTo3c0y_J-ixzQjlNkGltkRzUjIr162qLAe1HSOM1nOLccUT6hUDZDsJICIHVC7NdIXKf3KhW9r8emuqnG02GzGu1T0fk=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "월요일: 오전 10:00 ~ 오후 3:00, 오후 5:00~8:00",
@@ -43516,7 +44292,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18086428623311246158&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18086428623311246158&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-35e06ebb",
@@ -43531,7 +44308,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.150724,
     "lng": 129.016348,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "아구찜",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6dtRuarSsMIuSSMTtg8T7om44w4_ijKI25IHCQ4e20FbDH0NjQ_nqQ7gSkJZajBzyKgxsGKh6QoFbhbu-C4XTR1JntaE5lt3s3U1UTn_lqUTlealMrEITBG67yn0H9dMTkHwVO3ytOwQ=s4800-w640",
     "priceRange": "40,000원 ~ 50,000원",
     "openHours": "월요일: 오전 11:00 ~ 오후 9:00",
@@ -43566,7 +44343,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17345853508467936235&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17345853508467936235&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9d68db9d",
@@ -43621,7 +44399,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16061158314466579066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16061158314466579066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-19d96889",
@@ -43657,7 +44436,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=623178754081548363&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": true
+    "branchCountUnavailable": true,
+    "positiveRateUnavailable": true
   },
   {
     "id": "nv-dea5e79d",
@@ -43707,7 +44487,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12667965451982226538&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12667965451982226538&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-59bc6a8a",
@@ -43747,7 +44528,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5225689756222522118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5225689756222522118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ab6628f9",
@@ -43792,7 +44574,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14330684292864308791&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14330684292864308791&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-83bca4d9",
@@ -43837,7 +44620,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13251714135914889289&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13251714135914889289&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-84370b4e",
@@ -43887,7 +44671,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=229448987060811400&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=229448987060811400&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-070966a4",
@@ -43937,7 +44722,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9416698858245764857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9416698858245764857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-030f4346",
@@ -43992,7 +44778,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14924011131804288146&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14924011131804288146&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b5c1cab5",
@@ -44042,7 +44829,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17518112402318721666&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17518112402318721666&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f11ab4ef",
@@ -44092,7 +44880,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=482692451652990599&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=482692451652990599&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-aa68faa8",
@@ -44147,7 +44936,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8900749249738793641&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8900749249738793641&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-706a2f85",
@@ -44202,7 +44992,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4525929166815324088&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4525929166815324088&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-55d424f0",
@@ -44257,7 +45048,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14304028104028508679&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14304028104028508679&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-12050647",
@@ -44312,7 +45104,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4937986896239505742&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4937986896239505742&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c79235c4",
@@ -44367,7 +45160,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6958974097653066683&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6958974097653066683&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1f8ea1b3",
@@ -44412,7 +45206,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12312393976181907565&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12312393976181907565&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-327a24a2",
@@ -44427,7 +45222,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.265506,
     "lng": 129.233914,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "보리밥",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLezp-Loz33KvqlewRcYQjMb7Lq74-IffnUlnlH-ky6qwRE79dFkJJLnAZ3etd8kyNy2OvdbVVrb44N57eKyn-XeVo3tCWKzMZiNFnXgmqqiSZx7xQ9MxEaHDYggAP6y7x4fAm47E1DIUnb_=s4800-w640",
     "priceRange": "1원 ~ 10,000원",
     "openHours": "월요일: 오전 11:00 ~ 오후 9:00",
@@ -44462,7 +45257,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=907253554842894443&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=907253554842894443&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8e561e06",
@@ -44507,7 +45303,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12779581172875850646&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12779581172875850646&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f9c70611",
@@ -44552,7 +45349,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=41621732584203198&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=41621732584203198&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-49d835c0",
@@ -44602,7 +45400,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9576558147020522571&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9576558147020522571&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-26a71393",
@@ -44654,7 +45453,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=4779169211977855252&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a5ce13c4",
@@ -44704,7 +45504,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16243692266737647519&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16243692266737647519&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9d8c90f8",
@@ -44746,7 +45547,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=1063151438957780038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": true
+    "branchCountUnavailable": true,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1eb0d0fe",
@@ -44761,7 +45563,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.275891,
     "lng": 129.089469,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "갈비",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLccz4jyrlByp88WQgXL5XpkJogMpWmAYIqSSNNZZ1HU5sVT2YU0gUv1wnoQiehY6_cMX9AXRjxb4fsPXka-N6HGYSPtpebUg_Ijaff2D6U-kpC3sf_jdqOEJq1cpstUn1scHEWwpA=s4800-w640",
     "priceRange": "20,000원 ~ 30,000원",
     "openHours": "방문 전 네이버 지도 확인",
@@ -44796,7 +45598,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5503269257090207600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5503269257090207600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-74612b26",
@@ -44846,7 +45649,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17001465967859099705&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17001465967859099705&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7258e1cb",
@@ -44891,7 +45695,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5250305531858227071&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5250305531858227071&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-1f0c261c",
@@ -44941,7 +45746,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3086702820032435160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3086702820032435160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a23595d6",
@@ -44991,7 +45797,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9726941803548407582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9726941803548407582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dbc2c12a",
@@ -45046,7 +45853,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9398144632290570861&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9398144632290570861&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0905129f",
@@ -45086,7 +45894,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12595840812729948560&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12595840812729948560&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-49227c5b",
@@ -45131,7 +45940,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16219493616082914960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16219493616082914960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-599eb99c",
@@ -45181,7 +45991,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11975374876466811423&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11975374876466811423&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bfbac7f8",
@@ -45236,7 +46047,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=207590257600684020&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=207590257600684020&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ca74a5b9",
@@ -45286,7 +46098,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2419668103352818630&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2419668103352818630&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8a7e190b",
@@ -45336,7 +46149,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3016361045971159100&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3016361045971159100&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-72214b84",
@@ -45391,7 +46205,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7259004406129887110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7259004406129887110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-928edfed",
@@ -45436,7 +46251,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14390229906402671731&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14390229906402671731&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dc30e62d",
@@ -45486,7 +46302,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16258333721094819442&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16258333721094819442&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-968e3ed0",
@@ -45520,7 +46337,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 188건(긍정 93%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5201067308936090539&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5201067308936090539&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c4cedb72",
@@ -45554,7 +46372,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 188건(긍정 90%) · 구글 ★5.0(리뷰 2개 기준)",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10743707834728519486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10743707834728519486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ce324f18",
@@ -45599,7 +46418,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11689804866409667129&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11689804866409667129&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-041cd153",
@@ -45654,7 +46474,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4049799305607180622&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4049799305607180622&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-89c04c2a",
@@ -45709,7 +46530,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10037106325319612299&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10037106325319612299&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b9d613b2",
@@ -45764,7 +46586,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8529840446837263256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8529840446837263256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2ea3915f",
@@ -45809,7 +46632,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1716847652154953483&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1716847652154953483&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e7bdbd79",
@@ -45859,7 +46683,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6199593287328377906&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6199593287328377906&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-956169db",
@@ -45909,7 +46734,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18425094582975982396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18425094582975982396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5ed9ab20",
@@ -45964,7 +46790,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17235496253247999040&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17235496253247999040&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-abd4ed0a",
@@ -46009,7 +46836,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13766151319424007759&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13766151319424007759&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-441a1e89",
@@ -46064,7 +46892,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8829234547581827203&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8829234547581827203&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-9855c65d",
@@ -46114,7 +46943,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15590497657606203826&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15590497657606203826&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-dc630d48",
@@ -46164,7 +46994,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16964549604145615756&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16964549604145615756&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0b76c3c5",
@@ -46209,7 +47040,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9933828227632291187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9933828227632291187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d44734be",
@@ -46254,7 +47086,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1607440413835465715&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1607440413835465715&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c28f01b5",
@@ -46304,7 +47137,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=16321832287537118154&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=16321832287537118154&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3bf2f029",
@@ -46319,7 +47153,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.2632,
     "lng": 129.224833,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "곰탕",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeJL-rkrMV0jmLITntA8oZ-Fr9UoERp4qapqgWr6AKeBnhkpXuUjHxuinYMTOPUt8NKIHGf-49EPYMDbRpwPwnUsDuStZiltac95FOLCNDvyt62ZW3RkCdXtxz7I8zyVx28pbMmuOw8UCDt=s4800-w640",
     "priceRange": "네이버 지도 확인",
     "openHours": "방문 전 네이버 지도 확인",
@@ -46349,7 +47183,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7473245957119483649&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7473245957119483649&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-6915743d",
@@ -46404,7 +47239,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4023553631359756853&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4023553631359756853&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ce923eec",
@@ -46449,7 +47285,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=821062519399787012&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=821062519399787012&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b2cd6957",
@@ -46494,7 +47331,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2359366018479984342&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2359366018479984342&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b9fbc881",
@@ -46539,7 +47377,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10070918002288009162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10070918002288009162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ef006866",
@@ -46584,7 +47423,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5229807858864064602&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5229807858864064602&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d157ec18",
@@ -46639,7 +47479,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17014748013844157467&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17014748013844157467&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-027c171e",
@@ -46689,7 +47530,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18039290454798015641&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18039290454798015641&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2adc0f75",
@@ -46739,7 +47581,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8049900923656788155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8049900923656788155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-16cd6753",
@@ -46789,7 +47632,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=292387780099915567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=292387780099915567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0d952ec0",
@@ -46844,7 +47688,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17179082715262732013&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17179082715262732013&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c8a45755",
@@ -46884,7 +47729,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2219853330061283378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2219853330061283378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b93b0412",
@@ -46934,7 +47780,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15896112348554908883&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15896112348554908883&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a97ec6a8",
@@ -46979,7 +47826,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17034302739387444279&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17034302739387444279&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-775781cc",
@@ -47029,7 +47877,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=3400994130495489594&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=3400994130495489594&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e4466613",
@@ -47074,7 +47923,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11023371648357517923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11023371648357517923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-af22c496",
@@ -47124,7 +47974,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1916777757853766906&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1916777757853766906&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-01b4b4c9",
@@ -47164,7 +48015,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=9181053690143431208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=9181053690143431208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2fdfdf1e",
@@ -47204,7 +48056,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1738218019907060951&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1738218019907060951&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7641e602",
@@ -47254,7 +48107,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17003809712499507658&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17003809712499507658&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-4c5f3abc",
@@ -47294,7 +48148,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12426127439094860057&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12426127439094860057&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8968ad09",
@@ -47344,7 +48199,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17138331058866084350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17138331058866084350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e55d7632",
@@ -47378,7 +48234,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "curatorNote": "네이버 단독 역발굴 · 네이버 블로그 검색량 56건(긍정 84%) · 구글 미등록 노포",
     "recentReviews": [],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4499966257236694824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4499966257236694824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-2ece2916",
@@ -47423,7 +48280,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1096278754207574691&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1096278754207574691&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-356ffbda",
@@ -47473,7 +48331,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=10238884127219959281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=10238884127219959281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e23c5f08",
@@ -47513,7 +48372,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17679848538746141440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17679848538746141440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3fbaeb73",
@@ -47563,7 +48423,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8521050693938834256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8521050693938834256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-084a4e10",
@@ -47613,7 +48474,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15450129723763368805&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15450129723763368805&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0dcc7860",
@@ -47658,7 +48520,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15669315099931084710&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15669315099931084710&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-8e77f3af",
@@ -47698,7 +48561,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11808520054522950034&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11808520054522950034&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-7b589337",
@@ -47743,7 +48607,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=13359719544337221485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=13359719544337221485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b06ec155",
@@ -47793,7 +48658,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1229489662380111127&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1229489662380111127&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-d0a70715",
@@ -47843,7 +48709,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=7333621861799942288&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=7333621861799942288&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0cfefa5b",
@@ -47898,7 +48765,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5688655843745795946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5688655843745795946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-63f037b8",
@@ -47943,7 +48811,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=18412874658534584554&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=18412874658534584554&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-f649ac11",
@@ -47983,7 +48852,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5259369566456989773&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5259369566456989773&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b45ee557",
@@ -48028,7 +48898,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=6061514685799671830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=6061514685799671830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e61c4584",
@@ -48083,7 +48954,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12763358787176264435&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12763358787176264435&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-cf035c07",
@@ -48133,7 +49005,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=291654927203142162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=291654927203142162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-246b401f",
@@ -48183,7 +49056,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4520907897087422778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4520907897087422778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-138c1694",
@@ -48228,7 +49102,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=14412040340105448582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=14412040340105448582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-0d90c1a2",
@@ -48270,15 +49145,11 @@ window.AUTO_COLLECTED_RESTAURANTS = [
         "date": "구글 · 3년 전 (2023년경)",
         "text": "빈대떡이 너무 바삭하고 무침양념이 맛나요",
         "tag": "구글 ★5"
-      },
-      {
-        "date": "2026-12-01",
-        "text": "상호명: 빈대떡마을 (현 운영 업종: 한식 및 민속주점) 위치: 부산광역시 부산진구 초읍동 (새싹로 일원) 보증금(전세금): 1,000만 원 월세(달세): 110만 원 (부가가치세 포함 금액) 특징: 부가세...",
-        "tag": "최신리뷰"
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=2772866231336956852&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=2772866231336956852&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a548b4d7",
@@ -48333,7 +49204,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5873895476365343013&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5873895476365343013&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b2016bfd",
@@ -48373,7 +49245,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17437924363833627318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17437924363833627318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-c4bea546",
@@ -48418,7 +49291,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=15122484060592154911&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=15122484060592154911&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-3526a7fb",
@@ -48470,7 +49344,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "isAutoCollected": true,
     "googleMapsUri": "https://maps.google.com/?cid=9758276353954820464&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "isMultiBranch": true,
-    "branchCountUnavailable": false
+    "branchCountUnavailable": false,
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-a010d747",
@@ -48520,7 +49395,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12557333340399133759&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12557333340399133759&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b3d1db54",
@@ -48560,7 +49436,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=17741394847594815216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=17741394847594815216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-5cd3d53c",
@@ -48575,7 +49452,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.264369,
     "lng": 129.017425,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "추어탕",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeBMBo3Ky37Q-3Lv_FdERhFP_FBkrX5rXa4LSP_GOER7Bnr-E6PpY7HsPTwjrTU9wwMyBWMGzwO8fvmP82EValKwiIJtvgj4Q9gslElmdcRF13A-7HivW3LeYNzA9saEdOeoZHx=s4800-w640",
     "priceRange": "1원 ~ 10,000원",
     "openHours": "월요일: 오전 11:00 ~ 오후 9:00",
@@ -48610,7 +49487,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8572801551629274045&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8572801551629274045&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-bf6e003e",
@@ -48655,7 +49533,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12127737702301984724&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12127737702301984724&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-48c409d5",
@@ -48700,7 +49579,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=5605571978781269602&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=5605571978781269602&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-485ba71f",
@@ -48755,7 +49635,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=8976222482052164259&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=8976222482052164259&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-340aaec6",
@@ -48810,7 +49691,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=11712177872948836371&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=11712177872948836371&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-b4ff6504",
@@ -48865,7 +49747,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4693024828432224868&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4693024828432224868&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-e7d914cc",
@@ -48915,7 +49798,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=4440389593574878551&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=4440389593574878551&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-09c79255",
@@ -48960,7 +49844,8 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=12953410425972662196&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=12953410425972662196&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   },
   {
     "id": "nv-ee6c2a50",
@@ -48975,7 +49860,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
     "lat": 35.082378,
     "lng": 128.968884,
     "category": "노포·한식",
-    "signatureMenu": "한식",
+    "signatureMenu": "칼국수",
     "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeslz-wXunYyI9kyf4lpKSM1wjjNAsSNa3vEBIDgVZBFdVSajj3l4YXyr3b9K3WGVsZg2-HPghpN73lGr_l20rsFFD9OEvcARLgDdRw5f5psvw4vzytq9dgd0cDFoWnuQlH-lwmcaQBjNPy=s4800-w640",
     "priceRange": "1원 ~ 10,000원",
     "openHours": "월요일: 오전 6:00 ~ 오후 6:00",
@@ -49010,6 +49895,7 @@ window.AUTO_COLLECTED_RESTAURANTS = [
       }
     ],
     "isAutoCollected": true,
-    "googleMapsUri": "https://maps.google.com/?cid=1326888754976740038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1326888754976740038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "positiveRateUnavailable": false
   }
 ];

@@ -226,6 +226,14 @@ function isPlaceholderInfo(val) {
   return !s || s.includes("지도 확인") || s.includes("네이버 확인") || s === "현장 확인";
 }
 
+function isIncompleteHours(val) {
+  if (isPlaceholderInfo(val)) return true;
+  const s = String(val || "").trim();
+  // 월요일 한 줄만 저장된 불완전 영업시간은 숨기고 지도 링크로 안내
+  const hasMonOnly = /^월요일\s*:/.test(s) && !/(화요일|수요일|목요일|금요일|토요일|일요일)/.test(s);
+  return hasMonOnly;
+}
+
 function getSpotLikeCount(spotId) {
   return Number(state.likeCounts[spotId] || 0);
 }
@@ -376,6 +384,45 @@ function initMap() {
       }).addTo(map)
     : L.layerGroup().addTo(map);
 
+  if (typeof markerLayer.on === "function") {
+    markerLayer.on("clusterclick", (e) => {
+      const children = e.layer && typeof e.layer.getAllChildMarkers === "function"
+        ? e.layer.getAllChildMarkers()
+        : [];
+      if (!children.length) return;
+      const guCounts = {};
+      const dongCounts = {};
+      children.forEach((m) => {
+        const sp = m.options && m.options.spotData;
+        if (!sp) return;
+        if (sp.gu) guCounts[sp.gu] = (guCounts[sp.gu] || 0) + 1;
+        if (sp.dong) dongCounts[`${sp.gu}|${sp.dong}`] = (dongCounts[`${sp.gu}|${sp.dong}`] || 0) + 1;
+      });
+      const topGu = Object.entries(guCounts).sort((a, b) => b[1] - a[1])[0]?.[0];
+      const topPair = Object.entries(dongCounts).sort((a, b) => b[1] - a[1])[0]?.[0];
+      if (!topGu) return;
+
+      if (state.selectedGu !== topGu) {
+        state.selectedGu = topGu;
+        els.guSelect.value = topGu;
+        updateDongSelect(topGu);
+        document.querySelectorAll("#guQuickChips .chip").forEach((c) => {
+          c.classList.toggle("active", c.dataset.gu === topGu);
+        });
+        applyFilters();
+        showToast(`📍 ${topGu} 목록으로 이동했습니다.`);
+      } else if (topPair) {
+        const [, topDong] = topPair.split("|");
+        if (topDong && state.selectedDong !== topDong && els.dongSelect.querySelector(`option[value="${topDong}"]`)) {
+          state.selectedDong = topDong;
+          els.dongSelect.value = topDong;
+          applyFilters();
+          showToast(`📍 ${topGu} ${topDong} 목록으로 이동했습니다.`);
+        }
+      }
+    });
+  }
+
   map.on("click", (e) => {
     if (!state.pickingLocation) return;
     const { lat, lng } = e.latlng;
@@ -453,6 +500,27 @@ function safeFlyMap(center, zoom) {
   }
 }
 
+function safeFitBounds(spots) {
+  if (!map || !spots || spots.length === 0) return;
+  const coords = spots.filter((s) => s.lat && s.lng).map((s) => [s.lat, s.lng]);
+  if (coords.length === 0) return;
+  const mapEl = document.getElementById("map");
+  const isVisible = mapEl && mapEl.offsetWidth > 0 && mapEl.offsetHeight > 0;
+  if (coords.length === 1) {
+    safeFlyMap(coords[0], 15);
+    return;
+  }
+  const bounds = L.latLngBounds(coords);
+  if (!isVisible) {
+    pendingMapView = { bounds };
+    return;
+  }
+  pendingMapView = null;
+  try {
+    map.fitBounds(bounds, { padding: [44, 44], maxZoom: 15 });
+  } catch {}
+}
+
 function flyToRegion(gu, dong) {
   if (!map) return;
   if (gu !== "전체" && dong !== "전체" && BUSAN_DISTRICTS[gu]?.dongs[dong]) {
@@ -525,6 +593,9 @@ function applyFilters() {
   }
   renderList();
   renderMarkers();
+  if (q && list.length > 0 && list.length <= 25) {
+    safeFitBounds(list);
+  }
 }
 
 // Render Sidebar Cards
@@ -596,7 +667,7 @@ function renderList() {
               <p class="card-menu">${escapeHtml(spot.signatureMenu)}</p>
               <div class="card-metrics">
                 <span class="metric-chip">블로그 검색 <strong>${spot.branchCountUnavailable ? "지점별 수치 없음" : `${spot.naverReviewCount}건`}</strong></span>
-                <span class="metric-chip positive">긍정 <strong>${spot.recentPositiveRate}%</strong></span>
+                <span class="metric-chip ${spot.positiveRateUnavailable ? "" : "positive"}">긍정 <strong>${spot.positiveRateUnavailable ? "없음" : `${spot.recentPositiveRate}%`}</strong></span>
                 ${spot.googleRating ? `<span class="metric-chip">구글 <strong>${formatGoogleRating(spot)}</strong></span>` : (srcType === "combo" && spot.youtubeViews ? `<span class="metric-chip">유튜브 <strong>${formatViews(spot.youtubeViews)}</strong></span>` : "")}
               </div>
             </div>
@@ -639,7 +710,8 @@ function renderMarkers() {
 
     const marker = L.marker([spot.lat, spot.lng], {
       icon,
-      zIndexOffset: isActive ? 1000 : spot.hiddenScore
+      zIndexOffset: isActive ? 1000 : spot.hiddenScore,
+      spotData: { id: spot.id, gu: spot.gu, dong: spot.dong }
     });
 
     marker.on("click", () => {
@@ -729,7 +801,7 @@ function openDetailDrawer(spot) {
   els.drawerCountLabel.textContent = "블로그 검색량";
   els.drawerReviewsTitle.textContent = "최근 네이버·구글 리뷰 요약";
   els.drawerNaverCount.textContent = spot.branchCountUnavailable ? "지점별 수치 없음" : `${spot.naverReviewCount}건`;
-  els.drawerPositiveRate.textContent = `${spot.recentPositiveRate}%`;
+  els.drawerPositiveRate.textContent = spot.positiveRateUnavailable ? "없음" : `${spot.recentPositiveRate}%`;
   if (spot.googleRating) {
     els.drawerYtViews.textContent = formatGoogleRating(spot);
   } else {
@@ -743,9 +815,10 @@ function openDetailDrawer(spot) {
     const gPart = spot.googleRating >= 4.1
       ? `구글 ${formatGoogleRating(spot)}`
       : "구글 미등록 노포";
+    const posText = spot.positiveRateUnavailable ? "긍정률 없음" : `긍정 ${spot.recentPositiveRate}%`;
     const blogPart = spot.branchCountUnavailable
-      ? `지점별 블로그 수치 없음(긍정 ${spot.recentPositiveRate}%)`
-      : `네이버 블로그 검색량 ${spot.naverReviewCount}건(긍정 ${spot.recentPositiveRate}%)`;
+      ? `지점별 블로그 수치 없음(${posText})`
+      : `네이버 블로그 검색량 ${spot.naverReviewCount}건(${posText})`;
     if (srcType === "combo") {
       els.drawerNote.textContent = `유튜브(${spot.youtubeChannel || "로컬채널"}) 발굴 · ${blogPart} · ${gPart}`;
     } else if (srcType === "naver_only") {
@@ -755,9 +828,9 @@ function openDetailDrawer(spot) {
     }
   }
 
-  // 가격대 / 영업시간: 실제 값이 있는 항목만 표시 (빈 플레이스홀더 숨김)
+  // 가격대 / 영업시간: 실제 완전한 값이 있는 항목만 표시 (빈 값·월요일 한 줄만 있는 불완전 영업시간 숨김)
   const hasPrice = !isPlaceholderInfo(spot.priceRange);
-  const hasHours = !isPlaceholderInfo(spot.openHours);
+  const hasHours = !isIncompleteHours(spot.openHours);
   if (els.drawerPriceBox) els.drawerPriceBox.classList.toggle("hidden", !hasPrice);
   if (els.drawerHoursBox) els.drawerHoursBox.classList.toggle("hidden", !hasHours);
   if (els.drawerInfoGrid) els.drawerInfoGrid.classList.toggle("hidden", !hasPrice && !hasHours);
@@ -860,6 +933,9 @@ function closeDetailDrawer() {
   state.selectedSpotId = null;
   renderList();
   renderMarkers();
+  if (q && list.length > 0 && list.length <= 25) {
+    safeFitBounds(list);
+  }
 }
 
 function toggleBookmark(id) {
@@ -1116,16 +1192,24 @@ function setMobileView(mode) {
   els.mobileListTab.classList.toggle("active", !isMap);
   els.mobileMapTab.classList.toggle("active", isMap);
   if (isMap && map) {
+    const applyMapLayout = () => {
+      try {
+        map.invalidateSize(true);
+        if (pendingMapView) {
+          const pv = pendingMapView;
+          pendingMapView = null;
+          if (pv.bounds) {
+            map.fitBounds(pv.bounds, { padding: [44, 44], maxZoom: 15, animate: false });
+          } else if (pv.center) {
+            map.setView(pv.center, pv.zoom, { animate: false });
+          }
+        }
+      } catch {}
+    };
+    setTimeout(applyMapLayout, 60);
     setTimeout(() => {
-      map.invalidateSize();
-      if (pendingMapView) {
-        const { center, zoom } = pendingMapView;
-        pendingMapView = null;
-        try {
-          map.setView(center, zoom, { animate: false });
-        } catch {}
-      }
-    }, 60);
+      try { map.invalidateSize(true); } catch {}
+    }, 280);
   }
 }
 
